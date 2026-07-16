@@ -14,6 +14,21 @@ import { CustomNode } from "~/core/nodes";
 
 import { useShareMode } from "../share-mode.context";
 
+/**
+ * Defines the Tiptap block node for a configurable text field that renders as an editor control,
+ * a fillable form field, or a response summary according to the current share mode.
+ *
+ * @example
+ * ```tsx
+ * const editor = useEditor({
+ *   extensions: [StarterKit, FormInput],
+ *   content: {
+ *     type: "doc",
+ *     content: [{ type: "formInput", attrs: { name: "Email", required: true } }],
+ *   },
+ * });
+ * ```
+ */
 export const FormInput = Node.create({
   name: CustomNode.INPUT,
   atom: true,

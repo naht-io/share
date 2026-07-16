@@ -34,6 +34,20 @@ export interface EditorHandle {
   editor: TiptapEditor | null;
 }
 
+/**
+ * Renders the Tiptap share editor, including rich-text controls, file nodes, and form-input
+ * nodes. The supplied mode controls whether content is editable, fillable, or showing results.
+ *
+ * @example
+ * ```tsx
+ * <Editor
+ *   autofocus
+ *   content={{ type: "doc", content: [{ type: "paragraph" }] }}
+ *   onUpdate={(editor) => console.log(editor.getJSON())}
+ *   onFiles={(files) => console.log(files)}
+ * />
+ * ```
+ */
 export function Editor(props: EditorProps) {
   const editable = (props.mode?.mode ?? "edit") === "edit";
 

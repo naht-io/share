@@ -52,4 +52,19 @@ type Dialog = typeof Dialog & {
 const dialog = Dialog as Dialog;
 dialog.Trigger = DialogTrigger;
 dialog.Heading = Heading;
+
+/**
+ * Renders a styled dismissable modal dialog above a page overlay.
+ *
+ * @example
+ * ```tsx
+ * <Dialog.Trigger>
+ *   <Button>Delete share</Button>
+ *   <Dialog>
+ *     <Dialog.Heading slot="title">Delete share?</Dialog.Heading>
+ *     <p>This action cannot be undone.</p>
+ *   </Dialog>
+ * </Dialog.Trigger>
+ * ```
+ */
 export { dialog as Dialog };

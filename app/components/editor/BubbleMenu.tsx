@@ -25,6 +25,17 @@ export interface EditorBubbleMenuProps {
   editor: TiptapEditor;
 }
 
+/**
+ * Renders the contextual formatting toolbar for the current non-empty selection in an editable
+ * Tiptap editor.
+ *
+ * @example
+ * ```tsx
+ * const editor = useEditor({ extensions: [StarterKit] });
+ *
+ * return editor ? <BubbleMenu editor={editor} /> : null;
+ * ```
+ */
 export function BubbleMenu({ editor }: EditorBubbleMenuProps) {
   const marks = useEditorState({
     editor,

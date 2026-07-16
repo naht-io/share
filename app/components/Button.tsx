@@ -3,6 +3,16 @@ import { Button as AriaButton, type ButtonProps as AriaButtonProps } from "react
 
 interface ButtonProps extends AriaButtonProps, VariantProps<typeof buttonStyle> {}
 
+/**
+ * Renders an accessible pressable button with the application's size and visual variants.
+ *
+ * @example
+ * ```tsx
+ * <Button size="sm" variant="solid" onPress={() => console.log("Saved")}>
+ *   Save
+ * </Button>
+ * ```
+ */
 export function Button({ size, variant, className, ...rest }: ButtonProps) {
   return (
     <AriaButton

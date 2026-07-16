@@ -7,6 +7,16 @@ import {
 interface ToggleButtonProps
   extends AriaToggleButtonProps, Omit<VariantProps<typeof toggleButtonStyle>, "isSelected"> {}
 
+/**
+ * Renders an accessible two-state button whose selected state receives distinct styling.
+ *
+ * @example
+ * ```tsx
+ * <ToggleButton size="sm" defaultSelected onChange={(selected) => console.log(selected)}>
+ *   Bold
+ * </ToggleButton>
+ * ```
+ */
 export function ToggleButton(props: ToggleButtonProps) {
   const { size, variant, width, className, ...rest } = props;
   return (

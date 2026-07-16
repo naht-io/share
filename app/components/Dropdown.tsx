@@ -106,4 +106,21 @@ dropdown.Trigger = DropdownTrigger;
 dropdown.Popover = Popover;
 dropdown.Menu = DropdownMenu;
 dropdown.MenuItem = DropdownMenuItem;
+
+/**
+ * Renders a styled accessible action menu that opens from a trigger.
+ *
+ * @example
+ * ```tsx
+ * <Dropdown>
+ *   <Dropdown.Trigger size="sm">Actions</Dropdown.Trigger>
+ *   <Dropdown.Popover>
+ *     <Dropdown.Menu aria-label="Share actions">
+ *       <Dropdown.MenuItem onAction={() => console.log("Copied")}>Copy link</Dropdown.MenuItem>
+ *       <Dropdown.MenuItem onAction={() => console.log("Deleted")}>Delete</Dropdown.MenuItem>
+ *     </Dropdown.Menu>
+ *   </Dropdown.Popover>
+ * </Dropdown>
+ * ```
+ */
 export { dropdown as Dropdown };

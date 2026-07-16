@@ -103,4 +103,21 @@ select.Trigger = SelectTrigger;
 select.Popover = Popover;
 select.List = SelectList;
 select.Item = SelectItem;
+
+/**
+ * Renders a styled accessible select for choosing one or more values.
+ *
+ * @example
+ * ```tsx
+ * <Select aria-label="Expiry" name="expiry" defaultValue="tomorrow">
+ *   <Select.Trigger />
+ *   <Select.Popover>
+ *     <Select.List>
+ *       <Select.Item id="tomorrow">Tomorrow</Select.Item>
+ *       <Select.Item id="never">Never</Select.Item>
+ *     </Select.List>
+ *   </Select.Popover>
+ * </Select>
+ * ```
+ */
 export { select as Select };

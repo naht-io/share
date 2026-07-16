@@ -6,6 +6,21 @@ import {
 
 export interface PopoverProps extends AriaPopoverProps {}
 
+/**
+ * Renders a styled floating overlay positioned relative to its React Aria trigger.
+ *
+ * @example
+ * ```tsx
+ * <Dropdown>
+ *   <Dropdown.Trigger>Actions</Dropdown.Trigger>
+ *   <Popover>
+ *     <Dropdown.Menu aria-label="Actions">
+ *       <Dropdown.MenuItem>Copy link</Dropdown.MenuItem>
+ *     </Dropdown.Menu>
+ *   </Popover>
+ * </Dropdown>
+ * ```
+ */
 export function Popover(props: PopoverProps) {
   return (
     <AriaPopover

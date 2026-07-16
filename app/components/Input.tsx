@@ -5,6 +5,17 @@ export interface InputProps extends Omit<AriaInputProps, "className"> {
   className?: string;
 }
 
+/**
+ * Renders the application's styled text input with placeholder, disabled, and focus states.
+ *
+ * @example
+ * ```tsx
+ * <TextField name="email" type="email">
+ *   <Label>Email address</Label>
+ *   <Input placeholder="you@example.com" />
+ * </TextField>
+ * ```
+ */
 export function Input({ className, ...props }: InputProps) {
   return (
     <AriaInput

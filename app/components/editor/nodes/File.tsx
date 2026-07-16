@@ -18,6 +18,17 @@ export interface FileOptions {
   basePath?: string;
 }
 
+/**
+ * Defines the Tiptap block node used to render an attached file as a removable chip while editing
+ * and as a download link in read-only modes.
+ *
+ * @example
+ * ```tsx
+ * const editor = useEditor({
+ *   extensions: [StarterKit, File.configure({ basePath: "/s/abc/files" })],
+ * });
+ * ```
+ */
 export const File = Node.create<FileOptions>({
   name: CustomNode.FILE,
   atom: true,

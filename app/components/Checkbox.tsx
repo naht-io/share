@@ -39,4 +39,15 @@ type Checkbox = typeof Checkbox & {
 };
 const checkbox = Checkbox as Checkbox;
 checkbox.Field = CheckboxField;
+
+/**
+ * Renders a styled accessible checkbox with selected, focused, and disabled states.
+ *
+ * @example
+ * ```tsx
+ * <Checkbox.Field name="updates" defaultSelected>
+ *   <Checkbox>Send me updates</Checkbox>
+ * </Checkbox.Field>
+ * ```
+ */
 export { checkbox as Checkbox };

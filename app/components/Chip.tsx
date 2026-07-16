@@ -8,6 +8,16 @@ export type ChipProps<T extends ElementType = "span"> = {
 } & VariantProps<typeof chipStyle> &
   Omit<ComponentPropsWithoutRef<T>, "as" | "className">;
 
+/**
+ * Renders compact inline content, optionally as an interactive polymorphic element.
+ *
+ * @example
+ * ```tsx
+ * <Chip as="a" interactive href="/files/report.pdf">
+ *   Report.pdf
+ * </Chip>
+ * ```
+ */
 export function Chip<T extends ElementType = "span">({
   as,
   interactive,

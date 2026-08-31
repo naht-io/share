@@ -1,7 +1,7 @@
 import { createFsFileStorage } from "@remix-run/file-storage/fs";
 
-export const MAX_FILE_SIZE = Number(process.env.MAX_FILE_SIZE) || 50 * 1024 * 1024;
-export const MAX_UPLOAD_SIZE = Number(process.env.MAX_UPLOAD_SIZE) || 200 * 1024 * 1024;
+export const MAX_FILE_SIZE = Number(process.env.MAX_FILE_SIZE) || 50 * 1024 * 1024 * 1024;
+export const MAX_UPLOAD_SIZE = Number(process.env.MAX_UPLOAD_SIZE) || 200 * 1024 * 1024 * 1024;
 export const MAX_FILES = 100;
 
 export const fileStorage = createFsFileStorage(process.env.FILES_DIR ?? "./files");

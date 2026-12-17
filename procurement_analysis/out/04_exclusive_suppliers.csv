@@ -1,0 +1,984 @@
+sup_id,n,n_ag,ag_id,eur,n_noncomp,eur_noncomp,first_d,last_d,avg_bids,n_years,ag_label,sup_label
+N:dbfernverkehr,5,1,N:obbpersonenverkehr,223348000.0,5,223348000.0,2025-05-23,2026-06-08,1.0,2,ÖBB-Personenverkehr AG,DB Fernverkehr AG
+GLN9110031419182,5,1,N:arbeitsmarktservicewien,70377731.15,5,70377731.15,2022-08-25,2026-07-22,1.0,5,Arbeitsmarktservice Wien,Bietergemeinschaft BFI Wien/Kapsch GmbH/ibis acam/ipcenter.at
+GLN9110031499115,5,1,N:arbeitsmarktservicewien,55498019.93,5,55498019.93,2022-09-20,2026-07-31,1.0,5,Arbeitsmarktservice Wien,Bietergemeinschaft ipcenter.at GmbH und ibis acam Bildungs GmbH
+N:argeverkehrslenkzentralederwienerschnellbahnargevlz,11,1,N:obbinfrastruktur,46692937.519999996,11,46692937.519999996,2019-04-11,2025-12-11,1.0,4,ÖBB-Infrastruktur AG,ARGE Verkehrslenkzentrale der Wiener Schnellbahn ARGE VLZ
+FN263185m,148,1,N:obbinfrastruktur,193181724.32,82,46549085.87,2016-08-01,2026-08-31,1.5670103092783505,10,ÖBB-Infrastruktur AG,Scheidt & Bachmann Österreich GmbH
+GLN9110031117644,7,1,N:arbeitsmarktservicewien,39958656.72,6,35898402.65,2021-05-27,2024-07-02,1.0,4,Arbeitsmarktservice Wien,Bietergemeinschaft ZIB Training GmbH / update training GmbH
+N:voestalpinesignalingsiershahnvertrieb,11,1,N:obbinfrastruktur,26896092.27,11,26896092.27,2019-11-22,2026-05-07,1.0,6,ÖBB-Infrastruktur AG,voestalpine SIGNALING Siershahn GmbH Vertrieb
+FN496994z,15,1,N:obbpersonenverkehr,26676286.01,15,26676286.01,2020-08-14,2025-11-27,,6,ÖBB-Personenverkehr AG,Worldline Financial Services
+GLN9110018152194,146,1,N:arbeitsmarktserviceburgenland,38287722.0,121,26408534.0,2019-03-11,2026-12-07,1.1631205673758864,8,Arbeitsmarktservice Burgenland,Berufsförderungsinstitut Burgenland
+GLN9110016493633,98,1,N:arbeitsmarktservicekarnten,41560344.54,66,26220686.54,2017-04-03,2026-12-03,1.0,10,Arbeitsmarktservice Kärnten,WIFI Kärnten GmbH
+GLN9110031190623,6,1,N:arbeitsmarktservicewien,29984829.73,4,22601184.61,2021-05-27,2024-06-28,1.3333333333333333,4,Arbeitsmarktservice Wien,Bietergemeinschaft bit schulungscenter GmbH und ipcenter.at GmbH
+FN452389d,20,1,N:railcargoaustria,21674876.42,20,21674876.42,2020-12-09,2026-01-07,1.1,6,Rail Cargo Austria AG,"Innofreight Austria GmbH, Innofreight Austria GmbH"
+FN274442t,67,1,N:obbinfrastruktur,20832151.589999996,63,19948031.93,2019-03-07,2026-11-18,3.746268656716418,8,ÖBB-Infrastruktur AG,Winkler Bau GmbH Zentrale
+GLN9110015420746,25,1,N:arbeitsmarktservicewien,20617281.52,23,17277110.1,2019-11-11,2026-09-07,1.24,8,Arbeitsmarktservice Wien,BEST Institut für berufsbezogene Weiterbildung und Personaltraining GmbH
+N:karcherfuturetech,5,1,N:republikosterreichvertretendurchdiebundesministerinfurlandesverteidigung,18713874.880000003,2,16820000.0,2020-11-09,2023-05-04,1.2,4,REPUBLIK ÖSTERREICH vertreten durch die Bundesministerin für Landesverteidigung,Kärcher Futuretech GmbH
+GLN9110031118160,6,1,N:arbeitsmarktservicewien,19341371.75,5,16419604.13,2021-03-29,2025-01-20,1.0,5,Arbeitsmarktservice Wien,Bietergemeinschaft Berufsförderungsinstitut Wien / Jugend am Werk
+N:vitronicdringsteinbildverarbeitungssystemevertrieb,47,1,N:autobahnenschnellstrassenfinanzierungs,33389670.270000003,31,16306962.91,2017-03-03,2024-06-20,1.148936170212766,7,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"VITRONIC Dr.-Ing. Stein Bildverarbeitungssysteme GmbH, Vertrieb"
+GLN9110002468843,32,1,N:arbeitsmarktserviceniederosterreich,60340421.86999999,19,14985503.340000002,2019-12-20,2026-10-30,1.28125,8,Arbeitsmarktservice Niederösterreich,Wirtschaftsförderungsinstitut der Wirtschaftskammer NÖ
+FN250198p,11,1,N:obbpersonenverkehr,14792963.0,11,14792963.0,2020-01-21,2020-03-03,,1,ÖBB-Personenverkehr AG,ÖBB-Postbus GmbH
+N:sprecherautomationsprecherautomationwien,21,1,N:obbinfrastruktur,14936848.68,20,14246981.69,2022-03-10,2026-08-03,1.7142857142857142,5,ÖBB-Infrastruktur AG,Sprecher Automation GmbH Sprecher Automation Wien
+N:dachmedicalgroupsteinbach95121ostermiething,12,1,N:oberosterreichischegesundheitsholding,13964750.0,12,13964750.0,2020-03-16,2020-05-11,2.3333333333333335,1,Oberösterreichische Gesundheitsholding GmbH,"Dach Medical Group GmbH, Steinbach 9, 5121 Ostermiething"
+GLN9110017835869,45,1,N:arbeitsmarktservicewien,13517768.450000001,45,13517768.450000001,2019-04-01,2026-09-03,1.0,8,Arbeitsmarktservice Wien,ipcenter.at GmbH
+GLN9110016099514,7,1,N:schonbrunnertiergartengesellschaftmbh,12800000.0,7,12800000.0,2021-07-20,2025-11-11,1.0,5,Schönbrunner Tiergarten-Gesellschaft m.b.H.,Wild Republic HandelsgesmbH
+FN38565p,219,1,N:obbtechnischeservices,192949226.65999997,79,10859988.91,2019-03-04,2026-08-18,1.2173913043478262,8,ÖBB-Technische Services Gesellschaft mbH,Knorr-Bremse Gesellschaft mit beschränkter Haftung Rail Services
+FN123034h,75,1,N:obbtechnischeservices,36595990.26,55,10407874.59,2019-04-01,2026-05-07,1.452054794520548,8,ÖBB-Technische Services Gesellschaft mbH,SKF Österreich AG  Industrial Market Sales
+N:axtonesawerkpolencustomerservicespecialist,52,1,N:obbtechnischeservices,19666635.0,46,8628291.0,2019-03-12,2026-07-16,1.2307692307692308,8,ÖBB-Technische Services Gesellschaft mbH,"Axtone s.a.  Werk Polen, Customer Service Specialist"
+FN278233t,54,1,N:obbinfrastruktur,95875039.08999999,46,8517725.63,2019-03-28,2026-08-28,1.0188679245283019,8,ÖBB-Infrastruktur AG,Thales Austria GmbH Zentrale - Vertrieb
+N:gmtgummimetalltechnikkeyaccountmanagementrailwaytechnology,71,1,N:obbtechnischeservices,39600270.8,52,8332203.9,2019-03-20,2026-09-15,1.267605633802817,8,ÖBB-Technische Services Gesellschaft mbH,GMT Gummi-Metall-Technik GmbH Key Account Management Railway Technology
+FN514720t,51,1,N:obbinfrastruktur,8668489.969999999,47,8094712.47,2020-01-23,2026-11-23,1.0588235294117647,7,ÖBB-Infrastruktur AG,INGENIUM Baumanagement Sitz St. Pölten
+N:hubneraftersalesservice,12,1,N:obbtechnischeservices,18498523.47,9,8093858.25,2020-02-21,2026-05-13,1.5,6,ÖBB-Technische Services Gesellschaft mbH,HÜBNER GmbH & Co. KG After Sales & Service
+FN93173w,29,1,N:obbinfrastruktur,8976828.18,28,7897033.109999999,2019-09-27,2026-02-13,3.2758620689655173,8,ÖBB-Infrastruktur AG,Kontinentale Baugesellschaft mbH KONTI-BAU
+FN164602m,23,1,N:obbinfrastruktur,79554292.9,3,7847999.6899999995,2019-03-05,2023-05-04,2.869565217391304,5,ÖBB-Infrastruktur AG,SPL Powerlines Austria GmbH & Co KG Fahrleitungsbau
+N:wavemaker,33,1,N:bundeskanzleramt,35253196.5,12,7570669.35,2020-03-13,2021-04-28,1.9090909090909092,2,Bundeskanzleramt,Wavemaker GmbH
+GLN9110031154168,29,1,N:arbeitsmarktservicekarnten,10781952.610000001,21,7409871.37,2020-06-10,2026-09-18,1.0,7,Arbeitsmarktservice Kärnten,Kärntner Berufsförderungsinstitut GmbH
+N:sprecherautomationinfrastrukturanlagen,38,1,N:obbinfrastruktur,49639723.14,19,7284165.640000001,2019-06-01,2026-09-02,2.5789473684210527,8,ÖBB-Infrastruktur AG,Sprecher Automation GmbH Infrastrukturanlagen
+FN121656g,22,1,N:obbtechnischeservices,7633299.460000001,21,7212747.460000001,2021-09-30,2026-07-20,1.0,6,ÖBB-Technische Services Gesellschaft mbH,ZF Österreich Gesellschaft m.b.H. ZF Österreich GesmbH
+N:grammerrailwayinteriorsales,8,1,N:obbtechnischeservices,6797108.0200000005,8,6797108.0200000005,2022-06-09,2025-06-23,1.0,4,ÖBB-Technische Services Gesellschaft mbH,GRAMMER Railway Interior Sales
+N:caeuropesarl,11,1,N:bundesrechenzentrum,6651174.85,11,6651174.85,2019-10-10,2021-12-15,1.0,3,Bundesrechenzentrum GmbH,CA Europe Sàrl
+FN434958w,41,1,N:obbinfrastruktur,7541670.31,38,6582931.01,2019-04-10,2026-04-28,1.0975609756097562,8,ÖBB-Infrastruktur AG,OPUS Bauconsult GmbH Zentrale
+GLN9110016341965,106,1,N:arbeitsmarktservicesalzburg,11167043.8,78,6503172.1899999995,2019-03-11,2026-07-29,1.1320754716981132,8,Arbeitsmarktservice Salzburg,BFI Salzburg BildungsGmbH
+GLN9110018776048,14,1,N:arbeitsmarktservicekarnten,8092702.68,10,6229398.68,2017-06-08,2023-10-02,1.0,5,Arbeitsmarktservice Kärnten,Kärntner Berufsförderungsinstitut
+FN247706z,18,1,N:obbinfrastruktur,6133630.08,18,6133630.08,2020-02-28,2026-11-11,1.0,6,ÖBB-Infrastruktur AG,TETRON Zentrale
+N:vitronicmachinevisionvertrieb,46,1,N:autobahnenschnellstrassenfinanzierungs,12149141.01,40,5983351.43,2024-09-19,2026-07-14,1.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"VITRONIC Machine Vision GmbH, Vertrieb"
+GLN9110016193243,6,1,N:bundesrechenzentrum,5937828.0,6,5937828.0,2019-03-18,2024-12-20,1.0,5,Bundesrechenzentrum GmbH,A-Trust Gesellschaft für Sicherheitssysteme im elektronischen Datenverkehr GmbH
+FN199719f,138,1,N:obbinfrastruktur,540129516.33,59,5759336.470000001,2019-05-06,2026-09-01,1.3777777777777778,8,ÖBB-Infrastruktur AG,Weichenwerk Wörth GmbH Vertrieb
+FN358787d,85,1,N:obbinfrastruktur,64260840.56999999,39,5686505.98,2019-05-02,2026-11-15,1.0714285714285714,8,ÖBB-Infrastruktur AG,voestalpine Signaling Austria GmbH Signal- und Sicherungstechnik
+FN64096i,6,1,N:obbinfrastruktur,5343346.82,6,5343346.82,2019-03-26,2021-08-10,2.8333333333333335,3,ÖBB-Infrastruktur AG,"Ing. Hofer Dachdecker, Spengler Zimmerer GesmbH Büro"
+N:alstomtransportdeutschlandfilialebraunschweig,9,1,N:obbtechnischeservices,6086595.25,8,5304595.25,2021-06-02,2024-09-30,1.2222222222222223,2,ÖBB-Technische Services Gesellschaft mbH,Alstom Transport Deutschland GmbH Filiale Braunschweig
+FN371249f,55,1,N:obbinfrastruktur,5536715.430000001,51,5025532.3100000005,2019-05-14,2026-11-16,1.0545454545454545,8,ÖBB-Infrastruktur AG,Peball & Partner Ziviltechniker GmbH Zentrale
+FN590862s,24,1,N:osterreichischepost,11547267.679999998,4,5010273.319999999,2019-12-20,2026-08-04,18.73913043478261,8,Österreichische Post AG,Telekom Building Systems GmbH
+FN447143p,39,1,N:obbinfrastruktur,8648377.75,34,4964887.75,2019-10-07,2026-11-25,1.6153846153846154,8,ÖBB-Infrastruktur AG,GLÜCK Forstservice GmbH. Holzschlägerung/Baumfällung
+GLN9110016248943,6,1,N:energieumweltagenturdeslandesno,4745675.0600000005,6,4745675.0600000005,2021-07-27,2023-07-21,3.0,3,Energie- und Umweltagentur des Landes NÖ,Opel Austria GmbH
+GLN9110016052229,7,1,N:bundesministeriumfurinneres,4682816.0,7,4682816.0,2021-03-25,2025-10-01,1.0,5,Bundesministerium für Inneres,Ulbrichts GmbH
+FN116303i,12,1,N:asfinagmautservice,4921609.67,9,4523068.31,2020-10-05,2026-02-18,1.1666666666666667,7,ASFINAG Maut Service GmbH,"EFKON GmbH, Key-Account-Management"
+N:argelinienzugbeeinflussunglzbzugsicherung,5,1,N:obbinfrastruktur,4443816.18,5,4443816.18,2019-04-11,2020-02-04,1.0,2,ÖBB-Infrastruktur AG,ARGE Linienzugbeeinflussung LZB Zugsicherung
+GLN9110019359110,24,1,N:arbeitsmarktserviceniederosterreich,9864375.64,15,4413170.350000001,2019-01-09,2026-03-17,1.5833333333333333,8,Arbeitsmarktservice Niederösterreich,"""Verein zur Förderung sozialer Kommunikation und Integration  HEBEBÜHNE"""
+GLN9110010230838,5,1,N:republikosterreichbundvertretendurchdieparlamentsdirektion,7443345.67,4,4215137.350000001,2020-11-27,2024-07-18,1.8,3,"Republik Österreich – Bund, vertreten durch die Parlamentsdirektion",Atelier Brückner GmbH
+FN181527b,8,1,N:obbinfrastruktur,5092120.45,7,4145459.21,2019-06-04,2026-04-21,3.125,5,ÖBB-Infrastruktur AG,Zottmann GmbH Restaurierungsarbeiten Österreichweit
+FN528388t,13,1,N:obbinfrastruktur,4390021.029999999,11,4116140.6500000004,2020-05-15,2026-04-24,1.0769230769230769,4,ÖBB-Infrastruktur AG,IDM Ingenieurdienstleistungen und Management GmbH IDM
+N:hurlimannrailtec,11,1,N:obbinfrastruktur,3997735.92,11,3997735.92,2022-06-29,2026-11-17,1.0,5,ÖBB-Infrastruktur AG,Hürlimann - Railtec AG Zentrale
+GLN9110015256314,6,1,N:magistratderstadtwienmagistratsabteilung48,18385379.810000002,1,3916775.81,2020-10-06,2025-07-23,1.1666666666666667,5,Magistrat der Stadt Wien - Magistratsabteilung 48,"Traktorenwerk Lindner Gesellschaft m.b.H.,"
+N:schnauderpartnerbahrgasse14020linz,6,1,N:oberosterreichischegesundheitsholding,3911700.0,6,3911700.0,2020-03-25,2020-05-05,2.3333333333333335,1,Oberösterreichische Gesundheitsholding GmbH,"Schnauder & Partner GmbH, Bahrgasse 1, 4020 Linz"
+FN38983d,30,1,N:obbinfrastruktur,7757532.0,26,3895111.0,2019-04-03,2026-05-21,1.1785714285714286,8,ÖBB-Infrastruktur AG,Metall- und Kunststoffwaren Erzeugungsgesellschaft m.b.H. Lohnfertigung
+FN266778x,13,1,N:obbinfrastruktur,3891735.66,7,3889000.7199999997,2019-09-23,2026-11-09,1.0833333333333333,6,ÖBB-Infrastruktur AG,Frauscher Sensortechnik GmbH
+N:ivecomagirusnutzfahrzeughersteller,6,1,N:osterreichischepostbus,5940687.0,2,3847500.0,2021-01-05,2023-05-26,1.6666666666666667,2,Österreichische Postbus AG,Iveco Magirus AG Nutzfahrzeughersteller
+N:eisenwerkbassum,5,1,N:nuclearengineeringseibersdorf,6005056.0,3,3835924.0,2021-11-17,2026-02-23,1.0,2,NUCLEAR ENGINEERING SEIBERSDORF GMBH,Eisenwerk Bassum GmbH
+FN507664s,12,1,N:bundvertretendurchbmbwf,3759219.84,12,3759219.84,2022-01-04,2025-02-25,1.0,4,"Bund, vertreten durch BMBWF",INTERCOM Austria
+FN223297d,5,1,N:railcargoaustria,3720920.0,5,3720920.0,2020-01-08,2025-11-26,1.0,4,Rail Cargo Austria AG,ALLDATA IT-Systeme GmbH & Co KG
+N:bfisteiermarkggmbh,10,1,N:arbeitsmarktservicesteiermark,4696728.19,8,3355640.19,2024-03-01,2026-07-16,1.0,3,Arbeitsmarktservice Steiermark,bfi Steiermark gGmbH
+FN503444i,44,1,N:obbinfrastruktur,10638966.38,23,3250641.6500000004,2019-10-16,2026-09-24,2.0,8,ÖBB-Infrastruktur AG,EMR Ingenieurbüro für Elektrotechnik Zentrale
+FN380210h,26,1,N:obbinfrastruktur,6414534.7700000005,22,3242222.12,2018-06-26,2026-07-06,1.5769230769230769,9,ÖBB-Infrastruktur AG,Infraconsult GmbH Zentrale
+N:ingmichaelkopetzkybaumanagement,22,1,N:obbinfrastruktur,3915416.95,21,3241241.58,2019-04-09,2026-04-13,1.2272727272727273,8,ÖBB-Infrastruktur AG,Ing. Michael Kopetzky Baumanagement
+FN477307y,34,1,N:obbinfrastruktur,3348142.2299999995,31,3235823.08,2019-10-23,2026-12-03,1.2647058823529411,8,ÖBB-Infrastruktur AG,IKV Beratende Ingenieure GmbH & Co KG Zentrale
+FN192401v,12,1,N:obbtechnischeservices,3203616.6199999996,12,3203616.6199999996,2019-08-21,2026-03-27,1.3333333333333333,7,ÖBB-Technische Services Gesellschaft mbH,Hagn-Technische Elastomere Verkauf
+GLN9110018744986,15,1,N:arbeitsmarktservicekarnten,4807132.73,11,3197004.73,2019-10-25,2024-09-25,1.0,6,Arbeitsmarktservice Kärnten,Mädchenzentrum Klagenfurt
+N:movyonspabidmanagementandbusinessdevelopment,12,1,N:asfinagmautservice,5322136.53,3,3108460.95,2022-06-24,2026-04-02,1.0,5,ASFINAG Maut Service GmbH,"Movyon S.p.A., Bid Management and Business Development"
+N:bodedieturaftersales,21,1,N:obbtechnischeservices,14342985.53,11,3086482.25,2023-01-31,2026-06-08,1.3333333333333333,4,ÖBB-Technische Services Gesellschaft mbH,Bode - Die Tür GmbH Aftersales
+FN61833g,41,1,N:obbinfrastruktur,24845924.73,17,3040094.34,2019-03-13,2026-07-21,1.3414634146341464,8,ÖBB-Infrastruktur AG,ANDRITZ HYDRO GmbH AH Automation/ Protection/ Excitation
+GLN9110016974026,18,1,N:bundesimmobiliengesellschaftmbh,3622447.3200000003,15,3033945.1399999997,2019-07-04,2026-06-17,4.555555555555555,7,Bundesimmobiliengesellschaft m.b.H.,Roland Berghold Bau GmbH
+FN503394k,8,1,N:allgemeineunfallversicherungsanstaltauva,3011280.0,8,3011280.0,2020-08-14,2025-11-18,1.0,6,Allgemeine Unfallversicherungsanstalt (AUVA),CAP-Kindersicherheit GmbH
+FN65678k,84,1,N:autobahnenschnellstrassenfinanzierungs,19732829.08,34,2984082.670000001,2018-03-27,2026-01-30,1.0238095238095237,9,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"MAGEBA Gesellschaft m.b.H., Vertrieb"
+N:learnconsultwebsoftware,32,1,N:austrianpowergrid,4145213.5,26,2930278.5,2021-10-29,2026-07-27,1.1875,6,Austrian Power Grid AG,Learnconsult Web & Software GmbH
+FN515847z,10,1,N:obbbusinesscompetencecenter,3734551.49,4,2789693.49,2021-01-01,2026-09-09,5.8,4,ÖBB Business Competence Center GmbH,NTT DATA Deutschland GmbH
+FN152096x,18,1,N:obbinfrastruktur,45686699.37,3,2781039.7199999997,2020-02-24,2023-07-21,3.2777777777777777,4,ÖBB-Infrastruktur AG,Franz Lederer-Grabner Baugesellschaft mbH Zentrale
+FN176594y,13,1,N:obbtechnischeservices,15504188.649999999,10,2766811.26,2019-04-29,2026-07-20,1.3846153846153846,6,ÖBB-Technische Services Gesellschaft mbH,Burisch Elektronik Bauteile GmbH Eingabesysteme und Elektromechanik
+N:bfiburgenland,22,1,N:arbeitsmarktserviceburgenland,2870111.0,21,2757868.0,2019-06-05,2022-09-07,1.0,4,Arbeitsmarktservice Burgenland,BFI Burgenland
+FN129079y,18,1,N:obbinfrastruktur,2738636.92,18,2738636.92,2019-11-04,2026-09-21,1.2777777777777777,8,ÖBB-Infrastruktur AG,tbw technik & bauwirtschaft ZT GmbH tbw Feldkirchen
+FN281373i,5,1,N:obbinfrastruktur,2703336.68,5,2703336.68,2023-01-31,2026-05-23,1.6,4,ÖBB-Infrastruktur AG,TECTUM GmbH Zentrale Vorarlberg
+N:magkarlfischer,6,1,N:allgemeineunfallversicherungsanstaltauva,2686158.54,6,2686158.54,2020-09-29,2026-03-13,1.0,5,Allgemeine Unfallversicherungsanstalt (AUVA),Mag. Karl Fischer
+N:flangukmenhoferbaugesellschaftmbhk,7,1,N:austrianpowergrid,12845423.29,6,2685739.8499999996,2019-11-25,2024-03-21,3.857142857142857,5,Austrian Power Grid AG,F.Lang u. K.Menhofer Baugesellschaft m.b.H. & Co K
+N:volantetechnischervertrieb,7,1,N:obbtechnischeservices,3689771.08,6,2650778.0,2023-01-30,2026-03-20,1.2857142857142858,3,ÖBB-Technische Services Gesellschaft mbH,Volante GmbH & Co. KG Technischer Vertrieb
+FN353252p,22,1,N:obbinfrastruktur,3390318.39,18,2631497.85,2019-12-09,2025-09-09,1.3636363636363635,6,ÖBB-Infrastruktur AG,Dr. Döller Vermessung Ziviltechniker GmbH Vermessungswesen
+FN40832y,86,1,N:autobahnenschnellstrassenfinanzierungs,22293738.590000004,33,2539769.0300000003,2019-05-20,2026-09-21,2.5697674418604652,8,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Nievelt Ingenieur GmbH Zentrale
+FN549125m,26,1,N:obbinfrastruktur,3814873.4,24,2527711.89,2021-02-23,2026-07-01,1.0384615384615385,6,ÖBB-Infrastruktur AG,ZTZ Ziviltechniker GmbH Hoch.- Tiefbau
+FN85104d,34,1,N:obbtechnischeservices,14512670.64,16,2521180.65,2019-03-06,2026-11-02,1.5,8,ÖBB-Technische Services Gesellschaft mbH,Schaeffler Austria GmbH Sector Railway
+N:msvmetalstudenkaasmaschinenindustrie,5,1,N:obbtechnischeservices,4523181.0,4,2514680.0,2025-02-25,2025-12-18,2.4,1,ÖBB-Technische Services Gesellschaft mbH,"MSV Metal Studenka, a.s. Maschinenindustrie"
+FN358792k,17,1,N:obbinfrastruktur,2840636.15,16,2504207.98,2019-08-13,2026-08-31,1.3529411764705883,8,ÖBB-Infrastruktur AG,Haider und Partner ZT-GmbH Ziviltechnikerges.mbH
+FN144317g,14,1,N:obbtechnischeservices,2444278.0300000003,14,2444278.0300000003,2019-12-11,2025-08-05,1.7857142857142858,7,ÖBB-Technische Services Gesellschaft mbH,HANSA-FLEX Hydraulik GmbH Verkauf
+GLN9110016874944,10,1,N:arbeitsmarktservicetirol,7119460.49,5,2433503.99,2019-05-06,2023-09-26,1.2,4,Arbeitsmarktservice Tirol,BFI Tirol Bildungs GmbH
+FN561194k,26,1,N:obbinfrastruktur,5484247.999999999,21,2427570.4699999997,2021-12-13,2026-12-14,1.1923076923076923,5,ÖBB-Infrastruktur AG,"ingfra GmbH Streckenplanung, Verkehrsplanung, Verkehrswesen, Verkehrswirtschaft"
+N:berufsforderungsinstitutsteiermark,25,1,N:arbeitsmarktservicesteiermark,3275225.63,24,2414596.73,2019-03-01,2025-03-04,1.0,6,Arbeitsmarktservice Steiermark,Berufsförderungsinstitut Steiermark
+GLN9110019144167,30,1,N:arbeitsmarktservicekarnten,4994289.600000001,16,2388289.43,2019-11-15,2026-09-18,1.0,8,Arbeitsmarktservice Kärnten,"Kärntner Baumeisterverband, Bauhütte - Lehrbauhof"
+FN98971x,6,1,N:obbinfrastruktur,2378610.4099999997,6,2378610.4099999997,2019-12-19,2025-04-03,2.6666666666666665,4,ÖBB-Infrastruktur AG,Schmitzer Dach & Bau GmbH Hochbau
+N:argewahringergurtel97bohmpittelbrausewetter,8,1,N:wahringergurtel97errichtungverwaltung,2358248.29,8,2358248.29,2022-10-21,2022-10-21,1.0,1,Währinger Gürtel 97 Errichtung und Verwaltung GmbH & Co KG,ARGE Währinger Gürtel 97 Böhm-Pittel Brausewetter
+GLN9110017384701,36,1,N:arbeitsmarktservicesalzburg,4478274.08,31,2344311.54,2019-07-04,2025-12-02,1.0,7,Arbeitsmarktservice Salzburg,inspire GmbH
+FN226689t,21,1,N:obbinfrastruktur,3098093.1800000006,19,2343919.06,2019-05-13,2025-04-28,1.7,7,ÖBB-Infrastruktur AG,Potyka & Partner ZT GmbH Zentrale
+N:vanderlandeindustries,5,1,N:flughafenwien,2330909.55,5,2330909.55,2019-10-29,2026-05-18,1.0,4,Flughafen Wien AG,Vanderlande Industries GmbH & Co. KG
+N:msvmetalstudenkaasmsvmetalstudenkaas,15,1,N:obbtechnischeservices,2314981.0,15,2314981.0,2019-06-25,2024-07-15,1.9333333333333333,6,ÖBB-Technische Services Gesellschaft mbH,MSV Metal Studénka a.s. MSV Metal Studénka a.s.
+N:industriekletterfirmaalpinpur,10,1,N:obbinfrastruktur,2652880.0,9,2306400.0,2020-03-24,2026-06-26,4.5,7,ÖBB-Infrastruktur AG,Industriekletter Firma Alpinpur Zentrale
+N:drmauricdrmauric,11,1,N:obbtechnischeservices,2269775.59,11,2269775.59,2022-02-28,2026-06-10,1.0,5,ÖBB-Technische Services Gesellschaft mbH,dr.mauric gmbh dr.mauric gmbH
+FN332843a,19,1,N:obbtechnischeservices,11313158.06,12,2262445.5,2019-04-01,2026-08-03,1.263157894736842,8,ÖBB-Technische Services Gesellschaft mbH,Liebherr Transportation Systems GmbH & Co KG Service
+FN463492g,21,1,N:obbinfrastruktur,2253963.24,21,2253963.24,2019-05-13,2023-10-20,1.1428571428571428,5,ÖBB-Infrastruktur AG,"Hengl & Pinter, Ziviltechniker Gesellschaft m.b.H. Zentrale"
+FN244531f,34,1,N:obbinfrastruktur,8275898.460000001,20,2207579.94,2019-04-05,2026-04-21,1.5,8,ÖBB-Infrastruktur AG,tb Gruber Technisches Büro GmbH Zentrale
+N:planungsburobaumertpeschoshochbautiefbauverkehrsanlagenfreianlageninneneinrichtungen,11,1,N:obbtechnischeservices,2199119.4699999997,11,2199119.4699999997,2019-09-03,2022-10-03,1.8181818181818181,4,ÖBB-Technische Services Gesellschaft mbH,"Planungsbüro Baumert & Peschos GmbH Hochbau, Tiefbau, Verkehrsanlagen, Freianlagen, Inneneinrichtungen"
+FN124208i,5,1,N:obbtechnischeservices,3211591.29,4,2160817.76,2020-07-17,2026-05-05,3.0,4,ÖBB-Technische Services Gesellschaft mbH,BAUER Spezialtiefbau Ges.m.b.H. Spezialtiefbau
+GLN9110025228851,23,1,N:arbeitsmarktserviceburgenland,2313836.0,22,2153069.0,2019-05-22,2026-11-17,1.0,7,Arbeitsmarktservice Burgenland,spinup GmbH
+FN399879h,10,1,N:obbinfrastruktur,2133668.9699999997,10,2133668.9699999997,2021-11-16,2024-10-29,1.4,4,ÖBB-Infrastruktur AG,Karer Bau GmbH Zentrale
+FN287251d,19,1,N:obbinfrastruktur,3996982.2900000005,16,2115074.96,2019-06-24,2025-12-18,1.368421052631579,6,ÖBB-Infrastruktur AG,Infraplan ZT-GmbH ZNL Innsbruck
+FN479639b,8,1,N:obbinfrastruktur,4070471.89,6,2106139.4499999997,2022-11-29,2026-05-12,3.0,5,ÖBB-Infrastruktur AG,Schlosserei Rohner Metallbau-Schlosser-Stahlbauarbeiten
+N:bhcgummimetallvertriebsales,9,1,N:obbtechnischeservices,3540699.8899999997,8,2105199.8899999997,2023-06-22,2025-02-28,1.0,3,ÖBB-Technische Services Gesellschaft mbH,BHC Gummi-Metall GmbH Vertrieb/Sales
+FN275145a,5,1,N:obbtechnischeservices,2103230.46,5,2103230.46,2020-07-20,2024-07-02,1.4,4,ÖBB-Technische Services Gesellschaft mbH,ebm-papst Motoren & Ventilatoren GmbH Zentrale
+GLN9110016130804,23,1,N:arbeitsmarktserviceniederosterreich,2099267.28,23,2099267.28,2019-12-10,2025-02-20,1.0,6,Arbeitsmarktservice Niederösterreich,KAIPO EDV-Informationstechnik Ges.m.b.H.
+FN419906i,20,1,N:obbinfrastruktur,3239092.14,18,2094023.4700000002,2020-09-08,2026-07-08,1.8,7,ÖBB-Infrastruktur AG,TPU Baumanagement GmbH TPU Baumanagement GmbH
+GLN9110019124473,23,1,N:arbeitsmarktservicesteiermark,2078178.1800000002,23,2078178.1800000002,2020-07-30,2026-05-22,1.0,7,Arbeitsmarktservice Steiermark,Ländliches Fortbildungsinstitut (LFI) Steiermark
+N:technischeuniversitatgrazinstitutfureisenbahnwesenverkehrswirtschaft,9,1,N:obbinfrastruktur,2064563.81,9,2064563.81,2019-04-02,2025-11-11,1.0,5,ÖBB-Infrastruktur AG,Technische Universität Graz Institut für Eisenbahnwesen und Verkehrswirtschaft
+FN519507g,16,1,N:obbinfrastruktur,2217110.87,15,2060922.3399999999,2019-12-02,2026-10-29,1.0625,7,ÖBB-Infrastruktur AG,WH Ingenieure GmbH Zentrale
+GLN9110024244531,25,1,N:arbeitsmarktservicesalzburg,2057013.33,25,2057013.33,2019-07-25,2023-06-19,1.0,5,Arbeitsmarktservice Salzburg,PRO MENTE SALZBURG gemeinnützige Gesellschaft für Integration m.b.H.
+FN361518w,5,1,N:verbund,2000985.0,5,2000985.0,2019-09-18,2020-12-14,1.0,2,VERBUND AG,Fuchs Helmut
+FN287145y,15,1,N:obbinfrastruktur,3395173.35,13,1937478.69,2019-09-11,2026-07-24,1.3333333333333333,8,ÖBB-Infrastruktur AG,Reisinger & Partner ZT GmbH Ingenieurbüro Hoch- und Tiefbau
+GLN9110016633671,13,1,N:arbeitsmarktservicevorarlberg,3099044.1,8,1915709.21,2019-03-15,2022-04-26,1.3076923076923077,4,Arbeitsmarktservice Vorarlberg,COMINO Unternehmensberatung Erwachsenenbildung GmbH
+FN299316x,15,1,N:obbinfrastruktur,3535862.2300000004,13,1888437.18,2019-10-17,2026-01-20,1.2,8,ÖBB-Infrastruktur AG,Heinrich + Hudritsch ZT GmbH Tragwerksplanung
+N:efgturbinenukwanlagenbaugesmbhturbinenbau,12,1,N:obbinfrastruktur,1875447.1900000002,12,1875447.1900000002,2019-11-15,2026-09-30,1.6666666666666667,6,ÖBB-Infrastruktur AG,EFG Turbinen u. KW-Anlagenbau Ges.m.b.H. & Co. KG. Turbinenbau
+GLN9110015970623,9,1,N:arbeitsmarktserviceoberosterreich,2751112.1,6,1849215.43,2019-10-21,2022-10-14,1.0,4,Arbeitsmarktservice Oberösterreich,Bildungszentrum Lenzing GmbH
+FN504874m,10,1,N:obbinfrastruktur,1839437.43,10,1839437.43,2019-05-21,2024-12-06,1.3,5,ÖBB-Infrastruktur AG,ET Schafzahl e.U. ET Schafzahl
+FN370125b,7,1,N:obbtechnischeservices,1827544.8599999999,7,1827544.8599999999,2019-07-22,2024-05-08,1.1428571428571428,5,ÖBB-Technische Services Gesellschaft mbH,Polytec Group Sales Department
+FN37365z,5,1,N:obbinfrastruktur,1824679.52,5,1824679.52,2020-08-11,2026-11-04,3.0,4,ÖBB-Infrastruktur AG,Kusolitsch Aluminium- u. Stahlkonstruktionen GesmbH Zentrale
+FN106109v,22,1,N:obbtechnischeservices,9368878.7,14,1820492.0,2019-04-02,2026-06-12,1.1,7,ÖBB-Technische Services Gesellschaft mbH,ContiTech Kautschuk- und KunststoffvertriebsgmbH Verkauf
+FN371779i,20,1,N:obbinfrastruktur,2257037.21,19,1818713.95,2019-06-18,2026-08-06,1.8,6,ÖBB-Infrastruktur AG,Wohlschlager & Redl Sanierung & Service GmbH & COKG Sanierung & Service
+N:psiminesroadsbereichmaintenanceroads,5,1,N:autobahnenschnellstrassenfinanzierungs,1792562.5,5,1792562.5,2021-12-14,2024-12-18,1.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"PSI Mines&Roads GmbH, Bereich Maintenance und Roads"
+N:unitedsecurityproviders,7,1,N:obbinfrastruktur,1770782.41,7,1770782.41,2021-07-26,2026-02-26,,6,ÖBB-Infrastruktur AG,United Security Providers AG
+N:architektdifloriankopetzkyhochbau,14,1,N:obbinfrastruktur,1767956.4100000001,14,1767956.4100000001,2019-03-16,2025-10-20,1.1428571428571428,7,ÖBB-Infrastruktur AG,Architekt DI Florian Kopetzky Hochbau
+N:smwspezialmaschinenwerkzeugbauvertrieb,11,1,N:obbtechnischeservices,1718821.01,11,1718821.01,2019-05-28,2024-10-15,1.0,6,ÖBB-Technische Services Gesellschaft mbH,SMW Spezialmaschinen und Werkzeugbau GmbH & Co. KG Vertrieb
+N:zffriedrichshafenkeyaccountmanagementrailwaysaleseurope1tcsb1,13,1,N:obbtechnischeservices,10093077.18,12,1692431.18,2019-04-09,2024-01-17,1.0769230769230769,3,ÖBB-Technische Services Gesellschaft mbH,"ZF Friedrichshafen AG Key Account Management Railway, Sales Europe 1, TCSB-1"
+FN316230w,10,1,N:kelagenergiewarme,1803214.8199999998,9,1677929.2599999998,2019-05-29,2026-04-28,1.9,7,KELAG Energie & Wärme GmbH,GRÜBL-Automatisierungstechnik GmbH
+GLN9110017640692,22,1,N:arbeitsmarktservicewien,1672847.4,22,1672847.4,2019-07-30,2026-08-05,1.0,8,Arbeitsmarktservice Wien,basilica die organisationsplattform für bildung KG
+GLN9110018789116,5,1,N:arbeitsmarktservicekarnten,1941950.0,4,1660700.0,2020-01-07,2025-12-15,1.0,4,Arbeitsmarktservice Kärnten,Arbeitsvereinigung der Sozialhilfe Kärntens
+N:dorisfriedlforstunternehmeneu,16,1,N:niederosterreichischeverkehrsorganisationsgesmbhnovog,1654178.93,16,1654178.93,2020-02-17,2026-09-08,1.625,7,Niederösterreichische  Verkehrsorganisationsges. m.b.H. (NÖVOG),Doris Friedl Forstunternehmen e.U.
+GLN9110018318217,6,1,N:arbeitsmarktserviceniederosterreich,2382935.94,4,1653286.53,2019-06-26,2026-01-05,1.0,5,Arbeitsmarktservice Niederösterreich,Ökokreis
+GLN9110016649375,5,1,N:technischeuniversitatwien,3523959.0,3,1645196.0,2019-07-17,2023-10-18,1.4,2,Technische Universität Wien,IBG Innovatives Betriebliches Gesundheitsmanagement GmbH
+FN485756y,13,1,N:obbinfrastruktur,1632224.35,13,1632224.35,2020-06-02,2026-01-08,1.4615384615384615,7,ÖBB-Infrastruktur AG,SEN Architekten ZT OG Hochbau (Architektur)
+FN435800h,5,1,N:obbinfrastruktur,4923107.3,3,1630622.81,2019-06-27,2023-02-07,2.4,3,ÖBB-Infrastruktur AG,Granit Stahl-Metallbau GmbH Granit Stahl-Metallbau GmbH
+N:dialogbildungsberatungsinstitut,9,1,N:arbeitsmarktserviceburgenland,2548010.0,3,1629020.0,2019-05-15,2025-11-10,2.0,5,Arbeitsmarktservice Burgenland,DIALOG Bildungs- und Beratungsinstitut GmbH
+N:akgthermotechnikinternationalvertrieb,11,1,N:obbtechnischeservices,2324543.64,10,1626447.6400000001,2019-06-25,2026-08-13,1.4545454545454546,6,ÖBB-Technische Services Gesellschaft mbH,AKG Thermotechnik International GmbH & Co. KG Vertrieb
+FN247080d,14,1,N:obbinfrastruktur,3805862.49,13,1614818.25,2019-09-12,2026-08-18,1.2857142857142858,8,ÖBB-Infrastruktur AG,stoll.wagner+partner architektur ZTgmbH Zentrale
+N:afredheydvertrieb,6,1,N:obbtechnischeservices,1609847.0,6,1609847.0,2022-11-21,2026-03-18,1.3333333333333333,4,ÖBB-Technische Services Gesellschaft mbH,Afred Heyd GmbH Vertrieb
+FN321889t,5,1,N:obbinfrastruktur,1602020.9900000002,5,1602020.9900000002,2021-04-07,2026-02-23,1.6,3,ÖBB-Infrastruktur AG,DAS STEIN PROJEKT GmbH Zentrale
+GLN9110007109857,9,1,N:oesterreichischebanknotensicherheitsdruck,16495712.1,7,1593912.1,2022-07-22,2026-06-23,1.1111111111111112,4,Oesterreichische Banknoten- und Sicherheitsdruck GmbH,Koenig & Bauer Banknote Solutions SA
+FN274046i,12,1,N:obbinfrastruktur,1676972.2000000002,11,1587920.7000000002,2019-10-07,2023-01-11,1.5,5,ÖBB-Infrastruktur AG,Witrisal ZT GmbH Witrisal ZT GmbH
+FN247488d,15,1,N:obbinfrastruktur,3418030.67,13,1583336.12,2019-03-14,2026-04-21,1.4,7,ÖBB-Infrastruktur AG,Architekturbüro Kampits & Gamerith ZT-GmbH Hochbau
+FN605964z,12,1,N:obbinfrastruktur,1575691.6,12,1575691.6,2023-07-18,2026-06-07,1.3333333333333333,4,ÖBB-Infrastruktur AG,Ingenieurbüro GAED GmbH Ingenieurbüro GAED GmbH
+FN612218x,13,1,N:obbinfrastruktur,1861509.5,12,1568859.52,2024-02-19,2026-10-29,1.0769230769230769,3,ÖBB-Infrastruktur AG,pk stabil engineering zt gmbh Zentrale
+N:ibbrandner,21,1,N:autobahnenschnellstrassenfinanzierungs,2249215.0,19,1565345.0,2019-03-11,2025-02-11,3.857142857142857,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,IB-Brandner Zentrale
+GLN9110017873434,16,1,N:arbeitsmarktservicewien,1544711.0499999998,16,1544711.0499999998,2019-03-28,2026-01-07,1.0,7,Arbeitsmarktservice Wien,Intercom Bildungs- und Beratungszentrum GmbH
+FN594640x,10,1,N:obbinfrastruktur,1653254.7100000002,9,1544629.71,2023-05-30,2026-06-12,1.4,4,ÖBB-Infrastruktur AG,RVP GmbH & Co KG Zentrale
+FN470175i,9,1,N:obbinfrastruktur,1531789.0,9,1531789.0,2019-11-15,2021-09-13,1.0,3,ÖBB-Infrastruktur AG,Novetus Hauptquartier
+N:trelleborgantivibrationsolutionsgermanysalesrailway,8,1,N:obbtechnischeservices,1525735.2000000002,8,1525735.2000000002,2019-05-21,2026-01-20,1.25,5,ÖBB-Technische Services Gesellschaft mbH,Trelleborg Antivibration Solutions Germany GmbH Sales Railway
+FN114329g,5,1,N:landeskrankenanstaltenbetriebsgesellschaftkabeg,1525590.9200000002,5,1525590.9200000002,2019-11-15,2026-04-21,2.4,5,Landeskrankenanstalten-Betriebsgesellschaft - KABEG,Firma Dolinschek
+FN478878h,10,1,N:obbinfrastruktur,1705510.85,9,1500864.74,2019-12-04,2026-08-17,2.3,6,ÖBB-Infrastruktur AG,Welisch + Engl GmbH & Co KG Zentrale
+FN597271s,15,1,N:obbinfrastruktur,1700785.25,13,1485886.75,2023-03-27,2026-07-08,1.4,4,ÖBB-Infrastruktur AG,Safe & Smart Solutions ZT GmbH Zentrale Tirol
+GLN9110023950495,9,1,N:siliconaustrialabs,1458624.0,9,1458624.0,2019-05-20,2026-03-18,1.1111111111111112,6,Silicon Austria Labs GmbH,Comsol Multiphysics GmbH
+N:schwarzholzschwarzhubert,6,1,N:obbtechnischeservices,1447100.0,6,1447100.0,2020-09-14,2026-02-03,2.6666666666666665,5,ÖBB-Technische Services Gesellschaft mbH,Schwarz Holz GmbH Schwarz Hubert
+GLN9110018466024,17,1,N:arbeitsmarktservicesalzburg,1417623.0699999998,17,1417623.0699999998,2019-11-13,2022-11-07,1.0,4,Arbeitsmarktservice Salzburg,BAUAkademie Lehrbauhof Salzburg
+GLN9110017196601,20,1,N:arbeitsmarktservicesteiermark,1408217.43,20,1408217.43,2019-06-18,2026-04-10,1.0,8,Arbeitsmarktservice Steiermark,Qualifizierungsagentur Oststeiermark GmbH
+N:jblaschkewehrtechnik,8,1,N:republikosterreichvertretendurchdiebundesministerinfurlandesverteidigung,1405609.3,8,1405609.3,2020-10-21,2025-02-19,1.0,5,REPUBLIK ÖSTERREICH vertreten durch die Bundesministerin für Landesverteidigung,J. Blaschke Wehrtechnik GmbH
+GLN9110018951704,23,1,N:arbeitsmarktserviceniederosterreich,33401041.83,20,1400306.04,2019-03-14,2025-09-08,1.0,6,Arbeitsmarktservice Niederösterreich,Berufsförderungsinstitut Niederösterreich
+FN233954a,16,1,N:asfinagmautservice,1388104.9900000002,16,1388104.9900000002,2020-04-28,2026-01-14,1.0,7,ASFINAG Maut Service GmbH,"CAT Traffic Cichon Automatisierungstechnik GmbH, Verkehrstechnik"
+GLN9110015311846,10,1,N:bundesimmobiliengesellschaftmbh,1382910.6,10,1382910.6,2020-04-14,2026-01-27,3.9,5,Bundesimmobiliengesellschaft m.b.H.,"Gallzeiner Luft-, Staub- und Abgastechnik GmbH"
+N:gewatechnikmaschinenbau,18,1,N:obbtechnischeservices,1383695.27,16,1369750.27,2019-05-22,2026-09-29,3.7222222222222223,5,ÖBB-Technische Services Gesellschaft mbH,GEWA-Technik Maschinenbau GmbH Zentrale
+GLN9110016685663,5,1,N:arbeitsmarktservicetirol,2129109.5999999996,4,1318524.2999999998,2019-04-29,2023-12-28,1.0,3,Arbeitsmarktservice Tirol,KAOS Bildungsservice - Gemeinnützige GmbH
+N:smarttechnologiesmanagementberatungsbeteiligungsgmbh,13,1,N:austrianpowergrid,1378594.0,12,1317196.0,2022-01-14,2024-11-20,1.0,3,Austrian Power Grid AG,smart technologies Management Beratungs- und BeteiligungsgmbH
+FN325309x,10,1,N:obbinfrastruktur,2133834.89,9,1314408.6,2023-04-11,2025-09-01,1.0,3,ÖBB-Infrastruktur AG,Context KG Geschäftsführung
+FN115018w,27,1,N:obbtechnischeservices,8728458.290000001,19,1310503.3,2019-03-20,2025-05-08,1.0,6,ÖBB-Technische Services Gesellschaft mbH,STABEG APPARATEBAU GMBH Verkauf
+FN505071b,21,1,N:autobahnenschnellstrassenfinanzierungs,1963541.0,18,1305776.0,2019-12-20,2024-08-26,3.8095238095238093,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,IHHI Ingenieurbüro e.U. Stadtbüro Neulengbach
+FN37122t,6,1,N:obbtechnischeservices,1293387.87,6,1293387.87,2019-05-16,2021-12-31,1.5,3,ÖBB-Technische Services Gesellschaft mbH,SCHIESSL Kältegesellschaft m.b.H. Verkauf
+N:promentesalzburggemeinnutzigegesellschaftfurarbeitsrehabilitationmbh,15,1,N:arbeitsmarktservicesalzburg,1293056.4,15,1293056.4,2023-11-24,2025-11-21,1.0,3,Arbeitsmarktservice Salzburg,PRO MENTE SALZBURG Gemeinnützige Gesellschaft für Arbeitsrehabilitation m.b.H.
+FN464117a,6,1,N:obbinfrastruktur,1292960.5399999998,6,1292960.5399999998,2020-03-30,2026-10-28,1.8333333333333333,5,ÖBB-Infrastruktur AG,Tauchner Montage & Personalservice GmbH Zentrale
+FN242073s,17,1,N:obbinfrastruktur,329315532.25,4,1292578.55,2021-06-29,2026-07-03,3.411764705882353,5,ÖBB-Infrastruktur AG,Rhomberg Sersa Bahntechnik GmbH Bahnbau und Ausrüstung
+N:ingenieurburofischeringenieurburofischer,15,1,N:autobahnenschnellstrassenfinanzierungs,1281933.26,15,1281933.26,2020-03-16,2026-06-24,3.1333333333333333,7,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Ingenieurbüro Fischer Ingenieurbüro Fischer
+GLN9110018056980,13,1,N:republikosterreichvertretendurchdiebundesministerinfurlandesverteidigung,21253863.0,11,1272896.04,2024-09-20,2026-11-16,1.0833333333333333,3,REPUBLIK ÖSTERREICH vertreten durch die Bundesministerin für Landesverteidigung,GPK public GmbH
+N:secheronsecheron,10,1,N:obbtechnischeservices,2805157.4,9,1266157.4,2019-12-13,2024-03-18,1.2,6,ÖBB-Technische Services Gesellschaft mbH,Secheron SA Secheron SA
+N:gmhpruftechnik,5,1,N:obbtechnischeservices,1264485.0,5,1264485.0,2019-07-29,2026-03-23,1.0,5,ÖBB-Technische Services Gesellschaft mbH,GMH Prüftechnik GmbH Zentrale
+FN101408f,5,1,N:obbinfrastruktur,1262685.8900000001,5,1262685.8900000001,2020-03-17,2022-05-05,1.2,3,ÖBB-Infrastruktur AG,Rittal GmbH Zentrale
+FN555907k,14,1,N:obbinfrastruktur,1847164.1199999999,12,1260315.73,2022-01-10,2026-08-18,3.4285714285714284,5,ÖBB-Infrastruktur AG,Stangl-Bau GmbH Hoch- u. Tiefbau
+N:schunktransitsystemsschunktransitsystems,6,1,N:obbtechnischeservices,1258715.22,6,1258715.22,2021-11-11,2025-11-21,1.0,5,ÖBB-Technische Services Gesellschaft mbH,Schunk Transit Systems GmbH Schunk Transit Systems GmbH
+N:stellasetznagelburowien,13,1,N:obbinfrastruktur,1257888.6,13,1257888.6,2019-04-23,2024-07-08,1.0,6,ÖBB-Infrastruktur AG,STELLA & SETZNAGEL GmbH Büro Wien
+N:cafvertriebsales,45,1,N:obbtechnischeservices,88581434.16,14,1257143.0,2019-06-24,2025-07-22,2.6222222222222222,7,ÖBB-Technische Services Gesellschaft mbH,CAF Vertrieb / Sales
+GLN9110019167135,13,1,N:arbeitsmarktservicewien,1257003.69,13,1257003.69,2020-02-18,2025-12-03,1.0,6,Arbeitsmarktservice Wien,"Österreichische Jungarbeiterbewegung, ÖJAB"
+FN332388g,16,1,N:obbinfrastruktur,1239924.0,16,1239924.0,2019-04-09,2025-03-18,1.5,7,ÖBB-Infrastruktur AG,Tauchner OG  Zentrale
+FN351267w,6,1,N:obbinfrastruktur,1231143.76,6,1231143.76,2020-03-28,2022-06-13,3.1666666666666665,3,ÖBB-Infrastruktur AG,E.Rainalter Heizung-Sanitäre-Lüftung GmbH Zentrale
+N:mtcvertrieb,10,1,N:obbtechnischeservices,1224476.16,10,1224476.16,2021-10-25,2026-04-14,1.3,4,ÖBB-Technische Services Gesellschaft mbH,MTC Vertrieb
+GLN9110010320126,15,1,N:arbeitsmarktserviceniederosterreich,1310564.38,14,1220045.38,2020-12-01,2025-02-05,1.0666666666666667,5,Arbeitsmarktservice Niederösterreich,Grassberger Peter
+N:mosdorfergesellschaftmbh,8,1,N:austrianpowergrid,11407809.25,7,1212119.0699999998,2020-03-11,2023-11-21,1.875,3,Austrian Power Grid AG,Mosdorfer Gesellschaft m.b.H.
+FN171131p,8,1,N:obbinfrastruktur,2080047.4300000002,6,1207494.38,2021-06-08,2026-04-20,2.0,5,ÖBB-Infrastruktur AG,AIGNER Natur- und Kunststeinwerk GmbH Zentrale
+FN186868g,8,1,N:obbtechnischeservices,6154352.75,6,1193516.5,2019-04-01,2026-03-03,2.375,6,ÖBB-Technische Services Gesellschaft mbH,Bernhard Kinzl GmbH Verkauf Ersatzteile
+FN391135z,14,1,N:obbinfrastruktur,1189736.79,14,1189736.79,2019-05-02,2025-03-26,1.0,6,ÖBB-Infrastruktur AG,Vill Ziviltechniker GmbH Filiale Wien
+FN538354y,19,1,N:obbinfrastruktur,3025927.65,10,1173155.64,2021-03-26,2026-04-09,2.263157894736842,6,ÖBB-Infrastruktur AG,TEPB GmbH Zentrale
+N:guflermetall,5,1,N:obbinfrastruktur,3382943.0,4,1170888.0,2019-10-07,2026-12-09,2.6,4,ÖBB-Infrastruktur AG,Gufler Metall KG Zentrale
+FN179572b,6,1,N:allgemeineunfallversicherungsanstaltauva,1150600.0,6,1150600.0,2025-11-27,2026-09-17,1.0,2,Allgemeine Unfallversicherungsanstalt (AUVA),Meierhofer Österreich GmbH
+FN581768t,13,1,N:obbinfrastruktur,1332706.2999999998,12,1150261.04,2023-08-16,2026-04-29,1.0,4,ÖBB-Infrastruktur AG,BauIN Österreich GmbH BauIN Österreich GmbH
+FN221284v,7,1,N:obbtechnischeservices,1617996.31,6,1144932.92,2019-06-28,2022-11-22,1.3333333333333333,4,ÖBB-Technische Services Gesellschaft mbH,"Rail Services International Austria GmbH Konzeptentwicklung, Integration und Service von Brandschutzsystemen in Schienenfahrzeugen"
+N:mahleindustrialthermalsystemssalessupport,10,1,N:obbtechnischeservices,3663692.6399999997,8,1135707.1600000001,2019-07-05,2025-12-18,1.1,4,ÖBB-Technische Services Gesellschaft mbH,MAHLE Industrial Thermal Systems GmbH & Co. KG Sales Support
+FN533100x,6,1,N:obbinfrastruktur,1134900.0,6,1134900.0,2022-10-05,2025-09-22,1.0,4,ÖBB-Infrastruktur AG,SG-Bauconsult SG-Bauconsult
+GLN9110018469322,8,1,N:arbeitsmarktservicesalzburg,2125339.64,6,1132581.7,2019-05-28,2021-12-13,1.0,3,Arbeitsmarktservice Salzburg,Technisches Ausbildungszentrum TAZ Mitterberghütten
+FN293515s,7,1,N:obbtechnischeservices,2615282.04,6,1118752.04,2019-06-04,2025-03-14,1.4285714285714286,5,ÖBB-Technische Services Gesellschaft mbH,AEC Industrieservice GmbH Engineering
+FN630388t,11,1,N:obbinfrastruktur,1115834.91,11,1115834.91,2024-07-31,2026-09-10,1.4545454545454546,3,ÖBB-Infrastruktur AG,"Schanner - Erdbau e.U. Erdbau, Mäharbeiten, Schneeräumung"
+N:camundaservices,5,1,N:bundesrechenzentrum,1114500.02,5,1114500.02,2020-04-30,2023-03-30,1.0,4,Bundesrechenzentrum GmbH,Camunda Services GmbH
+FN273761s,8,1,N:verbund,1104175.31,8,1104175.31,2022-10-03,2024-04-15,1.125,3,VERBUND AG,G.A. Service GmbH
+FN435075t,47,1,N:autobahnenschnellstrassenfinanzierungs,34063289.46,14,1095816.5,2019-03-26,2026-02-23,3.3617021276595747,8,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,tz baumanagement gmbh tz-Graz
+N:ingmartinumgeher,8,1,N:obbinfrastruktur,1095323.48,8,1095323.48,2019-09-27,2026-04-13,1.0,6,ÖBB-Infrastruktur AG,Ing. Martin Umgeher Firmenhauptsitz
+N:fgh,11,1,N:austrianpowergrid,1081454.0,11,1081454.0,2022-06-21,2026-04-16,1.0,5,Austrian Power Grid AG,FGH GmbH
+N:goodyinternationalhongkong,7,1,N:osterreichischepost,1162493.2999999998,6,1077130.1,2019-07-18,2022-12-18,1.0,4,Österreichische Post AG,Goody International (HongKong) LTD
+FN283907k,7,1,N:obbinfrastruktur,1071352.23,7,1071352.23,2019-09-23,2025-12-18,1.0,6,ÖBB-Infrastruktur AG,MAB Architektur & Projektmanagement GmbH Projektleitung
+FN185023v,5,1,N:obbinfrastruktur,1059201.1,5,1059201.1,2019-12-23,2026-04-28,1.8,5,ÖBB-Infrastruktur AG,Lagerhaus Bau-Service Oberösterreich-Linz
+FN203197w,7,1,N:obbinfrastruktur,1423111.26,6,1053144.52,2021-05-10,2025-01-09,2.2857142857142856,4,ÖBB-Infrastruktur AG,dhk CONSTRUCTIV  Zentrale
+FN417431w,8,1,N:obbinfrastruktur,1052524.54,8,1052524.54,2019-06-19,2026-03-31,2.0,7,ÖBB-Infrastruktur AG,KILA Metallbau GmbH Zentrale
+N:voestalpinegiessereitraisengiesserei,5,1,N:obbtechnischeservices,2474756.0,4,1049755.0,2019-08-08,2025-08-01,1.2,4,ÖBB-Technische Services Gesellschaft mbH,voestalpine Giesserei Traisen GmbH Giesserei
+FN292998f,15,1,N:autobahnenschnellstrassenfinanzierungs,1043893.0,15,1043893.0,2020-08-28,2025-09-23,2.6666666666666665,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Rene Posch Bau GmbH Rene Posch Bau GmbH
+FN390612f,7,1,N:allgemeineunfallversicherungsanstaltauva,1037655.0,7,1037655.0,2019-12-13,2025-08-07,1.0,7,Allgemeine Unfallversicherungsanstalt (AUVA),Vogel & Salzmann OG
+FN212104v,15,1,N:obbinfrastruktur,1029940.1299999999,15,1029940.1299999999,2019-03-20,2023-04-24,1.0,4,ÖBB-Infrastruktur AG,Ludwigstorff & Hösel OG Zentrale
+FN284123d,6,1,N:obbinfrastruktur,1563022.4400000002,5,1027279.8,2019-06-19,2025-01-09,1.5,4,ÖBB-Infrastruktur AG,Lorenz Consult GmbH Lorenz Consult GmbH
+N:sius,6,1,N:republikosterreichvertretendurchdiebundesministerinfurlandesverteidigung,1025228.38,6,1025228.38,2021-02-10,2025-02-10,1.0,4,REPUBLIK ÖSTERREICH vertreten durch die Bundesministerin für Landesverteidigung,Sius AG
+N:polstgesellschaftmbh,8,1,N:austrianpowergrid,5347770.17,5,1023905.3300000001,2020-03-10,2026-08-25,2.75,5,Austrian Power Grid AG,Polst Gesellschaft m.b.H.
+FN582891v,6,1,N:obbinfrastruktur,1228466.08,5,1023136.48,2023-04-13,2026-03-31,1.6666666666666667,4,ÖBB-Infrastruktur AG,PS Baumanagement GmbH PS Baumanagement GmbH
+GLN9110017040157,5,1,N:arbeitsmarktserviceniederosterreich,1246338.6,4,1014105.4,2019-12-30,2024-12-10,1.0,5,Arbeitsmarktservice Niederösterreich,Schloss Haindorf Hotelbetriebs GmbH
+FN393205v,19,1,N:obbtechnischeservices,6366008.15,9,1000304.91,2019-03-29,2026-03-03,1.368421052631579,8,ÖBB-Technische Services Gesellschaft mbH,Thomas Sulzer GmbH Verkauf
+FN246443t,11,1,N:obbtechnischeservices,4499144.01,10,1000264.0,2020-11-09,2026-01-19,1.0909090909090908,6,ÖBB-Technische Services Gesellschaft mbH,Tepro Elektroisolierstoffe und Industrietechnik GmbH Tepro Elektroisolierstoffe und Industrietechnik GmbH.
+GLN9110015624663,6,1,N:fondssozialeswien,1079422.74,5,998050.74,2022-05-31,2025-07-18,1.3333333333333333,3,Fonds Soziales Wien,Neumayer Bau Ges.m.b.H.
+FN205523s,10,1,N:obbtechnischeservices,993853.12,10,993853.12,2020-02-10,2026-09-18,1.7,5,ÖBB-Technische Services Gesellschaft mbH,Hydraulikdienst Monsberger GesmbH Verkauf
+GLN9110018138044,7,1,N:arbeitsmarktservicekarnten,1285206.04,6,984052.0,2019-11-22,2023-11-21,1.0,5,Arbeitsmarktservice Kärnten,Die Kärntner Volkshochschulen
+N:alstombelgiumetcs,5,1,N:obbtechnischeservices,983956.0800000001,5,983956.0800000001,2019-03-11,2020-08-03,1.0,2,ÖBB-Technische Services Gesellschaft mbH,ALSTOM BELGIUM SA ETCS
+GLN9110016933801,7,1,N:bundesimmobiliengesellschaftmbhvertretendurchunternehmensbereichschulen,2144426.4699999997,5,973394.77,2019-06-13,2026-06-10,5.142857142857143,5,Bundesimmobiliengesellschaft m.b.H. vertreten durch Unternehmensbereich Schulen,M-TEG Montage Team Elektrotechnik GmbH
+FN33245s,5,1,N:obbinfrastruktur,972412.01,5,972412.01,2019-12-10,2024-10-23,1.0,5,ÖBB-Infrastruktur AG,ASSA ABLOY Austria GmbH Zentrale
+N:diplingpeterhfischerztburoingenieurkonsulentfelektrotechnikfirmensitz,15,1,N:obbinfrastruktur,2116729.12,10,969057.16,2019-04-30,2026-03-18,2.466666666666667,6,ÖBB-Infrastruktur AG,"Dipl.-Ing. Peter H. Fischer, ZT-Büro Ingenieurkonsulent f. Elektrotechnik Firmensitz"
+N:photonmeissenertechnologies,6,1,N:obbinfrastruktur,1889423.0,5,965693.0,2019-12-23,2024-01-02,1.8333333333333333,5,ÖBB-Infrastruktur AG,Photon Meissener Technologies GmbH Zentrale
+FN174760a,5,1,N:obbinfrastruktur,1143054.0,4,949854.0,2019-06-28,2025-08-19,1.4,5,ÖBB-Infrastruktur AG,Voith Hydro GmbH & Co KG After Market Business
+FN582361p,7,1,N:obbinfrastruktur,940654.0299999999,7,940654.0299999999,2022-12-14,2026-06-22,1.2857142857142858,5,ÖBB-Infrastruktur AG,railX - Railway Expertise GmbH Ingenieurbüro für Automatisierungstechnik (Eisenbahn Leit und Sicherungstechnik sowie eisenbahnbetriebliche Angelegenheiten)
+N:ingenieurburohupfaustatikburo,7,1,N:obbinfrastruktur,934054.2899999999,7,934054.2899999999,2020-06-29,2022-12-14,1.2857142857142858,3,ÖBB-Infrastruktur AG,Ingenieurbüro Hupfau Statikbüro
+FN391482i,9,1,N:osterreichischepost,1345632.75,3,923178.0,2021-06-11,2026-09-28,8.125,4,Österreichische Post AG,MGA Bau GmbH
+FN293207m,6,1,N:obbinfrastruktur,917577.63,6,917577.63,2020-06-08,2024-06-26,2.1666666666666665,4,ÖBB-Infrastruktur AG,GRAZT Architektur ZT GmbH .
+N:dakoczassalesofficer,5,1,N:obbtechnischeservices,910425.55,5,910425.55,2023-03-03,2024-12-20,1.2,2,ÖBB-Technische Services Gesellschaft mbH,"DAKO-CZ, a.s. Sales Officer"
+N:fatmhtrading,10,1,N:republikosterreichvertretendurchdiebundesministerinfurlandesverteidigung,903435.77,10,903435.77,2020-06-24,2024-02-01,2.2,4,REPUBLIK ÖSTERREICH vertreten durch die Bundesministerin für Landesverteidigung,Fa. TMH Trading
+FN574980i,14,1,N:autobahnenschnellstrassenfinanzierungs,1251345.67,13,901461.4699999999,2024-08-13,2026-06-11,4.142857142857143,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,WU Plan GmbH Planung und ÖBA
+N:feuerlandwerkstattenmaschinenbau,5,1,N:obbtechnischeservices,982298.4,4,892298.4,2021-10-13,2025-04-23,1.8,3,ÖBB-Technische Services Gesellschaft mbH,Feuerland-Werkstätten GmbH & Co. KG Maschinenbau
+N:didrtechnwolfgangpolzl,9,1,N:obbinfrastruktur,890613.6,9,890613.6,2019-07-08,2026-06-29,1.0,5,ÖBB-Infrastruktur AG,DI Dr.techn. Wolfgang Pölzl Zentrale
+N:schannerdeichgrabereiboschungsmahen,12,1,N:obbinfrastruktur,873973.0800000001,12,873973.0800000001,2019-04-23,2024-01-22,1.25,6,ÖBB-Infrastruktur AG,"Schanner Deichgräberei, Böschungsmähen"
+FN618791m,13,1,N:autobahnenschnellstrassenfinanzierungs,2195265.21,12,867662.27,2024-01-31,2026-08-06,3.5384615384615383,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,EN Consulting GmbH Ingenieurbüro für Elektrotechnik
+N:bihsbahninstandhaltungssysteme,8,1,N:obbinfrastruktur,867270.52,8,867270.52,2020-05-19,2026-09-17,1.0,6,ÖBB-Infrastruktur AG,BIHS - Bahninstandhaltungssysteme Zentrale
+FN365668y,8,1,N:obbinfrastruktur,1085777.12,7,865843.76,2020-10-27,2026-04-07,1.125,6,ÖBB-Infrastruktur AG,Alpinbau Pedevilla GmbH Zentrale
+N:m2cexpertcontrolprofessionellessoftwaresystemsengineering,6,1,N:obbinfrastruktur,861600.0,6,861600.0,2019-08-29,2023-12-11,1.0,4,ÖBB-Infrastruktur AG,M2C ExpertControl GmbH Professionelles Software und Systems Engineering
+FN274294z,14,1,N:pensionsversicherungsanstalt,4523729.42,7,851730.03,2021-02-23,2026-05-22,1.7142857142857142,6,Pensionsversicherungsanstalt,FENSTER-TÜREN-STUDIO K. Hainisch GmbH.
+GLN9110018731047,11,1,N:arbeitsmarktserviceniederosterreich,840823.9299999999,11,840823.9299999999,2019-04-04,2022-11-30,1.0,4,Arbeitsmarktservice Niederösterreich,Frauenakademie Pascalina - Bildung und Beratung
+N:zollnersignalsignaltechnikbereichdeutschsprachigerraum,34,1,N:obbinfrastruktur,78793130.41999999,12,840565.4199999999,2020-09-08,2025-04-07,1.0,6,ÖBB-Infrastruktur AG,ZÖLLNER Signal GmbH Signaltechnik; Bereich Deutschsprachiger Raum
+N:discombvdiscombv,8,1,N:obbtechnischeservices,837619.9,8,837619.9,2020-07-03,2026-07-10,1.125,5,ÖBB-Technische Services Gesellschaft mbH,DISCOM B.V. DISCOM B.V.
+FN86361b,6,1,N:obbproduktion,836655.1699999999,6,836655.1699999999,2020-10-21,2026-03-19,1.0,6,ÖBB-Produktion GmbH,voestalpine Stahl Donawitz GmbH Anschlussbahn Betriebsleitung
+N:aksdasisdommermuthvertrieb,8,1,N:obbtechnischeservices,3871927.2,4,833045.2,2021-10-12,2026-06-08,1.625,5,ÖBB-Technische Services Gesellschaft mbH,AKS DASIS Dommermuth GmbH & Co. KG Vertrieb
+FN352591t,20,1,N:obbtechnischeservices,3408216.48,12,832830.1499999999,2020-03-20,2026-07-06,3.55,7,ÖBB-Technische Services Gesellschaft mbH,Famot Handels GmbH Ersatzteile
+GLN9110016413082,6,1,N:bundesrechenzentrum,832514.1,6,832514.1,2019-08-12,2025-09-01,1.0,3,Bundesrechenzentrum GmbH,CSPD IT-Services GmbH
+N:intercopter,12,1,N:bundesministeriumfurinneressektioniidseabteilung4flugpolizei,831429.05,12,831429.05,2022-02-07,2026-05-12,2.5,5,Bundesministerium für Inneres - Sektion II/DSE/Abteilung 4 (Flugpolizei),Intercopter GmbH
+GLN9110026955343,10,1,N:arbeitsmarktservicewien,931713.6200000001,9,824545.67,2019-03-05,2026-11-24,1.0,6,Arbeitsmarktservice Wien,Gebäudereinigungsakademie der Wiener Gebäudereiniger SchulungsGmbH
+N:kovisdoo,11,1,N:obbtechnischeservices,2521290.0,8,824390.0,2019-05-22,2024-12-30,1.5555555555555556,5,ÖBB-Technische Services Gesellschaft mbH,Kovis d.o.o. Zentrale
+FN262373v,33,1,N:osterreichischepost,2588745.31,13,820795.31,2019-09-17,2025-11-01,8.303030303030303,7,Österreichische Post AG,Ventum Consulting GmbH
+N:faiveleytransportschwabzugstosseinrichtungenautomkupplungen,7,1,N:obbtechnischeservices,818710.0,7,818710.0,2019-07-02,2021-04-27,1.0,3,ÖBB-Technische Services Gesellschaft mbH,FAIVELEY TRANSPORT SCHWAB AG Zug- und Stosseinrichtungen / autom. Kupplungen
+GLN9110016747071,10,1,N:arbeitsmarktservicevorarlberg,3384364.7800000003,4,817274.42,2018-03-06,2022-03-22,1.2,5,Arbeitsmarktservice Vorarlberg,AQUA Mühle Vorarlberg gGmbH
+FN41327a,6,1,N:obbinfrastruktur,814246.2,6,814246.2,2020-02-14,2025-06-23,1.0,4,ÖBB-Infrastruktur AG,PENN GmbH Disposition
+FN76394w,8,1,N:obbinfrastruktur,2470325.0,6,813840.0,2023-01-18,2026-02-20,1.625,4,ÖBB-Infrastruktur AG,"Dr. Martin Wandl & Dr. Wolfgang Krempl, Rechtsanwaltspartnerschaft Bürostandort"
+FN512328z,5,1,N:obbinfrastruktur,812900.0,5,812900.0,2020-02-28,2026-02-23,1.0,5,ÖBB-Infrastruktur AG,KunBIT GmbH IT Dienstleistungen
+FN266068b,7,1,N:osterreichischepostbus,1140017.7,4,801648.35,2022-08-12,2026-08-20,6.857142857142857,2,Österreichische Postbus AG,"Weiss Autobusunternehmung GmbH, Zentrale"
+N:maschinenmeyer,7,1,N:nuclearengineeringseibersdorf,1609088.7,3,801243.2000000001,2016-11-10,2022-01-31,1.2857142857142858,5,NUCLEAR ENGINEERING SEIBERSDORF GMBH,Maschinen Meyer GmbH & Co.KG
+FN262665y,7,1,N:obbinfrastruktur,797375.97,7,797375.97,2019-12-10,2026-06-16,1.0,6,ÖBB-Infrastruktur AG,3D Schmiede GesBR Zentrale
+N:buterhebetechnikmaschinenbau,15,1,N:obbtechnischeservices,5480946.9399999995,6,795979.0,2019-03-31,2026-05-05,1.2,6,ÖBB-Technische Services Gesellschaft mbH,Büter Hebetechnik GmbH Maschinenbau
+GLN9110027160555,7,1,N:vereinosterreichwerbung,795746.47,7,795746.47,2019-11-21,2020-08-10,1.0,2,Verein Österreich Werbung,Adform A/S
+N:adestechnologiesofficeadestechnologies,5,1,N:obbtechnischeservices,793375.8899999999,5,793375.8899999999,2021-06-01,2025-06-06,2.8,5,ÖBB-Technische Services Gesellschaft mbH,ADES TECHNOLOGIES  OFFICE – ADES TECHNOLOGIES
+GLN9110032712480,6,1,N:bundesimmobiliengesellschaftmbh,1545895.17,5,785096.1699999999,2024-09-24,2026-09-28,5.4,3,Bundesimmobiliengesellschaft m.b.H.,Schifter GmbH.
+N:glspezialverglasungvetriebsinnendienst,6,1,N:obbtechnischeservices,4398661.97,4,782607.2,2021-04-06,2024-07-22,1.5,4,ÖBB-Technische Services Gesellschaft mbH,GL Spezialverglasung GmbH Vetriebsinnendienst
+N:glastroschvertrieb,7,1,N:obbtechnischeservices,779970.8,7,779970.8,2021-01-22,2026-08-12,1.1428571428571428,4,ÖBB-Technische Services Gesellschaft mbH,Glas Trösch AG Vertrieb
+FN249094s,12,1,N:obbinfrastruktur,5000535.18,7,775824.1799999999,2019-05-09,2026-01-22,2.0833333333333335,7,ÖBB-Infrastruktur AG,Martin Schienentechnik KG Weichenheizung
+FN51595a,5,1,N:obbtechnischeservices,771945.5599999999,5,771945.5599999999,2024-01-09,2026-04-07,2.2,3,ÖBB-Technische Services Gesellschaft mbH,Spari Gesellschaft m.b.H. Zentrale
+FN290893i,12,1,N:osterreichischepost,962947.3,9,769685.3,2018-09-14,2024-09-09,4.083333333333333,6,Österreichische Post AG,HSI Promotion GmbH
+N:msbelektronikgeratebaumsbelektronikgeratebau,9,1,N:obbtechnischeservices,3921544.8000000003,7,768864.8,2019-03-25,2025-10-15,1.3333333333333333,6,ÖBB-Technische Services Gesellschaft mbH,MSB Elektronik und Gerätebau GmbH MSB Elektronik und Gerätebau GmbH
+FN156441k,8,1,N:obbinfrastruktur,902934.73,7,765522.21,2019-08-07,2026-11-16,1.0,5,ÖBB-Infrastruktur AG,Sommer Messtechnik GmbH Zentrale
+GLN9110019046607,10,1,N:arbeitsmarktservicekarnten,765393.43,10,765393.43,2021-04-01,2023-12-07,1.0,3,Arbeitsmarktservice Kärnten,Förderung von Kärntner Arbeitsstiftungen
+FN483384i,8,1,N:obbinfrastruktur,27719327.67,1,764837.81,2020-12-29,2023-10-09,3.75,3,ÖBB-Infrastruktur AG,RWA Solar Solutions GmbH Zentrale
+N:scheichltraudtneramannrechtsanwaltescheichltraudtneramannrechtsanwalte,6,1,N:obbinfrastruktur,763770.0,6,763770.0,2022-01-11,2024-10-28,1.0,3,ÖBB-Infrastruktur AG,scheichl traudtner amann rechtsanwälte scheichl traudtner amann rechtsanwälte
+N:uranschek,9,1,N:arbeitsmarktservicesteiermark,761137.66,9,761137.66,2019-07-19,2022-01-13,1.0,4,Arbeitsmarktservice Steiermark,Uranschek GmbH
+FN69822f,7,1,N:obbinfrastruktur,1418794.0,4,760273.49,2023-11-21,2025-03-14,3.5714285714285716,3,ÖBB-Infrastruktur AG,Franz Stöckl GmbH Franz Stöckl GmbH
+FN309312x,8,1,N:obbinfrastruktur,759708.19,8,759708.19,2022-08-10,2024-07-02,1.0,3,ÖBB-Infrastruktur AG,Treffner CAD GmbH Planungsabteilung
+FN291147h,15,1,N:obbinfrastruktur,2087977.28,10,758506.0,2020-12-23,2026-11-11,1.1333333333333333,6,ÖBB-Infrastruktur AG,AREA Vermessung ZT GmbH Zentrale
+N:nextrailnextrail,14,1,N:obbinfrastruktur,2567694.71,8,757951.0,2019-11-18,2024-07-22,1.5,6,ÖBB-Infrastruktur AG,NEXTRAIL GmbH NEXTRAIL GmbH
+N:schoellerallibert,6,1,N:osterreichischepost,807626.8,5,754102.0,2020-02-05,2024-03-15,1.0,5,Österreichische Post AG,Schoeller Allibert GmbH
+FN508593g,9,1,N:obbinfrastruktur,739374.6499999999,9,739374.6499999999,2019-06-26,2025-06-16,3.0,6,ÖBB-Infrastruktur AG,Bruno Karner Transporte GmbH Zentrale
+N:horlacher,5,1,N:obbtechnischeservices,738285.0,5,738285.0,2020-12-14,2026-05-04,1.0,5,ÖBB-Technische Services Gesellschaft mbH,HORLACHER AG Zentrale
+GLN9110016513829,7,1,N:wasserverbandossiachersee,734276.0,7,734276.0,2019-12-17,2025-11-21,1.0,7,Wasserverband Ossiacher See,Industrie-Guss-Metall Vertriebs GmbH
+N:gamarrasagamarra,6,1,N:obbtechnischeservices,731265.0,6,731265.0,2019-04-26,2025-07-09,1.0,4,ÖBB-Technische Services Gesellschaft mbH,"GAMARRA, S.A. GAMARRA"
+GLN9110015635317,7,1,N:bundesministeriumfureuropaischeinternationaleangelegenheiten,729850.0,7,729850.0,2020-03-17,2026-03-03,1.0,2,Bundesministerium für europäische und internationale Angelegenheiten,Austrian Airlines AG
+GLN9110017253618,7,1,N:burghauptmannschaftosterreich,1011247.1900000002,4,729209.19,2019-05-17,2026-06-01,2.4285714285714284,7,Burghauptmannschaft Österreich,Kinastberger GmbH
+N:wallackarchitektenztwallackarchitektenzt,9,1,N:obbinfrastruktur,723180.3,9,723180.3,2019-03-18,2025-01-16,1.0,6,ÖBB-Infrastruktur AG,Wallack Architekten ZT-GmbH Wallack Architekten ZT-GmbH
+N:enikavertriebsales,5,1,N:obbtechnischeservices,719640.0,5,719640.0,2021-03-03,2024-04-05,1.6,3,ÖBB-Technische Services Gesellschaft mbH,Enika Vertrieb/Sales
+FN230508h,8,1,N:verbund,717400.0,8,717400.0,2019-08-20,2022-10-10,1.25,4,VERBUND AG,Gehrer Plötzeneder DDWS Corporate Advisors GmbH
+N:bochumervereinverkehrstechnikvertrieb,24,1,N:obbtechnischeservices,46888923.199999996,6,713490.0,2019-09-06,2025-07-22,2.375,7,ÖBB-Technische Services Gesellschaft mbH,Bochumer Verein Verkehrstechnik GmbH Vertrieb
+FN513190t,6,1,N:obbinfrastruktur,707562.43,6,707562.43,2023-03-01,2026-03-31,2.1666666666666665,3,ÖBB-Infrastruktur AG,TK11 Gebäudetechnik GmbH Gebäudetechnik
+N:helmholzpaulihelmholzpauli,8,1,N:obbtechnischeservices,3762758.0,5,703427.0,2020-11-18,2026-07-13,1.0,5,ÖBB-Technische Services Gesellschaft mbH,Helmholz & Pauli GmbH Helmholz & Pauli GmbH
+FN231922m,6,1,N:obbinfrastruktur,702574.9299999999,6,702574.9299999999,2020-04-22,2025-11-25,1.0,4,ÖBB-Infrastruktur AG,FEMACON Bauconsult GmbH. Ingenieurbüro
+FN385681d,6,1,N:obbtechnischeservices,1048284.02,5,699234.02,2021-12-16,2026-03-05,1.1666666666666667,5,ÖBB-Technische Services Gesellschaft mbH,Best Seating Systems GmbH Best Seating Systems Walter Tausch GmbH
+N:catotechasvertrieb,9,1,N:obbtechnischeservices,1213926.02,4,699018.26,2020-06-30,2026-03-03,2.4444444444444446,6,ÖBB-Technische Services Gesellschaft mbH,CATO-TECH A/S Vertrieb
+N:platterhauslerarchitektenarchitekturburo,5,1,N:obbinfrastruktur,695377.0,5,695377.0,2023-07-24,2025-12-18,1.0,2,ÖBB-Infrastruktur AG,Platter Häusler Architekten Architekturbüro
+GLN9110017707418,5,1,N:arbeitsmarktservicesteiermark,694847.55,5,694847.55,2020-11-19,2023-02-16,1.0,4,Arbeitsmarktservice Steiermark,edvgraz holzinger seminar gmbh
+FN518811h,15,1,N:obbinfrastruktur,23175727.959999997,6,693812.1300000001,2019-12-03,2026-09-28,3.2,8,ÖBB-Infrastruktur AG,Leube Betonteile GmbH & Co KG Zentrale
+FN541767t,7,1,N:obbinfrastruktur,693123.64,7,693123.64,2021-09-16,2025-11-28,1.0,4,ÖBB-Infrastruktur AG,B&G Beratungs GmbH Zentrale
+N:argelisyflos245soljoykalcherkanaltechnik,12,1,N:autobahnenschnellstrassenfinanzierungs,2305577.3899999997,5,692594.4500000001,2025-07-07,2026-08-25,1.0,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Arge Lisy F Los 2,4,5 soljoy GmbH / Kalcher Kanaltechnik GmbH Zentrale"
+N:spglobalmarketintelligence,5,1,N:wirtschaftsuniversitatwien,685823.0,5,685823.0,2024-04-01,2025-04-01,1.0,2,Wirtschaftsuniversität Wien,S&P Global Market Intelligence LLC
+FN100245w,7,1,N:obbtechnischeservices,681308.91,7,681308.91,2019-06-25,2025-05-05,1.0,7,ÖBB-Technische Services Gesellschaft mbH,WAGO Kontakttechnik Ges.m.b.H. Vertrieb
+FN44915b,9,1,N:autobahnenschnellstrassenfinanzierungs,681084.45,9,681084.45,2020-11-13,2026-07-22,2.6666666666666665,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,vbh-zt GmbH Innsbruck
+FN176422w,9,1,N:obbinfrastruktur,767002.75,8,679799.75,2021-01-07,2026-03-26,1.3333333333333333,5,ÖBB-Infrastruktur AG,Ingenieurbüro Wulz GmbH  Zentrale
+N:movementpersonalunternehmensberatung,9,1,N:arbeitsmarktservicesteiermark,677969.18,9,677969.18,2020-08-25,2025-12-19,1.0,6,Arbeitsmarktservice Steiermark,move-ment Personal- und Unternehmensberatung GmbH
+N:ingenieurburopflegeringenieurburopfleger,11,1,N:obbinfrastruktur,791388.05,10,674994.05,2019-04-29,2025-02-25,1.0909090909090908,6,ÖBB-Infrastruktur AG,Ingenieurbüro Pfleger Ingenieurbüro Pfleger
+N:sanconasancona,5,1,N:obbtechnischeservices,674174.3,5,674174.3,2019-11-29,2024-10-24,1.0,3,ÖBB-Technische Services Gesellschaft mbH,SANCONA GmbH SANCONA GmbH
+FN41452i,7,1,N:asfinagservice,674132.9,7,674132.9,2021-05-04,2026-05-26,1.2857142857142858,5,ASFINAG Service GmbH,JES ELEKTROTECHNIK GESELLSCHAFT m.b.H. Kalkulation
+FN261480f,5,1,N:obbinfrastruktur,666088.63,5,666088.63,2020-03-24,2026-03-24,2.0,4,ÖBB-Infrastruktur AG,Schieneninfrastruktur-Dienstleistungsgesellschaft mbH Infrastrukturkontrolle & Notified Body
+N:dihubertleiblingenieurburofurkulturtechnikwasserwirtschaftingenieurdienstleistungen,14,1,N:autobahnenschnellstrassenfinanzierungs,1529514.8,9,664156.8,2019-04-15,2025-06-02,4.714285714285714,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,DI Hubert Leibl Ingenieurbüro für Kulturtechnik und Wasserwirtschaft Ingenieurdienstleistungen
+FN373029y,9,1,N:obbinfrastruktur,1065763.41,5,661926.1,2019-09-10,2023-10-06,5.125,3,ÖBB-Infrastruktur AG,METLAB Technische Untersuchungs- und Forschungsanstalt GmbH Geschäftsleitung
+GLN9110032406211,5,1,N:munzeosterreich,2066648.2999999998,4,661748.2999999999,2019-11-19,2024-06-19,1.0,4,Münze Österreich Aktiengesellschaft,Gräbener Pressensystem GmbH & Co KG
+N:umweltburoschutzumweltburoschutz,11,1,N:autobahnenschnellstrassenfinanzierungs,1757505.32,9,660689.87,2022-12-15,2026-06-24,2.6363636363636362,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Umweltbüro Schütz Umweltbüro Schütz
+N:carlwilhelmcleff,7,1,N:obbtechnischeservices,1072796.7999999998,6,660246.2,2020-12-11,2026-06-15,1.2857142857142858,4,ÖBB-Technische Services Gesellschaft mbH,Carl Wilhelm Cleff GmbH & Co KG Zentrale
+N:afryschweiz,17,1,N:obbinfrastruktur,2408614.83,5,656732.0,2021-08-23,2026-01-29,1.0,6,ÖBB-Infrastruktur AG,AFRY Schweiz AG
+N:imarnavigation,7,1,N:obbinfrastruktur,656175.0,7,656175.0,2019-11-25,2023-02-15,1.0,4,ÖBB-Infrastruktur AG,iMAR Navigation GmbH Zentrale
+FN206944f,6,1,N:austrianpowergrid,1086396.5,2,651444.1,2021-02-02,2025-02-04,2.3333333333333335,4,Austrian Power Grid AG,Elektro Fladischer GmbH
+N:landlichesfortbildungsinstitutsteiermark,9,1,N:arbeitsmarktservicesteiermark,649669.0,9,649669.0,2019-07-22,2025-08-18,1.0,4,Arbeitsmarktservice Steiermark,Ländliches Fortbildungsinstitut Steiermark
+GLN9110017386880,10,1,N:flughafenwien,11492712.55,4,648914.55,2020-01-07,2026-05-12,1.3,5,Flughafen Wien AG,Christian Spurny FSM Maschinenhandel e.U.
+FN125684f,6,1,N:verbund,648536.0,6,648536.0,2019-05-22,2020-09-03,1.0,2,VERBUND AG,Lowe GGK Werbeagentur GmbH
+N:sicherheitsrelevanteinformationerhaeltlichaufanfragebeideragrarmarktaustria,9,1,N:agrarmarktaustria,1432635.0599999998,4,648140.91,2022-10-25,2024-12-02,1.1111111111111112,3,Agrarmarkt Austria,"Sicherheitsrelevante Information, erhaeltlich auf Anfrage bei der Agrarmarkt Austria"
+FN388664s,10,1,N:obbinfrastruktur,2667359.6100000003,6,643397.11,2023-09-28,2026-07-14,1.7,4,ÖBB-Infrastruktur AG,Brandschutz Eibel GmbH Zentrale
+FN289299s,9,1,N:obbinfrastruktur,641696.0,9,641696.0,2020-04-29,2025-03-21,1.0,6,ÖBB-Infrastruktur AG,REW Munitionsbergungs GmbH Wien
+N:dellnerdellnerservice,7,1,N:obbtechnischeservices,2273975.0,5,638607.0,2020-03-11,2025-05-22,1.2857142857142858,4,ÖBB-Technische Services Gesellschaft mbH,Dellner GmbH Dellner Service
+GLN9110018843924,7,1,N:arbeitsmarktservicesteiermark,636489.22,7,636489.22,2021-04-01,2026-08-25,1.0,5,Arbeitsmarktservice Steiermark,mafalda-Verein zur Förderung u. Unterstützung von Mädchen und jungen Frauen
+N:pedi,6,1,N:nuclearengineeringseibersdorf,631918.8,6,631918.8,2021-03-26,2022-01-26,1.0,2,NUCLEAR ENGINEERING SEIBERSDORF GMBH,PEDI AG
+FN350430p,5,1,N:vorarlbergerenergienetze,1180819.45,3,630549.4,2026-01-26,2026-10-01,4.6,1,Vorarlberger Energienetze GmbH,Madlener Bau GmbH
+GLN9110027726140,7,1,N:arbeitsmarktserviceniederosterreich,628256.4299999999,7,628256.4299999999,2021-03-10,2025-02-27,1.0,5,Arbeitsmarktservice Niederösterreich,Karl Edy e.U.
+N:verkehrspulstechnischesburofurverkehrsplanung,7,1,N:autobahnenschnellstrassenfinanzierungs,626185.73,7,626185.73,2020-11-26,2025-06-25,2.5714285714285716,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,verkehrspuls - Technisches Büro für Verkehrsplanung Zentrale
+N:siemenspostalparcelairportlogistics,15,1,N:osterreichischepost,3230891.02,6,623791.02,2019-05-20,2022-08-29,1.0,4,Österreichische Post AG,"Siemens Postal, Parcel & Airport Logistics GmbH"
+GLN9110015820126,8,1,N:bundesimmobiliengesellschaftmbh,623005.5,8,623005.5,2022-04-25,2026-03-16,6.875,5,Bundesimmobiliengesellschaft m.b.H.,Trotek Trockenbautechnik GmbH
+FN84766g,5,1,N:obbtechnischeservices,622560.49,5,622560.49,2020-07-13,2025-08-04,1.6,5,ÖBB-Technische Services Gesellschaft mbH,INTERFLON GmbH Buchhaltung
+N:wurzwallnertischlerei,7,1,N:steiermarkischekrankenanstaltengesellschaftmbh,1810341.5,1,620675.5,2020-04-22,2024-07-23,2.7142857142857144,5,Steiermärkische Krankenanstaltengesellschaft m.b.H.,Wurzwallner Tischlerei GmbH
+GLN9110016668024,5,1,N:munzeosterreich,620000.0,5,620000.0,2022-01-11,2026-02-26,1.0,3,Münze Österreich Aktiengesellschaft,Grafenegg Kulturbetriebsges.m.b.H.
+N:aksdasisdommermuth,8,1,N:obbtechnischeservices,619280.0,8,619280.0,2019-08-19,2024-08-09,1.5,3,ÖBB-Technische Services Gesellschaft mbH,AKS Dasis Dommermuth GmbH & Co. KG
+FN257661p,6,1,N:obbinfrastruktur,699020.0,5,617620.0,2019-08-20,2023-09-05,1.3333333333333333,4,ÖBB-Infrastruktur AG,Fellner Wratzfeld & Partner Rechtsanwälte GmbH Fellner Wratzfeld & Partner Rechtsanwälte GmbH
+N:bauakademiesteiermark,7,1,N:arbeitsmarktservicesteiermark,613285.8500000001,7,613285.8500000001,2019-05-02,2021-11-03,1.0,3,Arbeitsmarktservice Steiermark,BAUAkademie Steiermark GmbH
+GLN9110018030188,6,1,N:bundesimmobiliengesellschaftmbh,1049190.45,5,613212.79,2022-04-08,2024-04-18,2.5,3,Bundesimmobiliengesellschaft m.b.H.,Amschl Dach GmbH
+FN72842x,6,1,N:obbtechnischeservices,610596.3999999999,6,610596.3999999999,2021-03-08,2025-03-17,1.0,5,ÖBB-Technische Services Gesellschaft mbH,Herbert Kneitz GmbH Sales Dept.
+FN439205s,10,1,N:autobahnenschnellstrassenfinanzierungs,931550.0,9,610200.0,2021-10-14,2026-03-10,2.0,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,PLANOPTIMO Büro Dr. Köll Verkehrsplanung
+GLN9110029197504,6,1,N:raaboedenburgebenfurtereisenbahn,609866.0,6,609866.0,2023-03-23,2024-12-12,2.6666666666666665,2,Raab-Oedenburg-Ebenfurter Eisenbahn AG,REINER Facility Services GmbH
+N:inggeorghaberlinggeorghaberl,7,1,N:asfinagservice,1084823.0,6,608334.0,2021-04-07,2026-07-22,1.7142857142857142,4,ASFINAG Service GmbH,Ing. Georg Haberl Ing. Georg Haberl
+FN259912z,22,1,N:autobahnenschnellstrassenfinanzierungs,7847070.25,7,607420.5,2019-07-09,2026-06-30,4.363636363636363,8,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,pro3 baumanagement gmbh pro3 baumanagement gmbh
+FN159379g,6,1,N:obbtechnischeservices,606065.0,6,606065.0,2020-02-17,2026-08-05,1.1666666666666667,4,ÖBB-Technische Services Gesellschaft mbH,Weglehner Ges.m.b.H. Zentrale Oberösterreich
+FN505196k,8,1,N:autobahnenschnellstrassenfinanzierungs,599857.3,8,599857.3,2020-05-15,2026-11-04,3.875,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,PTP Ingenieure ZT GmbH Zentrale
+FN406399x,6,1,N:obbtechnischeservices,2040057.3299999998,4,598324.18,2020-03-09,2026-09-29,5.666666666666667,3,ÖBB-Technische Services Gesellschaft mbH,Steelness GmbH Steelness GmbH
+N:kwdkupplungswerkdresdenkwdkupplungswerkdresden,5,1,N:obbtechnischeservices,596250.0,5,596250.0,2020-04-02,2025-03-04,1.0,5,ÖBB-Technische Services Gesellschaft mbH,KWD Kupplungswerk Dresden GmbH KWD Kupplungswerk Dresden GmbH
+FN187432k,10,1,N:austrianpowergrid,2123331.7,5,593772.5,2020-02-27,2026-11-10,2.3,6,Austrian Power Grid AG,Heindl & Partner ZT GmbH
+N:statsofteurope,5,1,N:austrianpowergrid,589717.0,5,589717.0,2022-04-25,2025-10-30,1.0,4,Austrian Power Grid AG,Statsoft (Europe) GmbH
+FN224755y,6,1,N:obbinfrastruktur,734734.4099999999,5,588134.41,2019-05-02,2023-01-25,,4,ÖBB-Infrastruktur AG,Virtual Vehicle Research GmbH
+N:bbzbildungbeschaftigungszentrum,6,1,N:arbeitsmarktserviceburgenland,581744.0,6,581744.0,2019-08-06,2025-01-15,1.0,5,Arbeitsmarktservice Burgenland,BBZ-Bildung und Beschäftigungszentrum
+FN237902g,5,1,N:obbinfrastruktur,4772480.35,4,577564.01,2022-02-25,2025-06-17,1.6,3,ÖBB-Infrastruktur AG,Albert Wimmer ZT-GmbH Zentrale
+FN127361x,22,1,N:obbinfrastruktur,9367915.09,7,574224.61,2019-03-12,2025-11-14,2.0,7,ÖBB-Infrastruktur AG,thyssenkrupp Materials Austria GmbH. Division Anarbeitung
+FN472390t,5,1,N:obbtechnischeservices,573923.8600000001,5,573923.8600000001,2019-08-19,2023-12-22,1.4,3,ÖBB-Technische Services Gesellschaft mbH,Firma Dipl.-Ing. Martin Zahradka Verkauf
+N:reitecengineeringchristophreinhartshuber,8,1,N:autobahnenschnellstrassenfinanzierungs,704050.97,7,572300.97,2020-09-21,2026-10-29,2.875,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ReiTec Engineering Christoph Reinhartshuber Zentrale
+FN89488a,10,1,N:autobahnenschnellstrassenfinanzierungs,4704170.470000001,4,569009.65,2020-10-23,2026-02-24,2.1,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,OAT - Bohr- und Fugentechnik Gesellschaft m.b.H. OAT Spittal
+N:ifes,6,1,N:kammerfurarbeiterangestelltefuroberosterreich,568250.0,6,568250.0,2021-07-07,2026-02-02,1.0,4,Kammer für Arbeiter und Angestellte für Oberösterreich,IFES
+FN49253g,8,1,N:bundesministeriumfurinneressektionivgruppeaabteilung3referatbuniformierungsachleistungen,562430.0,8,562430.0,2023-09-06,2025-08-03,1.0,2,Bundesministerium für Inneres - Sektion IV/Gruppe A/Abteilung 3/Referat b (Uniformierung und Sachleistungen),Les Sports- Textilhandelsgesellschaft m.b.H.
+N:hoppeckebatteriesystemevertriebkeyaccountmanagement,7,1,N:obbtechnischeservices,558347.2,7,558347.2,2021-04-01,2026-08-17,1.1428571428571428,3,ÖBB-Technische Services Gesellschaft mbH,HOPPECKE Batterie Systeme GmbH Vertrieb - Key Account Management
+FN317097w,5,1,N:obbinfrastruktur,555422.0700000001,5,555422.0700000001,2019-11-19,2025-03-04,1.4,5,ÖBB-Infrastruktur AG,Morass-Steiner ZT GmbH Zentrale
+N:maghelgastolzsteuerberatung,7,1,N:obbinfrastruktur,554500.0,7,554500.0,2019-10-11,2025-06-02,1.0,7,ÖBB-Infrastruktur AG,Mag. Helga Stolz Steuerberatung
+FN504348p,6,1,N:obbinfrastruktur,1689932.9000000001,5,551509.03,2022-03-28,2025-11-27,1.1666666666666667,3,ÖBB-Infrastruktur AG,RAIL - RANDACHER:ANDREAS:INGENIEUR:LEISTUNGEN GMBH Ingenieurbüro
+GLN9110017849927,5,1,N:arbeitsmarktservicekarnten,663700.0,4,551300.0,2020-01-07,2025-12-05,1.0,5,Arbeitsmarktservice Kärnten,pro mente kärnten GmbH
+FN169329p,5,1,N:obbtechnischeservices,548851.02,5,548851.02,2020-01-14,2025-05-20,2.2,5,ÖBB-Technische Services Gesellschaft mbH,Bio-Circle Surface Technology GmbH Innendienst
+GLN9110031220672,6,1,N:arbeitsmarktservicekarnten,547215.07,6,547215.07,2019-11-25,2023-11-15,1.0,5,Arbeitsmarktservice Kärnten,WIFI Kärnten GmbH
+N:ingenieurburowalchhoferingenieurburowalchhofer,7,1,N:obbinfrastruktur,543014.94,7,543014.94,2019-04-26,2024-10-04,1.0,5,ÖBB-Infrastruktur AG,Ingenieurbüro Walchhofer Ingenieurbüro Walchhofer
+GLN9110017118269,7,1,N:arbeitsmarktservicewien,535326.76,7,535326.76,2019-05-09,2025-12-11,1.0,7,Arbeitsmarktservice Wien,MERA Bildungsholding GmbH
+N:habauhochtiefbau,10,1,N:flughafenwien,2902526.79,7,534622.6,2019-07-08,2026-08-25,1.2,4,Flughafen Wien AG,Habau Hoch- und Tiefbau Gmbh
+N:balkantex,17,1,N:osterreichischepost,3425146.35,3,532080.6,2018-08-01,2024-04-29,7.235294117647059,7,Österreichische Post AG,Balkantex Ltd.
+GLN9110016213187,8,1,N:arbeitsmarktservicekarnten,694569.0,6,530030.0,2021-12-22,2026-01-02,1.0,5,Arbeitsmarktservice Kärnten,4everyoung.at
+GLN9110017840726,8,1,N:arbeitsmarktservicetirol,1938336.47,4,526644.07,2019-04-29,2025-10-16,1.75,5,Arbeitsmarktservice Tirol,"AW+T, Agentur für Weiterbildung und Talentemanagement GmbH"
+N:salzgittermannesmannstahlhandelaustria,6,1,N:obbinfrastruktur,2961600.8,2,522357.89,2021-06-22,2023-05-22,2.5,3,ÖBB-Infrastruktur AG,Salzgitter Mannesmann Stahlhandel Austria GmbH Zentrale
+GLN9110018108894,7,1,N:osterreichischesinstitutfurverkehrsdateninfrastruktur,1350580.0,3,519600.0,2021-11-29,2026-09-09,1.2857142857142858,5,Österreichisches Institut für Verkehrsdateninfrastruktur,Kail Consulting GmbH
+FN157239i,10,1,N:autobahnenschnellstrassenfinanzierungs,1375994.5,7,518099.0,2019-09-25,2025-03-24,2.6,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Lacon - Ransmayr, Vondruska & Wanninger OG Zentrale Wien"
+N:rechtsanwaltskanzleimagandrejmleckasitz,5,1,N:autobahnenschnellstrassenfinanzierungs,517498.75,5,517498.75,2021-04-20,2026-05-18,3.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Rechtsanwaltskanzlei Mag. Andrej Mlecka Sitz
+N:firmamegatechnikprofessionalmultimedia,5,1,N:oberlandesgerichtlinz,512690.0,5,512690.0,2020-10-14,2026-08-27,2.8,5,Oberlandesgericht Linz,Firma Megatechnik Professional Multimedia GmbH
+GLN9110019099450,7,1,N:klimaenergiefonds,510814.0,7,510814.0,2021-11-30,2025-12-12,1.0,4,Klima- und Energiefonds,CCCA -Climate Change Centre Austria
+N:hegenscheidtmfdmaschinenbau,8,1,N:obbtechnischeservices,15480131.0,5,507721.0,2019-04-23,2026-04-02,1.0,5,ÖBB-Technische Services Gesellschaft mbH,HEGENSCHEIDT-MFD GmbH Maschinenbau
+FN199518i,9,1,N:railequipmentcokg,501002.0199999999,9,501002.0199999999,2021-01-12,2023-03-08,1.0,3,Rail Equipment GmbH&CoKG,Wiesenthal Handel und Service GmbH
+FN231102g,7,1,N:obbinfrastruktur,634935.6,6,498210.6,2021-06-08,2025-10-20,1.2857142857142858,2,ÖBB-Infrastruktur AG,Sapotec GmbH Service + Vertrieb gesicherte Stromversorgung
+N:maximilianbrecknerbachmannviennacitybeachclub,7,1,N:obbwerbung,498067.75,7,498067.75,2022-06-21,2025-04-08,1.2857142857142858,3,ÖBB-Werbung GmbH,Maximilian Breckner-Bachmann (Vienna City Beach Club) Zentrale
+FN492980x,6,1,N:obbinfrastruktur,497782.16,6,497782.16,2021-04-12,2026-06-02,1.0,6,ÖBB-Infrastruktur AG,LAWIWA - Landwirtschaft und Wasser GmbH Zentrale
+FN405651x,14,1,N:autobahnenschnellstrassenfinanzierungs,4076761.1800000006,6,495239.58,2019-12-18,2026-08-17,4.142857142857143,8,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Gallob Bau GmbH Gallob Bau GmbH
+FN440718s,8,1,N:obbinfrastruktur,558406.27,7,492323.77,2020-02-18,2026-11-17,1.0,4,ÖBB-Infrastruktur AG,Ökoplus Umweltforschung und Consulting GmbH Zentrale
+N:sautermessuregeltechnik,5,1,N:instituteofscienceandtechnologyaustria,492015.11000000004,5,492015.11000000004,2021-12-01,2026-06-18,1.2,4,Institute of Science and Technology Austria,Sauter  Meß- u . Regeltechnik GmbH
+N:fechete,6,1,N:kammerfurarbeiterangestelltefurwien,491750.0,6,491750.0,2025-06-17,2026-08-04,2.6666666666666665,2,Kammer für Arbeiter und Angestellte für Wien,Fechete GmbH
+N:fritzkrejcarekfritzkrejcarek,6,1,N:obbinfrastruktur,490894.1,6,490894.1,2021-06-25,2024-04-17,1.0,4,ÖBB-Infrastruktur AG,Fritz Krejcarek Fritz Krejcarek
+FN235928d,7,1,N:obbinfrastruktur,488657.08999999997,7,488657.08999999997,2019-10-31,2025-11-03,1.0,5,ÖBB-Infrastruktur AG,"Geoexpert Research and Planning GmbH Geologie, Forstwirtschaft, Kulturtechnik u. Wasserwirtschaft, EDV-Dienstleistungen"
+N:maschinenringosterreichreggenmbh,20,1,N:austrianpowergrid,11076133.5,2,488533.5,2019-04-24,2023-03-28,1.6,3,Austrian Power Grid AG,Maschinenring Österreich reg. Gen.m.b.H.
+GLN9110019321445,15,1,N:arbeitsmarktserviceniederosterreich,5194339.61,7,484787.82000000007,2019-06-05,2024-12-18,1.0,6,Arbeitsmarktservice Niederösterreich,Frauenberatung Waldviertel
+FN18937z,8,1,N:obbinfrastruktur,8300568.29,6,483168.58999999997,2019-07-15,2026-08-05,1.25,6,ÖBB-Infrastruktur AG,Gustav Klein GmbH & Co KG Technisches Büro Wien
+FN203665h,5,1,N:obbinfrastruktur,482821.83999999997,5,482821.83999999997,2022-01-11,2025-12-22,1.0,4,ÖBB-Infrastruktur AG,Rusa GmbH Geschäftsführung
+FN515014z,10,1,N:obbtechnischeservices,34948205.5,5,482690.18,2019-10-14,2026-07-13,2.2,6,ÖBB-Technische Services Gesellschaft mbH,RHK Energy Solutions GmbH Ersatzteilverkauf
+FN593375k,5,1,N:obbtechnischeservices,482387.37000000005,5,482387.37000000005,2024-06-10,2026-08-07,1.6,3,ÖBB-Technische Services Gesellschaft mbH,Skoda Group Austria Vertrieb Skoda Group Austria GmbH
+FN84119f,11,1,N:obbinfrastruktur,1441548.49,7,481712.43000000005,2022-04-22,2026-06-26,1.2727272727272727,5,ÖBB-Infrastruktur AG,Alu König Stahl Österreich Geschäftsleitung
+N:weingartnerherbertvermessung,6,1,N:obbinfrastruktur,481363.63,6,481363.63,2019-05-07,2023-09-13,1.0,5,ÖBB-Infrastruktur AG,Weingartner Herbert Vermessung
+N:architektalexanderertlzt,5,1,N:austrianpowergrid,3394966.8,2,478790.0,2020-10-20,2026-07-14,2.2,5,Austrian Power Grid AG,Architekt Alexander Ertl ZT-GmbH
+FN514494i,6,1,N:autobahnenschnellstrassenfinanzierungs,476685.49999999994,6,476685.49999999994,2020-07-08,2026-03-10,2.8333333333333335,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Gebäudetechnik WALTNER GmbH Dienstleistung TGA
+N:baumeisterdiplingfhmichaelbauer,9,1,N:autobahnenschnellstrassenfinanzierungs,1186841.1,7,475767.1,2022-01-31,2025-04-30,4.111111111111111,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Baumeister Dipl.-Ing. (FH) Michael Bauer Zentrale
+N:kalmaraustriakalmaraustria,5,1,N:obbinfrastruktur,2861027.0,2,475670.0,2020-03-17,2024-03-28,1.4,3,ÖBB-Infrastruktur AG,Kalmar Austria GmbH Kalmar Austria GmbH
+FN132814s,6,1,N:obbinfrastruktur,471023.65,6,471023.65,2019-06-13,2026-04-22,1.1666666666666667,6,ÖBB-Infrastruktur AG,A. Heuberger Eloxieranstalt GmbH Zentrale
+FN297043d,6,1,N:verbund,470183.0,6,470183.0,2019-10-01,2024-01-30,1.1666666666666667,6,VERBUND AG,Dr. Claudia Riedmann - Schreibagentur e.U.
+FN455760k,5,1,N:bundvertretendurchbmbwf,468237.74,5,468237.74,2020-09-04,2022-08-25,1.2,3,"Bund, vertreten durch BMBWF",Standort.plus digital agentur GmbH
+GLN9110017420560,5,1,N:arbeitsmarktserviceniederosterreich,464405.29,5,464405.29,2019-04-15,2022-02-18,1.0,4,Arbeitsmarktservice Niederösterreich,Eranimes Seminare OG
+FN376170t,5,1,N:obbinfrastruktur,459398.08,5,459398.08,2020-05-25,2026-09-30,1.2,3,ÖBB-Infrastruktur AG,Marina Mohr   Verkehrs- und Infrastrukturplanung  Zentrale
+N:fcefrankfurtconsultingengineers,6,1,N:obbinfrastruktur,457033.76,6,457033.76,2019-06-07,2024-12-06,1.0,5,ÖBB-Infrastruktur AG,FCE Frankfurt Consulting Engineers GmbH Zentrale
+FN409370s,6,1,N:obbtechnischeservices,455226.5,6,455226.5,2020-04-21,2026-04-24,1.0,6,ÖBB-Technische Services Gesellschaft mbH,"Testo Industrial Services GmbH Kalibrierdienstleistungen, messtechnische Hilfsleistungen"
+N:ralfschwarzerverkehrstechnikvertrieb,6,1,N:obbtechnischeservices,1481224.0,5,453424.0,2022-12-05,2026-08-19,1.0,5,ÖBB-Technische Services Gesellschaft mbH,Ralf Schwarzer Verkehrstechnik GmbH Vertrieb
+N:bayerischekabelwerkekabelhersteller,13,1,N:obbinfrastruktur,26677049.060000002,6,449124.08999999997,2019-04-29,2026-09-16,3.076923076923077,7,ÖBB-Infrastruktur AG,Bayerische Kabelwerke AG Kabelhersteller
+N:agrareneckernorbertagrarischebewertungen,5,1,N:autobahnenschnellstrassenfinanzierungs,448465.0,5,448465.0,2019-05-22,2026-07-08,3.2,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Agrar-EN Ecker Norbert Agrarische Bewertungen
+N:hanningkahlweichenstellsysteme,23,1,N:obbinfrastruktur,6722392.89,6,448169.12,2020-02-25,2024-03-25,1.0869565217391304,3,ÖBB-Infrastruktur AG,HANNING & KAHL GmbH & Co KG Weichenstellsysteme
+N:diplingfranzsagl,7,1,N:obbinfrastruktur,448000.0,7,448000.0,2019-03-08,2021-04-16,1.0,3,ÖBB-Infrastruktur AG,Dipl.-Ing. Franz Sagl Zentrale
+FN188935x,6,1,N:bundesministeriumfurinneressektioniibundeskriminalamtabteilung1buro11referat111okonomischeangelegenheiten,447761.33,6,447761.33,2023-06-30,2024-03-01,1.0,2,Bundesministerium für Inneres - Sektion II/Bundeskriminalamt/Abteilung 1/Büro 1.1/Referat 1.1.1 (Ökonomische Angelegenheiten),KIRANDA Immobilienverwertung GmbH
+GLN9110017291658,5,1,N:flughafenwien,441458.28,5,441458.28,2022-10-31,2025-10-06,2.8,4,Flughafen Wien AG,Johann Lessiak Heizungstechnik GmbH
+N:zeisscarl,5,1,N:stadtwienwienergesundheitsverbund,435668.0,5,435668.0,2021-02-08,2025-05-02,1.0,3,Stadt Wien - Wiener Gesundheitsverbund,ZEISS CARL GMBH
+N:adtaltonadiagnostictechnologies,7,1,N:gemeinnutzigesalzburgerlandesklinikenbetriebsgesellschaft,432061.4,7,432061.4,2020-02-24,2020-08-26,1.0,1,Gemeinnützige Salzburger Landeskliniken Betriebsgesellschaft mbH,ADT Altona Diagnostic Technologies GmbH
+GLN9110016563572,7,1,N:arbeitsmarktservicekarnten,584204.0,5,429054.0,2019-12-03,2025-12-15,1.0,6,Arbeitsmarktservice Kärnten,IFA Unternehmensberatung GmbH
+GLN9110017014646,6,1,N:bundesrechenzentrum,428716.07999999996,6,428716.07999999996,2019-11-12,2024-06-10,2.1666666666666665,5,Bundesrechenzentrum GmbH,INECO-Solutions Intelligent Networking Concepts and Solutions GmbH
+N:diplingwolfgangkirchmairstahlbauplanungabnahme,5,1,N:obbinfrastruktur,754353.62,4,428553.62,2020-01-12,2025-02-25,1.0,3,ÖBB-Infrastruktur AG,Dipl.-Ing. Wolfgang Kirchmair Stahlbau Planung und Abnahme
+N:aetherespanasociedadlimitada,5,1,N:umweltbundesamt,426950.0,5,426950.0,2020-06-01,2023-02-24,1.0,4,Umweltbundesamt GmbH,Aether Espana Sociedad Limitada
+N:piwikpro,5,1,N:sozialversicherungschipkartenbetriebserrichtungsgesellschaftmbhsvc,426529.0,5,426529.0,2019-06-24,2024-06-20,1.0,3,Sozialversicherungs-Chipkarten Betriebs- und Errichtungsgesellschaft m.b.H. - SVC,Piwik PRO GmbH
+FN262279f,11,1,N:obbinfrastruktur,6203056.949999999,6,425353.3,2019-12-11,2026-08-17,1.6363636363636365,7,ÖBB-Infrastruktur AG,TEKUTECH Kunststoffkomponenten GmbH. TEKUTECH
+N:reuschling,5,1,N:grazkoflacherbahnbusbetrieb,424113.0,5,424113.0,2019-05-24,2021-11-04,1.0,3,Graz-Köflacher Bahn und Busbetrieb GmbH,Reuschling GmbH & Co KG
+GLN9110015875782,8,1,N:bundesimmobiliengesellschaftmbh,503254.42000000004,7,423515.06999999995,2019-05-13,2026-05-19,2.625,7,Bundesimmobiliengesellschaft m.b.H.,Elektro-Express J. Drosg Gesellschaft mbH
+FN368780z,5,1,N:obbinfrastruktur,422762.2,5,422762.2,2019-03-18,2021-06-09,1.0,2,ÖBB-Infrastruktur AG,TBV Planungs KG Ingenieurtiefbau
+N:aktiftechnology,6,1,N:obbinfrastruktur,422746.5,6,422746.5,2020-11-27,2025-12-15,1.0,5,ÖBB-Infrastruktur AG,AKTIF TECHNOLOGY GMBH
+N:adbsafegategermany,6,1,N:flughafenwien,6204854.71,3,422688.58999999997,2023-10-24,2026-09-25,1.6666666666666667,4,Flughafen Wien AG,ADB Safegate Germany GmbH
+N:twoteneight,6,1,N:wienertourismusverband,1085740.0,4,422580.0,2019-05-03,2024-12-15,1.3333333333333333,4,Wiener Tourismusverband,two ten eight GmbH
+N:gezgesellschaftfurelektrischezugausrustungrailsolutionsgezgesellschaftfurelektrischezugausrustungrailsolutions,5,1,N:obbtechnischeservices,422285.77,5,422285.77,2022-09-29,2026-03-30,1.0,4,ÖBB-Technische Services Gesellschaft mbH,GEZ (Gesellschaft für elektrische Zugausrüstung) Rail Solutions GmbH GEZ (Gesellschaft für elektrische Zugausrüstung) Rail Solutions GmbH
+N:derenko,5,1,N:kammerfurarbeiterangestelltefurwien,421932.6,5,421932.6,2022-09-22,2024-03-13,1.6,3,Kammer für Arbeiter und Angestellte für Wien,Derenko GesmbH
+FN111986k,7,1,N:obbinfrastruktur,420606.79000000004,7,420606.79000000004,2019-09-05,2024-02-13,3.142857142857143,6,ÖBB-Infrastruktur AG,Dinhobl Bauunternehmung GmbH Zentrale
+N:digernotbrandtneringenieurkonsulentfurwiwbauwesen,9,1,N:autobahnenschnellstrassenfinanzierungs,3109959.25,6,417464.25,2019-11-12,2025-07-25,2.7777777777777777,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,DI Gernot Brandtner - Ingenieurkonsulent für WIW Bauwesen Zentrale
+FN105358p,7,1,N:autobahnenschnellstrassenfinanzierungs,594326.72,6,414830.81,2019-09-16,2026-07-21,4.571428571428571,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Kiener Consult Ziviltechniker GmbH Kiener Consult Ziviltechniker GmbH
+N:jugendamwerksteiermark,5,1,N:arbeitsmarktservicesteiermark,414023.64,5,414023.64,2019-05-14,2025-02-27,1.0,4,Arbeitsmarktservice Steiermark,Jugend am Werk Steiermark GmbH
+N:datasenseconsulting,5,1,N:verbundenergy4business,413224.0,5,413224.0,2021-01-25,2023-04-19,1.0,3,VERBUND Energy4Business GmbH,Datasense Consulting GmbH
+GLN9110009924892,5,1,N:bundesrechenzentrum,408190.72,5,408190.72,2021-07-08,2026-04-17,1.0,5,Bundesrechenzentrum GmbH,Maximilian Breckner-Bachmann
+N:bergerconsultinggroup,5,1,N:osterreichischepost,408125.4,5,408125.4,2021-03-23,2024-07-01,1.2,4,Österreichische Post AG,berger consulting group gmbh
+GLN9110017637876,6,1,N:arbeitsmarktserviceniederosterreich,404363.8,6,404363.8,2019-11-21,2025-01-30,1.0,6,Arbeitsmarktservice Niederösterreich,Miklavcic & Partner GmbH
+FN499900y,5,1,N:landeskrankenanstaltenbetriebsgesellschaftkabeg,2678117.41,2,400808.72,2021-04-09,2025-08-28,4.2,3,Landeskrankenanstalten-Betriebsgesellschaft - KABEG,Kärnten Solar - SAM Planung & Service GmbH
+FN143063m,85,1,N:autobahnenschnellstrassenfinanzierungs,84343462.08000001,6,400437.96,2019-04-24,2026-07-17,1.9529411764705882,8,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"HTL Bau Hoch- und Tiefbau GmbH, Hoch-,Tief- und Straßenbau"
+N:frischluft,5,1,N:kammerfurarbeiterangestelltefuroberosterreich,396732.36000000004,5,396732.36000000004,2020-07-09,2025-10-14,2.0,4,Kammer für Arbeiter und Angestellte für Oberösterreich,Frischluft GmbH
+FN79772m,6,1,N:autobahnenschnellstrassenfinanzierungs,679182.77,5,395494.92,2020-03-23,2025-05-26,1.1666666666666667,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Ing. Neubauer Tanktechnik GmbH Tankstellenbau/Werkstättenausrüstung
+N:winkleraustriavertrieb,5,1,N:obbtechnischeservices,1408951.61,4,395216.56,2022-11-02,2024-09-27,1.0,3,ÖBB-Technische Services Gesellschaft mbH,Winkler Austria GmbH Vertrieb
+N:famaurer,5,1,N:republikosterreichvertretendurchdiebundesministerinfurlandesverteidigung,390739.0,5,390739.0,2020-05-20,2021-07-20,2.2,2,REPUBLIK ÖSTERREICH vertreten durch die Bundesministerin für Landesverteidigung,Fa. MAURER
+N:korbersupplychainlogistics,7,1,N:osterreichischepost,1208829.88,2,384992.8,2023-01-18,2025-01-08,1.0,3,Österreichische Post AG,Körber Supply Chain Logistics GmbH
+FN589283v,22,1,N:osterreichischepostbus,764027.42,16,382528.65,2023-06-22,2026-09-01,5.523809523809524,4,Österreichische Postbus AG,StanReisen & Logistik GmbH Zentrale
+FN69749y,5,1,N:autobahnenschnellstrassenfinanzierungs,381031.5,5,381031.5,2021-08-04,2023-11-20,3.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"RohrMax Rohrreinigungs- und Kanalsanierungsgesellschaft m.b.H. (Graz, Villach) Rohrmax Graz, Villach"
+N:vermessungsburodrrudighauptsitz,5,1,N:obbinfrastruktur,378714.08999999997,5,378714.08999999997,2020-04-06,2025-11-05,1.0,5,ÖBB-Infrastruktur AG,Vermessungsbüro Dr. Rudig Hauptsitz
+FN633661f,5,1,N:autobahnenschnellstrassenfinanzierungs,472019.97,4,378519.97,2020-05-12,2025-09-23,2.8,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Dornstädter Architekten ZT GmbH Architekturbüro
+N:vosslohfasteningsystemssaleseurope,12,1,N:obbinfrastruktur,2688293.0,5,378360.0,2020-03-17,2026-03-10,1.4166666666666667,6,ÖBB-Infrastruktur AG,Vossloh Fastening Systems GmbH Sales Europe
+N:xkpvisualengineersbvxkpvisualengineersbv,5,1,N:autobahnenschnellstrassenfinanzierungs,376730.0,5,376730.0,2023-04-17,2026-07-28,1.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,XKP visual engineers B.V. XKP visual engineers B.V.
+N:beumergroupfrankfurt,6,1,N:osterreichischepost,872421.0,3,373040.85,2019-04-15,2022-05-17,1.0,3,Österreichische Post AG,BEUMER Group Frankfurt GmbH
+FN19586i,5,1,N:autobahnenschnellstrassenfinanzierungs,368010.0,5,368010.0,2019-07-05,2026-01-21,3.4,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Vermessung Sommer ZT GmbH Vermessung
+N:leveleurope,5,1,N:bundesministeriumfureuropaischeinternationaleangelegenheiten,362900.0,5,362900.0,2020-03-20,2020-03-20,1.0,1,Bundesministerium für europäische und internationale Angelegenheiten,Level Europe GmbH
+N:evnwarmeevnwarme,5,1,N:obbinfrastruktur,362640.0,5,362640.0,2023-05-23,2025-09-18,1.0,3,ÖBB-Infrastruktur AG,EVN Wärme GmbH EVN Wärme GmbH
+N:wintecprocessvertrieb,5,1,N:obbtechnischeservices,1711511.0,4,362611.0,2019-04-23,2023-12-22,1.6,4,ÖBB-Technische Services Gesellschaft mbH,WINtec process GmbH Vertrieb
+N:kovisproizvodnadruzbadoovertrieb,8,1,N:obbtechnischeservices,4627246.5,2,362101.0,2023-08-22,2025-11-03,1.75,3,ÖBB-Technische Services Gesellschaft mbH,KOVIS proizvodna družba d.o.o. Vertrieb
+FN34008m,5,1,N:osterreichischepost,1483564.05,2,362099.0,2019-05-16,2025-10-21,3.0,3,Österreichische Post AG,Lichthaus Haid Ges.m.b.H.
+FN352516g,8,1,N:autobahnenschnellstrassenfinanzierungs,792771.75,7,361478.75,2019-04-11,2026-10-28,3.875,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Würtenberger G.m.b.H. Zentrale
+GLN9110015518511,7,1,N:bundesrechenzentrum,1212278.2799999998,4,361270.5,2020-02-03,2022-08-24,1.2857142857142858,3,Bundesrechenzentrum GmbH,SPP Handelsges.m.b.H.
+N:eao,6,1,N:obbtechnischeservices,808792.49,5,360520.58999999997,2019-11-18,2025-04-29,1.3333333333333333,6,ÖBB-Technische Services Gesellschaft mbH,EAO GmbH Zentrale
+FN373384w,22,1,N:obbinfrastruktur,6463418.5,5,359625.57999999996,2019-11-06,2026-06-19,1.0,8,ÖBB-Infrastruktur AG,Komat Korrosionsschutz GmbH & Co KG Zentrale
+GLN9110017298985,5,1,N:oesterreichischebanknotensicherheitsdruck,358500.0,5,358500.0,2021-11-24,2022-07-22,1.4,2,Oesterreichische Banknoten- und Sicherheitsdruck GmbH,Leitner Personalmanagement AT WORK GmbH
+FN628365t,5,1,N:autobahnenschnellstrassenfinanzierungs,472273.78,4,358198.78,2025-03-24,2026-06-01,1.8,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,NiKa-Engineering e.U. (Ing. Niclas Karner) Automation
+FN113126m,5,1,N:bundesministeriumfurinneressektionivgruppeaabteilung3referatbuniformierungsachleistungen,356421.5,5,356421.5,2022-09-21,2024-10-29,1.4,3,Bundesministerium für Inneres - Sektion IV/Gruppe A/Abteilung 3/Referat b (Uniformierung und Sachleistungen),Löffler GmbH
+FN456265d,5,1,N:obbinfrastruktur,351206.44000000006,5,351206.44000000006,2019-03-07,2025-03-31,2.4,3,ÖBB-Infrastruktur AG,Haindl Bau GmbH Firmensitz
+FN18124d,6,1,N:obbinfrastruktur,4439249.899999999,4,345255.0,2019-08-22,2023-07-14,3.1666666666666665,4,ÖBB-Infrastruktur AG,Edwin Pimiskern GmbH & Co KG ZENTRALE
+GLN9110015182095,6,1,N:bundesministeriumfurinneres,1974330.6,5,344830.6,2021-06-04,2026-03-11,2.3333333333333335,5,Bundesministerium für Inneres,ESKA Lederhandschuhfabrik Ges.m.b.H & Co KG
+FN378649m,5,1,N:bundesministeriumfurinneressektioniiorkabteilung10referatbkrisensicherheitkatastrophenhilfebevolkerungsschutz,480092.64,4,344664.95999999996,2023-01-27,2024-10-07,1.0,2,"Bundesministerium für Inneres - Sektion II/ORK/Abteilung 10/Referat b (Krisensicherheit, Katastrophenhilfe und Bevölkerungsschutz)",Caritas4you GmbH
+FN48381z,5,1,N:obbinfrastruktur,344631.5,5,344631.5,2021-02-05,2025-10-08,1.2,3,ÖBB-Infrastruktur AG,ROWA - Moser Handels-GmbH Zentrale
+N:rwffromelthechenleitnerwerbegesellschaftmbh,5,1,N:verkehrsverbundtirol,343493.0,5,343493.0,2020-10-06,2024-11-08,2.2,5,Verkehrsverbund Tirol GesmbH,RWF Frömelt-Hechenleitner Werbegesellschaft m.b.H.
+FN204181t,5,1,N:obbinfrastruktur,1223815.4,3,339141.23,2024-12-13,2026-03-17,3.2,3,ÖBB-Infrastruktur AG,ACS Handels GmbH Vertrieb EVU
+N:dindietmarnockersicherheitstechnik,6,1,N:flughafenwien,787915.46,4,338877.36,2024-01-22,2026-07-31,2.0,3,Flughafen Wien AG,din - Dietmar Nocker Sicherheitstechnik GmbH & Co KG
+FN628127t,8,1,N:autobahnenschnellstrassenfinanzierungs,1861360.9000000001,4,338795.6,2024-10-15,2026-11-06,4.375,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,IHHI Ingenieurbüro GmbH Büro Neulengbach
+FN489382f,5,1,N:osterreichischepost,338600.0,5,338600.0,2019-01-30,2023-12-27,3.0,4,Österreichische Post AG,SIRT - System Integration Consulting e.U.
+FN110824b,5,1,N:obbinfrastruktur,335338.0,5,335338.0,2019-07-08,2023-07-03,1.0,3,ÖBB-Infrastruktur AG,Schenck Process Europe GmbH Service Contact
+N:brandstattererdbau,5,1,N:wildbachlawinenverbauung,328275.0,5,328275.0,2021-11-09,2026-09-16,3.0,3,Wildbach- und Lawinenverbauung,Brandstätter Erdbau GmbH.
+FN352137z,5,1,N:autobahnenschnellstrassenfinanzierungs,324910.9,5,324910.9,2019-08-07,2026-07-30,3.6,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,WHW Ingenieurbüro GmbH Zentrale
+FN332741a,5,1,N:osterreichischepost,324517.13,5,324517.13,2019-03-08,2026-01-02,1.0,3,Österreichische Post AG,HV-Veranstaltungsservice GmbH
+N:helicoptersitaliaunipersonale,5,1,N:bundesministeriumfurinneressektioniidseabteilung4flugpolizei,323981.16000000003,5,323981.16000000003,2022-06-01,2026-03-31,3.8,4,Bundesministerium für Inneres - Sektion II/DSE/Abteilung 4 (Flugpolizei),Helicopters Italia srl unipersonale
+N:plasseramericancorporation,6,1,N:railequipment,323673.16000000003,6,323673.16000000003,2020-02-03,2020-12-02,1.0,1,Rail Equipment GmbH & CO KG,"Plasser American Corporation, ZENTRALE"
+N:klwwheelcoverkaufraderachswelleradsatze,15,1,N:obbtechnischeservices,15452010.0,2,318510.0,2019-08-09,2025-08-19,1.0666666666666667,7,ÖBB-Technische Services Gesellschaft mbH,"KLW WHEELCO SA Verkauf Räder, Achswelle und Radsätze"
+GLN9110015242676,6,1,N:munzeosterreich,602649.5300000001,4,316615.79000000004,2021-07-21,2023-09-11,1.0,3,Münze Österreich Aktiengesellschaft,voestalpine High Performance Metals International GmbH
+GLN9110016194608,5,1,N:oesterreichischebanknotensicherheitsdruck,315060.0,5,315060.0,2020-11-10,2024-01-31,1.0,5,Oesterreichische Banknoten- und Sicherheitsdruck GmbH,TGW Mechanics GmbH
+N:onetooneforresearchpollinginternational,5,1,N:bundesamtfurfremdenwesenasyl,315000.0,5,315000.0,2025-10-05,2025-11-11,1.0,1,Bundesamt für Fremdenwesen und Asyl,One to One for Research & Polling International
+N:contigosoftwareuk,6,1,N:austrianpowergrid,783052.8,2,312566.8,2021-12-10,2025-04-08,1.6666666666666667,5,Austrian Power Grid AG,Contigosoftware Ltd. UK
+N:diplingsteinwenderpartner,5,1,N:austrianpowergrid,713550.0,2,310000.0,2019-11-08,2024-02-09,1.6,4,Austrian Power Grid AG,Dipl.Ing. Steinwender & Partner GmbH
+N:flexsolution,5,1,N:netzburgenland,307917.19,5,307917.19,2024-12-31,2026-03-17,1.0,3,Netz Burgenland GmbH,FlexSolution GmbH
+FN244731z,16,1,N:autobahnenschnellstrassenfinanzierungs,13024246.440000001,4,304063.25,2019-04-26,2026-09-29,2.875,7,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,IDS Beratende Ingenieure GmbH Zentrale
+GLN9110023615417,5,1,N:kammerfurarbeiterangestelltefursteiermark,692447.69,4,298251.54,2021-08-25,2024-09-10,1.8,4,Kammer für Arbeiter und Angestellte für Steiermark,Elektro Josef Leitner GmbH
+FN14930g,11,1,N:obbinfrastruktur,1708577.77,2,297108.3,2021-04-13,2026-07-01,11.363636363636363,4,ÖBB-Infrastruktur AG,Rhomberg Steinbruch
+GLN9110033415908,6,1,N:instituteofscienceandtechnologyaustria,362031.0,4,283140.0,2021-03-12,2024-07-02,3.0,4,Institute of Science and Technology Austria,Boston Server Storage Solutions GmbH
+GLN9110018822004,7,1,N:arbeitsmarktserviceoberosterreich,1049079.03,2,283117.21,2020-02-19,2026-01-13,1.0,7,Arbeitsmarktservice Oberösterreich,ALOM Verein für Arbeit und Lernen Oberes Mühlviertel
+N:becoritfiliale,11,1,N:obbtechnischeservices,1112450.0,5,282810.0,2019-05-07,2023-04-17,1.3636363636363635,4,ÖBB-Technische Services Gesellschaft mbH,Becorit GmbH Filiale
+N:sioenballisticsoy,6,1,N:bundesministeriumfurinneressektionivgruppeaabteilung3referatcwaffenausrustung,1009384.24,3,280930.19,2023-12-11,2025-12-16,1.5,3,Bundesministerium für Inneres - Sektion IV/Gruppe A/Abteilung 3/Referat c (Waffen und Ausrüstung),SIOEN BALLISTICS OY
+GLN9110031308011,17,1,N:munzeosterreich,2613703.98,3,280730.0,2023-01-31,2026-06-30,8.294117647058824,4,Münze Österreich Aktiengesellschaft,WHC Austria GmbH
+GLN9110016125558,7,1,N:umweltbundesamt,2853965.75,2,272797.0,2023-02-13,2025-02-19,2.0,3,Umweltbundesamt GmbH,MasCom Technologies GmbH
+N:nikoneuropebv,5,1,N:instituteofscienceandtechnologyaustria,272579.31,5,272579.31,2021-10-12,2026-04-29,1.4,4,Institute of Science and Technology Austria,Nikon Europe B.V
+GLN9110015585315,5,1,N:internationalesamtssitzkonferenzzentrumwien,3263418.73,3,266877.79000000004,2019-03-13,2019-04-04,3.4,1,"Internationales Amtssitz- und Konferenzzentrum  Wien, AG","Internationales Amtssitz- und Konferenzzentrum  Wien, AG"
+GLN9110015880977,7,1,N:bundesrechenzentrum,4313448.34,3,266855.0,2019-01-08,2024-01-09,1.4285714285714286,4,Bundesrechenzentrum GmbH,BÖWE Systec Austria GmbH
+N:rlhbauservice,9,1,N:wisegwienersubstanzerhaltungsgmbh,1274141.17,1,265843.17,2022-09-20,2024-10-08,2.111111111111111,3,WISEG - Wiener Substanzerhaltungsg.m.b.H. & Co KG,RLH Bauservice GmbH
+GLN9110016350325,9,1,N:burghauptmannschaftosterreich,2386013.5,4,265432.5,2019-03-04,2026-03-03,3.111111111111111,7,Burghauptmannschaft Österreich,Tischlerei Robert Krammer GmbH.
+GLN9110016744438,8,1,N:bundesimmobiliengesellschaftmbh,794702.9400000001,3,265295.1,2019-05-21,2026-01-27,3.75,6,Bundesimmobiliengesellschaft m.b.H.,Kogler Gerüstbau GmbH
+N:kehrerplanung,6,1,N:austrianpowergrid,8805618.129999999,1,259250.0,2019-06-13,2023-05-31,2.3333333333333335,5,Austrian Power Grid AG,KEHRER PLANUNG GMBH
+FN576954m,5,1,N:verbund,257391.75,4,257390.75,2023-09-14,2023-12-01,1.75,1,VERBUND AG,Schatz & Stöber GmbH
+GLN9110028935138,5,1,N:landeshauptstadtbregenz,846633.6799999999,2,256203.0,2024-07-03,2026-05-22,1.4,3,Landeshauptstadt Bregenz,JF Kompetenz in Metall GmbH
+GLN9110026863198,5,1,N:arbeitsmarktservicetirol,2063888.1600000001,1,254258.16,2019-12-16,2026-10-28,1.0,3,Arbeitsmarktservice Tirol,pro mente tirol gemGmbH
+FN123496m,12,1,N:obbtechnischeservices,38767024.0,4,251730.0,2020-03-16,2025-07-22,3.0833333333333335,5,ÖBB-Technische Services Gesellschaft mbH,Bonatrans Group a.s. Bonatrans Vertrieb
+N:berichtsmanufaktur,8,1,N:osterreichischepost,1255446.21,2,250687.02,2019-08-30,2024-09-04,4.125,6,Österreichische Post AG,Berichtsmanufaktur GmbH
+N:railsafetysystemsrailsafetysystems,5,1,N:obbinfrastruktur,14421445.219999999,3,250606.96999999997,2019-07-18,2023-07-24,1.2,2,ÖBB-Infrastruktur AG,Rail Safety Systems BV Rail Safety Systems BV
+N:hoblauingenieurburoverkehr,7,1,N:autobahnenschnellstrassenfinanzierungs,2376549.6999999997,3,250298.09999999998,2019-10-10,2023-03-28,2.5714285714285716,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,HÖBLAU Ingenieurbüro GmbH Verkehr
+FN534225a,5,1,N:obbtechnischeservices,248967.89,5,248967.89,2022-04-20,2026-06-01,4.0,3,ÖBB-Technische Services Gesellschaft mbH,Rothmund Handels GmbH Rothmund Handels GmbH
+N:jsmstands,5,1,N:wkoaussenwirtschaftindustrymachinerymaterials,634483.0,1,242595.0,2023-09-21,2026-01-28,3.4,3,WKO AUSSENWIRTSCHAFT Industry/Machinery/Materials,JSM STANDS Ltd.
+FN390115z,7,1,N:autobahnenschnellstrassenfinanzierungs,7637760.38,3,239888.75,2023-04-18,2026-08-14,3.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Ringhofer & Partner GmbH Ringhofer & Partner GmbH
+FN575448y,6,1,N:autobahnenschnellstrassenfinanzierungs,718522.21,3,235288.96000000002,2024-08-29,2026-07-28,3.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,crypta.sec conceptum GmbH Planung
+FN36912h,5,1,N:obbinfrastruktur,613605.0,3,229908.0,2024-05-15,2026-09-15,2.4,3,ÖBB-Infrastruktur AG,Semperit Technische Produkte Gesellschaft m.b.H.  Eisenbahn Oberbau
+FN488187y,9,1,N:obbinfrastruktur,991506.4099999999,1,228658.75,2022-01-11,2026-01-08,3.25,4,ÖBB-Infrastruktur AG,Raben Logistics Austria GmbH
+FN560219b,5,1,N:autobahnenschnellstrassenfinanzierungs,1353425.5,3,225085.5,2023-04-14,2026-03-05,2.4,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Sachverständigenkanzlei Weiß & Partner GmbH Standort Kleinreifling
+N:pmwpromotionmarketingwerbeservice,8,1,N:osterreichischepost,629250.0,3,222180.0,2020-11-17,2024-04-29,2.125,5,Österreichische Post AG,"P*M*W Promotion, Marketing & Werbeservice GmbH"
+FN294250x,14,1,N:asfinagservice,1837960.02,3,218784.84000000003,2021-10-07,2026-03-17,2.7142857142857144,6,ASFINAG Service GmbH,"Adamek Facility Service GmbH Denkmal-, Fassaden- und Gebäudereiniger"
+FN115096i,19,1,N:obbinfrastruktur,17888363.150000002,2,218758.0,2019-04-23,2025-03-17,1.6842105263157894,7,ÖBB-Infrastruktur AG,IFK-Gesellschaft m.b.H. Wien
+N:evateceurope,7,1,N:siliconaustrialabs,5169400.0,4,216900.0,2019-12-03,2026-03-23,1.1428571428571428,5,Silicon Austria Labs GmbH,Evatec Europe GmbH
+FN126352m,7,1,N:obbtechnischeservices,207982.55000000002,7,207982.55000000002,2021-03-19,2024-11-06,4.0,2,ÖBB-Technische Services Gesellschaft mbH,Austrex Handels GesmbH Zentrale
+FN376082m,5,1,N:obbbusinesscompetencecenter,446469.0,2,207268.0,2019-08-12,2026-07-29,4.6,5,ÖBB Business Competence Center GmbH,C PLUS Unternehmensberatung GmbH Organisationsentwicklung
+N:flertexsinter,7,1,N:obbtechnischeservices,704507.0,3,206880.0,2020-02-14,2023-03-16,1.0,4,ÖBB-Technische Services Gesellschaft mbH,Flertex Sinter ZENTRALE
+FN619489p,7,1,N:autobahnenschnellstrassenfinanzierungs,1361040.74,3,206493.84000000003,2021-06-07,2026-02-04,2.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"DI Dr.techn. Roland Haring, Ziviltechniker Bauwirtschaft"
+FN504338z,14,1,N:autobahnenschnellstrassenfinanzierungs,15732390.11,3,203107.05,2024-02-21,2025-09-30,1.2857142857142858,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,eFiT Energie GmbH Photovoltaik
+FN604640b,16,1,N:autobahnenschnellstrassenfinanzierungs,2652909.48,2,202376.0,2023-10-17,2026-06-08,3.5,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Bietergemeinschaft bestehend aus: Lean Baumanagement GmbH Lean Baumanagement;EWi Bau Solutions GmbH Projektmanagment
+N:argeasfinagrahmennonord20222024rvblnonord20222024,11,1,N:autobahnenschnellstrassenfinanzierungs,1344570.11,3,199921.59,2022-05-25,2024-10-17,1.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE ASFINAG Rahmen NÖ Nord 2022/2024 RV BL NÖ Nord 2022-2024
+N:becoritbecorit,9,1,N:obbtechnischeservices,1747853.0,3,199425.0,2023-06-13,2026-02-13,1.0,3,ÖBB-Technische Services Gesellschaft mbH,Becorit GmbH Becorit GmbH
+FN198359f,9,1,N:obbtechnischeservices,7017866.91,2,196829.0,2020-05-26,2026-11-26,1.2222222222222223,7,ÖBB-Technische Services Gesellschaft mbH,IBC GmbH Zentrale
+N:kalendermacher,5,1,N:osterreichischepost,300583.61,3,195759.81,2019-07-29,2024-06-18,2.2,5,Österreichische Post AG,KALENDERMACHER GmbH & Co KG
+FN159589s,5,1,N:obbinfrastruktur,1470453.49,2,194108.15,2020-09-03,2025-11-12,3.6,4,ÖBB-Infrastruktur AG,Johann Hecher GmbH Zentrale
+FN111396v,23,1,N:osterreichischepostbus,311864.4,18,192051.21000000002,2020-07-28,2026-08-26,5.6521739130434785,7,Österreichische Postbus AG,M.Partsch Verkehrsbetriebe GmbH Zentrale
+N:realtech,6,1,N:austrianpowergrid,1110652.6600000001,1,191200.0,2022-02-04,2026-02-04,1.0,5,Austrian Power Grid AG,REALTECH AG
+FN54104s,7,1,N:obbinfrastruktur,9400834.379999999,2,188396.62,2020-04-22,2026-09-21,1.1428571428571428,6,ÖBB-Infrastruktur AG,HY-Power Produktions und Handels GmbH. Zentrale
+FN311871i,35,1,N:obbinfrastruktur,56591684.69,2,187742.71,2017-03-27,2026-08-12,2.75,8,ÖBB-Infrastruktur AG,Safety4you Baustellenlogistik GmbH
+FN66940t,5,1,N:obbholding,186373.2,5,186373.2,2019-07-30,2024-01-01,4.0,5,ÖBB-Holding AG,Georg Ebinger Gesellschaft m.b.H. Firmensitz
+GLN9110034356231,5,1,N:autobahnenschnellstrassenfinanzierungs,3247802.19,1,178728.5,2026-11-02,2026-11-20,1.0,1,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE NIEVELT RV ZE 2023
+N:kinexbearingsaswalzlagerhersteller,5,1,N:obbtechnischeservices,2755615.42,2,177070.0,2019-04-15,2025-09-30,2.0,3,ÖBB-Technische Services Gesellschaft mbH,"KINEX BEARINGS, a.s. Wälzlagerhersteller"
+FN256341y,12,1,N:osterreichischepostbus,2150433.63,5,174158.38,2021-09-09,2026-07-13,4.25,3,Österreichische Postbus AG,Gschwindl Linien GmbH Zentrale
+GLN9110029010063,5,1,N:medizinischeuniversitatgraz,703395.0,2,173380.0,2021-02-12,2025-12-22,1.8,4,Medizinische Universität Graz,servoLAB GmbH
+N:argevirtimohakom,11,1,N:austrianpowergrid,1881010.0,2,168900.0,2022-02-03,2024-06-11,1.3636363636363635,3,Austrian Power Grid AG,ARGE Virtimo HAKOM
+N:agcglasseuropesale,6,1,N:obbtechnischeservices,2787124.5,3,165873.0,2020-05-06,2026-05-21,1.6666666666666667,4,ÖBB-Technische Services Gesellschaft mbH,AGC Glass Europe  Sale
+GLN9110021025812,5,1,N:schlossschonbrunnkulturbetriebsgesmbh,774153.1,2,159891.2,2019-10-28,2025-02-11,3.6,4,Schloß Schönbrunn Kultur- und Betriebsges.m.b.H.,Tokalic Bau GmbH
+GLN9110017677919,6,1,N:arbeitsmarktservicekarnten,228676.21000000002,4,155210.41,2020-02-03,2023-09-25,1.0,4,Arbeitsmarktservice Kärnten,TE Trainexpert GmbH
+FN162473g,11,1,N:autobahnenschnellstrassenfinanzierungs,2106950.0,2,153000.0,2019-08-23,2025-03-29,1.4545454545454546,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"GeoMagis - GeoMarketing & GIS Solutions und Services GmbH, Zentrale"
+FN498367v,5,1,N:autobahnenschnellstrassenfinanzierungs,918289.0,2,152683.0,2019-08-27,2026-07-10,3.4,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Balda GmbH Ingenieurbüro
+FN61092t,7,1,N:osterreichischepost,532260.0,2,152100.0,2019-08-13,2023-12-27,2.5714285714285716,3,Österreichische Post AG,DMC Datenverarbeitungs- und Management - Consulting Gesellschaft m.b.H.
+N:warnickkolarwolfgangdipling,7,1,N:osterreichischepost,482200.0,2,151200.0,2019-11-28,2026-01-01,4.0,5,Österreichische Post AG,Warnick-Kolar Wolfgang Dipl.-Ing.
+N:silbergrauconsultingsoftware,7,1,N:wirtschaftskammersalzburg,2405258.0,2,149908.0,2019-12-12,2023-11-27,1.0,3,Wirtschaftskammer Salzburg,Silbergrau Consulting & Software GmbH
+FN419408b,12,1,N:autobahnenschnellstrassenfinanzierungs,5013819.220000001,2,149711.8,2023-11-28,2026-06-29,2.25,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Roehsler-TEC Service GmbH Verkehrssicherung
+N:argerahmennonord20252027ehemalsbgleyrergrafbaugesellschaftmbhpossehlspezialbau,17,1,N:autobahnenschnellstrassenfinanzierungs,1474299.2400000002,2,149630.63,2025-07-02,2026-11-10,1.0,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE Rahmen NÖ NORD 2025-2027 (ehemals: BG Leyrer & Graf Baugesellschaft m.b.H. + Possehl Spezialbau GmbH) Zentrale
+N:teamforcehumanresources,22,1,N:osterreichischepost,1498359.5,2,149558.0,2019-06-11,2024-01-26,10.136363636363637,6,Österreichische Post AG,Teamforce Human Resources GmbH
+GLN9110015433517,6,1,N:flughafenwien,5719208.51,2,149297.2,2020-11-03,2025-10-28,1.5,3,Flughafen Wien AG,Faac Türautomation GmbH
+FN378016g,7,1,N:autobahnenschnellstrassenfinanzierungs,1729800.0,2,148300.0,2021-11-16,2026-01-16,1.0,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Wolfinger Consulting GmbH, Zentrale"
+N:rosenbauerbrandschutz,7,1,N:austrianpowergrid,7700535.76,1,144642.36,2020-06-17,2024-06-25,1.8571428571428572,5,Austrian Power Grid AG,Rosenbauer Brandschutz GmbH
+FN420111k,11,1,N:obbtechnischeservices,7928390.22,2,141825.8,2021-02-15,2026-09-28,1.0,6,ÖBB-Technische Services Gesellschaft mbH,PALFINGER EMEA GmbH PALFINGER EMEA GmbH - Railway
+FN325638f,6,1,N:osterreichischeakademiederwissenschaften,467123.8,2,140320.0,2021-08-03,2022-06-03,1.0,2,Österreichische Akademie der Wissenschaften,Umzug4U e.U
+N:lyngsoesystemsas,7,1,N:osterreichischepost,1437745.0,1,140000.0,2019-03-06,2021-12-21,1.0,3,Österreichische Post AG,Lyngsoe Systems A/S
+FN65478t,17,1,N:obbinfrastruktur,8485789.43,2,139949.66999999998,2019-03-04,2025-06-24,3.6470588235294117,7,ÖBB-Infrastruktur AG,GTB Bau GmbH Zentrale
+GLN9110016353609,5,1,N:wildbachlawinenverbauung,339760.0,1,136460.0,2024-02-27,2026-02-25,3.0,3,Wildbach- und Lawinenverbauung,Wucher Helicopter GmbH
+GLN9110023666464,6,1,N:osterreichischesinstitutfurverkehrsdateninfrastruktur,503380.31999999995,3,135956.82,2020-11-05,2026-02-23,1.0,5,Österreichisches Institut für Verkehrsdateninfrastruktur,dataCycle GmbH
+GLN9110017419366,5,1,N:bundesimmobiliengesellschaftmbh,951666.0,1,135510.0,2021-09-17,2026-07-21,4.0,5,Bundesimmobiliengesellschaft m.b.H.,Obstmayer Metallbau GmbH
+FN459615f,24,1,N:osterreichischepostbus,2473785.12,11,135262.34,2021-03-25,2026-07-17,7.166666666666667,6,Österreichische Postbus AG,k&k Touristik GmbH & Co KG Firmenzentrale
+N:weylandstandortkirchham,6,1,N:obbinfrastruktur,869677.6199999999,2,135132.99,2021-10-13,2024-10-28,2.5,3,ÖBB-Infrastruktur AG,Weyland GmbH Standort Kirchham
+N:saintgobainsekurititaliasaintgobainsekurit,6,1,N:obbtechnischeservices,1911409.83,2,130732.8,2023-10-10,2026-02-24,1.6666666666666667,4,ÖBB-Technische Services Gesellschaft mbH,SAINT - GOBAIN SEKURIT ITALIA SRL SAINT GOBAIN SEKURIT SRL
+FN39256f,8,1,N:obbinfrastruktur,5748024.8100000005,1,129888.99,2019-03-04,2026-03-24,4.625,6,ÖBB-Infrastruktur AG,Osttiroler Asphalt Hoch-u.Tiefbauunternehmung GmbH Verkehrswegebau
+FN442014x,5,1,N:autobahnenschnellstrassenfinanzierungs,2493984.0,2,129258.19,2019-12-20,2023-01-19,2.8,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ÖBA - Österreichische Betondecken Ausbau GmbH Betondecken
+FN215589v,11,1,N:obboperativeservices,2406358.98,1,128856.0,2026-01-14,2026-08-20,2.909090909090909,1,ÖBB-Operative Services GmbH & Co KG,easystaff human & resources GmbH
+FN95345p,7,1,N:obbtechnischeservices,4279108.7299999995,2,127447.95,2019-03-04,2026-04-08,1.0,6,ÖBB-Technische Services Gesellschaft mbH,Norgren GmbH IMI Precision Engineering
+FN412543g,5,1,N:autobahnenschnellstrassenfinanzierungs,669771.5,2,127301.5,2019-03-29,2026-07-27,4.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,SKAVA consulting ZT GmbH Zentrale Österreich
+GLN9110026756032,6,1,N:bundesimmobiliengesellschaftmbh,530477.96,2,125198.99,2020-06-30,2024-07-08,1.3333333333333333,4,Bundesimmobiliengesellschaft m.b.H.,Smart Electric Systems GmbH
+FN227073g,7,1,N:obbinfrastruktur,11390484.08,2,124035.88,2019-06-14,2025-02-17,2.4285714285714284,4,ÖBB-Infrastruktur AG,EXIMGES Gerstmaier Handels GmbH Elektrotechnik-Energietechnik-Sonderprodukte
+FN341450h,6,1,N:obbbusinesscompetencecenter,497080.0,1,122400.0,2017-03-27,2021-10-20,2.0,4,ÖBB Business Competence Center GmbH,map7 Consulting e.U.
+N:furstenbergthpfurstenbergthpbahnschwellen,7,1,N:obbinfrastruktur,16077693.82,2,122344.8,2022-06-10,2024-10-01,1.5714285714285714,3,ÖBB-Infrastruktur AG,Fürstenberg-THP GmbH Fürstenberg-THP GmbH_Bahnschwellen
+N:umzug4youeu,6,1,N:osterreichischeakademiederwissenschaften,548203.06,1,120000.0,2023-02-28,2026-01-20,1.3333333333333333,3,Österreichische Akademie der Wissenschaften,Umzug4you e.U.
+N:imsindustrialmarineservicesvertrieb,7,1,N:obbtechnischeservices,5979938.26,3,117589.09,2020-03-20,2026-04-07,3.5714285714285716,3,ÖBB-Technische Services Gesellschaft mbH,IMS Industrial & Marine Services GmbH & Co KG Vertrieb
+FN76521g,5,1,N:autobahnenschnellstrassenfinanzierungs,847433.26,2,115296.58,2020-02-29,2023-03-24,2.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Bauunternehmen Ing. Harald Weissel Gesellschaft m.b.H. Hochbau
+N:veoliaumweltservicesud,5,1,N:asfinagalpenstrassen,621921.92,1,115057.0,2019-01-31,2022-03-17,1.0,4,ASFINAG Alpenstraßen GmbH,Veolia Umweltservice Süd
+N:erwinrenzmetallwarenfabrik,5,1,N:osterreichischepost,273700.0,2,113970.0,2020-03-13,2022-03-03,1.0,3,Österreichische Post AG,Erwin Renz Metallwarenfabrik GmbH & Co KG
+N:christianmayrgebirgsbau,7,1,N:austrianpowergrid,2643589.75,1,113589.75,2022-03-01,2026-07-16,4.714285714285714,3,Austrian Power Grid AG,Christian Mayr Gebirgsbau GmbH
+GLN9110017197783,5,1,N:wienerlinien,834978.41,2,109158.9,2024-07-02,2026-06-01,1.2,3,WIENER LINIEN GmbH & Co KG,Schär GmbH
+GLN9110021234160,8,1,N:bundesimmobiliengesellschaftmbh,1422051.75,1,108409.5,2024-05-02,2026-05-26,3.25,3,Bundesimmobiliengesellschaft m.b.H.,Filia GesmbH
+N:louissteitzsecura,23,1,N:osterreichischepost,2076863.2,1,105227.0,2018-08-01,2024-08-01,6.130434782608695,6,Österreichische Post AG,Louis Steitz Secura GmbH + Co KG
+N:mkspamp,12,1,N:munzeosterreich,2832985.0,2,104000.0,2022-02-22,2026-03-18,1.0,3,Münze Österreich Aktiengesellschaft,MKS Pamp SA
+FN620965i,9,1,N:gemeinnutzigesalzburgerlandesklinikenbetriebsgesellschaft,2833066.0,1,101304.0,2024-06-21,2026-11-20,1.0,3,Gemeinnützige Salzburger Landeskliniken Betriebsgesellschaft mbH,2andU GMBH
+N:argewildschutzzaunekarntensalzburg20172020,5,1,N:autobahnenschnellstrassenfinanzierungs,1282247.8,1,99571.85,2020-07-23,2022-10-28,1.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE Wildschutzzäune Kärnten/Salzburg 2017-2020
+GLN9110017469224,7,1,N:klimaenergiefonds,4019474.4699999997,1,99220.0,2021-10-21,2024-12-19,2.142857142857143,3,Klima- und Energiefonds,Impact Hub Vienna GmbH
+FN439449z,7,1,N:autobahnenschnellstrassenfinanzierungs,6205868.440000001,1,99091.38,2021-08-16,2025-07-21,1.8571428571428572,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Fracasso Vi Gmbh Leitschienenbau
+FN115817w,14,1,N:munzeosterreich,3348886.9,1,96633.41,2019-03-13,2020-09-18,1.0,2,Münze Österreich Aktiengesellschaft,Wirz Werbeagentur GmbH
+N:diplingsteinwenderpartnerstandortbaden,6,1,N:autobahnenschnellstrassenfinanzierungs,742870.0,2,91350.0,2020-07-07,2025-12-15,3.1666666666666665,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Dipl. Ing. Steinwender & Partner GmbH. Standort Baden
+FN149259z,6,1,N:osterreichischepostbus,294949.6,3,88114.67,2021-06-01,2026-02-09,17.6,4,Österreichische Postbus AG,Auderer GmbH & Co KG Zentrale
+N:vesconenergy,5,1,N:austrianpowergrid,52925715.32,1,88000.0,2022-05-20,2025-05-28,1.2,3,Austrian Power Grid AG,VESCON Energy GmbH
+GLN9110015311587,5,1,N:stadtgraz,617073.54,1,86277.54,2021-06-14,2025-12-30,1.4,5,Stadt Graz,Otto Reisen GmbH
+FN90731d,22,1,N:austrianpowergrid,2880985.02,1,84600.0,2022-02-15,2026-12-09,2.3181818181818183,5,Austrian Power Grid AG,EPG-Elektroplanungsges.m.b.H.
+GLN9110017641224,7,1,N:bundesministeriumfurinneres,9212022.0,1,84040.0,2021-10-12,2025-11-28,3.7142857142857144,3,Bundesministerium für Inneres,Putz Textile & Trading GmbH
+FN160328b,8,1,N:autobahnenschnellstrassenfinanzierungs,1408447.07,1,83327.35,2019-08-30,2026-09-08,1.875,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Gigler GmbH Baumeister
+FN110419g,5,1,N:asfinagservice,3357750.0,1,80930.0,2020-06-17,2026-11-02,3.4,5,ASFINAG Service GmbH,Josef Eder Ges.m.b.H Zentrale
+N:albrechtconsultberatungsleistungen,5,1,N:autobahnenschnellstrassenfinanzierungs,1953371.8,1,80524.8,2020-06-10,2026-04-21,1.2,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,AlbrechtConsult GmbH Beratungsleistungen
+GLN9110026798292,5,1,N:viadonauosterreichischewasserstrassen,1560706.3,1,78547.6,2019-08-14,2025-04-11,1.0,3,via donau - Österreichische Wasserstraßen-Gesellschaft mbH (Zentrale),"METALPORT, s.r.o."
+N:kabelwerkeupen,22,1,N:obbinfrastruktur,14154114.08,1,77631.7,2021-07-22,2026-10-29,1.1666666666666667,6,ÖBB-Infrastruktur AG,Kabelwerk Eupen AG
+FN395652t,5,1,N:obbinfrastruktur,633543.04,1,77500.0,2020-10-07,2026-09-15,3.2,3,ÖBB-Infrastruktur AG,DGNSS Sensors GmbH Vermessung
+N:josefcbindergesmbh,5,1,N:burghauptmannschaftosterreich,1050627.17,1,76395.5,2023-05-15,2026-05-11,3.0,4,Burghauptmannschaft Österreich,Josef & C. Binder Ges.m.b.H.
+FN326906w,5,1,N:asfinagservice,767923.96,1,76054.0,2022-02-14,2025-11-26,1.3333333333333333,4,ASFINAG Service GmbH,Wastewater Solutions Group GmbH
+N:impragnierwerkwulknitzimpragnierwerkwulknitz,10,1,N:obbinfrastruktur,23584671.98,1,75470.24,2020-11-10,2026-09-08,2.1,7,ÖBB-Infrastruktur AG,Imprägnierwerk Wülknitz GmbH Imprägnierwerk_Wülknitz
+FN174119h,5,1,N:obbinfrastruktur,1041274.27,1,74125.0,2021-06-07,2026-03-23,1.4,5,ÖBB-Infrastruktur AG,Friedrich Ebner GmbH. Zentrale
+N:argeautobahnbodenmarkierungargeautobahnbodenmarkierung,17,1,N:autobahnenschnellstrassenfinanzierungs,5589704.38,1,73084.41,2022-04-27,2026-07-28,1.0,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE Autobahn-Bodenmarkierung ARGE Autobahn-Bodenmarkierung
+FN283771k,7,1,N:osterreichischepostbus,197571.44,4,71297.93,2021-10-29,2026-08-26,4.285714285714286,3,Österreichische Postbus AG,Karl Gansberger GmbH Zentrale
+N:daasiinternational,6,1,N:bundesrechenzentrum,2535891.6,1,70096.6,2020-05-26,2025-09-10,1.0,4,Bundesrechenzentrum GmbH,DAASI International GmbH
+N:maintechnischedienstleistung,26,1,N:osterreichischepost,5236736.18,1,69813.31,2020-09-25,2024-10-11,3.0,5,Österreichische Post AG,MAIN Technische Dienstleistung-GmbH
+FN590066w,5,1,N:osterreichischepostbus,69310.84,5,69310.84,2026-05-07,2026-09-07,4.2,1,Österreichische Postbus AG,Bietergemeinschaft bestehend aus: Daurer Reisen GmbH Zentrale;Rettensteiner GmbH Autobusunternehmen Rettensteiner GmbH
+FN277461g,6,1,N:autobahnenschnellstrassenfinanzierungs,807460.22,1,68286.8,2025-05-20,2025-08-06,1.0,1,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Arge Lisy F Los 2,4,5 soljoy GmbH / Kalcher Kanaltechnik GmbH Zentrale"
+FN337142y,6,1,N:asfinagalpenstrassen,652144.1,1,67225.0,2022-11-01,2025-11-01,2.0,3,ASFINAG Alpenstraßen GmbH,"Agrolohn FS GmbH, Zentrale"
+GLN9110016616001,13,1,N:bundesrechenzentrum,1988538.0,1,67200.0,2020-04-17,2026-09-18,1.0,3,Bundesrechenzentrum GmbH,Aschauer IT & Business GmbH
+FN223018v,7,1,N:obbinfrastruktur,4117790.3200000003,1,65608.49,2019-03-19,2026-05-07,1.0,5,ÖBB-Infrastruktur AG,Getzner Werkstoffe GmbH Getzner Austria (GAT)
+N:planitinfraumwelt,7,1,N:obbinfrastruktur,89520.3,3,65451.9,2026-10-28,2026-11-11,1.0,1,ÖBB-Infrastruktur AG,Planit Infra und Umwelt GmbH
+N:maschinenfabrikreinhausen,12,1,N:austrianpowergrid,14158128.149999999,1,61147.62,2023-03-06,2026-03-02,2.1666666666666665,4,Austrian Power Grid AG,Maschinenfabrik Reinhausen GmbH
+FN36808f,6,1,N:obbinfrastruktur,1269052.4,1,59977.79,2021-06-21,2024-09-09,2.5,4,ÖBB-Infrastruktur AG,Bayer Bauwerksinstandsetzung GmbH Betonsanierung
+FN388587b,7,1,N:obbinfrastruktur,16038649.98,1,59941.13,2019-09-03,2026-01-23,4.428571428571429,5,ÖBB-Infrastruktur AG,Katzenberger Fertigteilindustrie GmbH Zentrale
+N:ibresarl,11,1,N:obbtechnischeservices,8937425.96,1,59880.0,2020-03-13,2025-07-18,1.0909090909090908,6,ÖBB-Technische Services Gesellschaft mbH,IBRE S.A.R.L ZENTRALE
+FN101542b,5,1,N:obbtechnischeservices,1067278.58,1,58326.5,2019-04-03,2026-04-07,2.8,4,ÖBB-Technische Services Gesellschaft mbH,DEUTZ Austria Gmbh Vertrieb
+N:gantnerelectronic,17,1,N:osterreichischepost,1023376.0,1,58000.0,2019-03-13,2022-06-15,2.823529411764706,3,Österreichische Post AG,Gantner Electronic GmbH
+N:arges01pvspiekemleyrergrafbaugesellschaftmbh,6,1,N:autobahnenschnellstrassenfinanzierungs,1286063.3900000001,1,57512.42,2023-11-10,2023-11-28,1.0,1,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE S01 PV SPIE KEM GmbH / Leyrer + Graf Baugesellschaft m.b.H.
+FN68918a,5,1,N:osterreichischepost,1019191.35,1,54492.25,2022-11-02,2025-09-18,7.8,3,Österreichische Post AG,MÜROLL GmbH
+N:kittinger,7,1,N:asfinagservice,630794.15,1,54000.0,2019-10-07,2023-12-28,1.0,2,ASFINAG Service GmbH,Kittinger GmbH
+N:deangeliprodotti,5,1,N:austrianpowergrid,9781476.260000002,1,53865.0,2024-04-18,2026-11-11,2.6,2,Austrian Power Grid AG,DeAngeli Prodotti srl
+GLN9110018132783,7,1,N:flughafenwien,4175994.4,1,53767.0,2023-03-14,2026-11-12,2.5,4,Flughafen Wien AG,NORA Tech GmbH
+N:musikbertraminhpeterbertramek,9,1,N:universitatfurmusikdarstellendekunstgraz,52070.189999999995,9,52070.189999999995,2024-11-22,2024-11-22,5.222222222222222,1,Universität für Musik und darstellende Kunst Graz,Musik - Bertram Inh. Peter Bertram e. K.
+N:mp2itsolutions,7,1,N:svdburomanagement,4785712.569999999,1,50232.0,2019-11-12,2026-04-24,3.2857142857142856,6,SVD Büromanagement GmbH,MP2 IT-Solutions GmbH
+FN299010x,7,1,N:osterreichischepostbus,384296.31,2,40449.38,2021-10-29,2026-07-27,9.0,4,Österreichische Postbus AG,Schneider GmbH Zentrale
+FN286290s,6,1,N:osterreichischepostbus,246493.19999999998,3,31185.49,2021-10-29,2024-04-08,8.333333333333334,3,Österreichische Postbus AG,Erwin Schober GmbH Zentrale
+FN612932x,7,1,N:osterreichischepostbus,9987679.6,1,26633.52,2025-07-16,2026-07-27,18.571428571428573,2,Österreichische Postbus AG,Taxi Busreisen Schreder GmbH Taxi Busreisen
+FN625558p,6,1,N:osterreichischepostbus,505091.16000000003,2,24665.5,2024-11-10,2026-09-01,8.5,3,Österreichische Postbus AG,Taxi Traismauer Marcus Zupanac Taxi Traismauer
+FN32552x,16,1,N:landniederosterreichpanostrassenbauabteilung8waidhofenanderthaya,915784.4299999999,1,23983.82,2021-03-17,2026-07-06,4.1875,6,"Land Niederösterreich, p.A. NÖ Straßenbauabteilung 8, Waidhofen an der Thaya",Johann Neuwirth GesmbH
+N:votrubamusikinstrumente,11,1,N:universitatfurmusikdarstellendekunstgraz,23355.64,11,23355.64,2024-11-22,2024-11-22,5.7272727272727275,1,Universität für Musik und darstellende Kunst Graz,Votruba Musikinstrumente GmbH
+FN178527s,6,1,N:osterreichischepostbus,102789.67,3,21399.67,2020-07-28,2026-08-26,6.166666666666667,4,Österreichische Postbus AG,Wilhelm Fasching GmbH Zentrale
+N:robertrybkarjrybkabaumobeltischler,7,1,N:pensionsversicherungsanstalt,2506943.32,1,19535.32,2023-04-03,2025-06-10,1.2857142857142858,2,Pensionsversicherungsanstalt,Robert Rybka - R.J.Rybka Bau & Möbeltischler
+N:thomann,9,1,N:universitatfurmusikdarstellendekunstgraz,19339.08,9,19339.08,2024-11-22,2024-11-22,4.888888888888889,1,Universität für Musik und darstellende Kunst Graz,Thomann GmbH
+N:busunternehmenwaltermarek,6,1,N:osterreichischepostbus,254147.89,3,17332.800000000003,2020-07-28,2026-09-01,7.333333333333333,3,Österreichische Postbus AG,Busunternehmen Walter Marek Zentrale
+N:ztschratt,5,1,N:obbinfrastruktur,17606.0,4,15130.0,2026-11-04,2026-11-10,1.0,1,ÖBB-Infrastruktur AG,ZT-Schratt
+N:turkottmultitechnik,5,1,N:republikosterreichvertretendurchdenbundesministerfurinneres,1513.0,5,1513.0,2019-01-07,2019-02-21,1.0,1,"Republik Österreich, vertreten durch den Bundesminister für Inneres",Türkott Multitechnik GmbH
+FN286486d,5,1,N:obbinfrastruktur,479280.9,1,1.0,2019-10-21,2025-10-22,2.0,5,ÖBB-Infrastruktur AG,Powerteam Dienstleistungen eGen
+FN258639b,10,1,N:osterreichischepost,959165.41,0,,2021-01-01,2021-12-01,3.9,1,Österreichische Post AG,MAIN Technische Dienstleistung-GmbH
+FN574125b,7,1,N:osterreichischepost,424853.11000000004,0,,2023-12-22,2023-12-22,19.0,1,Österreichische Post AG,ASSA ABLOY Industrietore GmbH
+GLN9110023811291,19,1,N:wienertourismusverband,17898660.42,0,,2019-12-20,2026-05-13,1.2105263157894737,6,Wiener Tourismusverband,Babiel GmbH
+N:skytollasintelligenteverkehrssysteme,6,1,N:asfinagmautservice,4415122.95,0,,2023-06-16,2026-07-23,1.5,3,ASFINAG Maut Service GmbH,"Skytoll, a. s., Intelligente Verkehrssysteme"
+N:loginedvsoftwareberatungtraining,15,1,N:svdburomanagement,5255541.0,0,,2022-01-14,2026-08-18,1.0,5,SVD Büromanagement GmbH,"Login EDV-Software, Beratung und Training GmbH"
+FN105435b,18,1,N:obbinfrastruktur,15084718.200000003,0,,2024-11-14,2026-09-16,3.0,3,ÖBB-Infrastruktur AG,Tomek Gesellschaft m.b.H.
+GLN9110024305553,10,1,N:stadtwienwienerwohnen,2711889.6,0,,2024-02-16,2026-02-25,4.4,3,Stadt Wien - Wiener Wohnen,Stallbaumer Architektur GmbH
+FN42388k,14,1,N:obbinfrastruktur,1362279.23,0,,2022-09-27,2026-09-08,16.142857142857142,3,ÖBB-Infrastruktur AG,Mineral Abbau GmbH
+GLN9110022504446,10,1,N:museumsquartiererrichtungsbetriebsgesmbh,938800.0,0,,2024-01-31,2024-05-02,1.3,1,MuseumsQuartier Errichtungs- und BetriebsgesmbH,Bureau F – Gestaltung GmbH
+FN385112t,32,1,N:austrianpowergrid,13968310.200000001,0,,2024-05-02,2026-11-19,1.84375,3,Austrian Power Grid AG,Ohmega Energy GmbH
+N:satoeurope,8,1,N:osterreichischepost,651283.1100000001,0,,2019-05-24,2025-06-04,5.125,2,Österreichische Post AG,Sato Europe GmbH
+FN566203b,12,1,N:obbinfrastruktur,1269855.0,0,,2022-01-08,2026-08-12,14.6,5,ÖBB-Infrastruktur AG,SF Forst-Konzept GmbH
+N:pmselektro,6,1,N:austrianpowergrid,800763.38,0,,2026-02-17,2026-04-16,1.0,1,Austrian Power Grid AG,PMS Elektro- und
+FN516286w,9,1,N:itservicesdersozialversicherung,691984.7,0,,2024-10-28,2026-07-08,1.0,3,IT-Services der Sozialversicherung GmbH,Nordcloud Austria GmbH
+N:venergi,17,1,N:wienenergie,2723900.11,0,,2025-07-03,2026-03-05,1.0,2,WIEN ENERGIE GmbH,Venergi GmbH
+N:argeantonhoferholubiczkatransporte,5,1,N:wienenergie,846640.0,0,,2024-01-09,2026-03-17,1.0,3,WIEN ENERGIE GmbH,"ARGE Anton Hofer GmbH, Holubiczka Transporte GmbH"
+GLN9110020033832,7,1,N:wienenergie,1654440.2,0,,2024-09-09,2026-02-09,1.1428571428571428,3,WIEN ENERGIE GmbH,Docs and Tools GmbH & Co KG
+N:erkaelektroinstallationsunternehme,17,1,N:wienenergie,1726513.2999999998,0,,2024-01-23,2026-01-23,1.0,3,WIEN ENERGIE GmbH,ERKA Elektroinstallationsunternehme
+N:venergibittekreditor302300verwenden,21,1,N:wienenergie,4285221.37,0,,2024-08-08,2025-06-05,1.0,2,WIEN ENERGIE GmbH,Venergi GmbH *Bitte Kreditor 302300 verwenden*
+N:driescherfsohne,11,1,N:tiwagtirolerwasserkraftvertretendurchtinetztirolernetze,1069301.74,0,,2025-09-24,2026-11-19,1.0,2,TIWAG-Tiroler Wasserkraft AG vertreten durch TINETZ-Tiroler Netze GmbH,Driescher F.& Söhne GmbH & Co
+GLN9110015482935,22,1,N:stadtwienwienerwohnen,26326470.49,0,,2019-04-03,2026-06-29,3.3181818181818183,8,Stadt Wien - Wiener Wohnen,Zirngast Fenster-Türen Gesellschaft m.b.H.
+GLN9110021455213,8,1,N:magistratderstadtwienmagistratsabteilung48,5033200.0,0,,2022-12-23,2026-08-26,3.0,4,Magistrat der Stadt Wien - Magistratsabteilung 48,Eisenwagen Baumaschinen GmbH
+GLN9110016186771,5,1,N:bundesrechenzentrum,697405.0,0,,2024-05-22,2026-10-21,1.0,3,Bundesrechenzentrum GmbH,Capgemini Consulting Österreich AG
+FN446947a,6,1,N:wisegwienersubstanzerhaltungsgmbh,711342.8,0,,2026-03-13,2026-08-04,3.3333333333333335,1,WISEG - Wiener Substanzerhaltungsg.m.b.H. & Co KG,UB Urban Building GmbH
+N:koncarinstrument,6,1,N:austrianpowergrid,1260150.0,0,,2025-01-23,2026-08-31,1.0,2,Austrian Power Grid AG,Koncar - Instrument
+N:plastfarbspzoospk,9,1,N:geldserviceaustrialogistikfurwertgestionierungtransportkoordinationgmbh,2669471.6900000004,0,,2021-11-16,2026-09-03,2.0,4,"GELDSERVICE AUSTRIA, Logistik für Wertgestionierung und Transportkoordination G.m.b.H.",Plast-farb Sp. z o.o. Sp. k
+GLN9110016498560,6,1,N:stadtwienwienerwohnen,747356.5599999999,0,,2023-01-05,2026-09-24,6.666666666666667,3,Stadt Wien - Wiener Wohnen,DCD Design Construct Develop BauplanungsgmbH
+FN60951i,6,1,N:obbinfrastruktur,14468497.71,0,,2019-06-06,2022-05-31,8.333333333333334,4,ÖBB-Infrastruktur AG,Pfleger Bau GmbH Pfleger Bau GmbH
+N:mantruckbusvertrieb,130,1,N:asfinagservice,32368572.419999994,0,,2018-02-24,2024-01-16,1.0,7,ASFINAG Service GmbH,MAN Truck & Bus Vertrieb
+N:herbertgschwindlbuslinien,5,1,N:wienerlinien,51339998.519999996,0,,2019-04-25,2020-10-06,5.6,2,WIENER LINIEN GmbH & Co KG,Herbert Gschwindl Buslinien GmbH
+FN462853t,12,1,N:osterreichischebundesforste,3357937.9,0,,2020-03-13,2026-02-17,2.75,3,Österreichische Bundesforste AG,Forstservice Dilmetz GmbH
+N:kuticforstbetriebe,6,1,N:osterreichischebundesforste,3144723.0,0,,2020-03-02,2024-09-10,3.5,3,Österreichische Bundesforste AG,Kutic Forstbetriebe GmbH
+N:nbus,9,1,N:niederosterreichischeverkehrsorganisationsgesmbhnovog,4984634.16,0,,2020-01-16,2025-01-24,1.4444444444444444,4,Niederösterreichische  Verkehrsorganisationsges. m.b.H. (NÖVOG),N Bus GmbH
+N:icconsultgesellschaftfurkommunikationsystemintegrationstandortosterreich,7,1,N:asfinagmautservice,2913591.44,0,,2020-06-30,2024-11-05,1.2857142857142858,4,ASFINAG Maut Service GmbH,"iC Consult Gesellschaft für Kommunikation & Systemintegration mbH, Standort Österreich"
+GLN9110016736419,10,1,N:wienerlinien,89057280.89,0,,2021-01-14,2025-11-10,4.5,4,WIENER LINIEN GmbH & Co KG,Herbert Gschwindl Buslinien GmbH
+N:bietergemeinschaftbestehendauseisenschutzgesellschaftmbhmarkierungenbeschichtungenschleichvia,31,1,N:autobahnenschnellstrassenfinanzierungs,10939294.61,0,,2019-11-20,2024-10-15,1.0,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Bietergemeinschaft bestehend aus;Eisenschutzgesellschaft m.b.H., Markierungen, Beschichtungen;Schleich Via GmbH, Zentrale"
+N:vscbike,5,1,N:osterreichischepost,1130194.4,0,,2020-09-02,2024-04-22,2.4,4,Österreichische Post AG,VSC Bike GmbH
+GLN9110003085735,7,1,N:stadtgemeindesaalfeldenamsteinernenmeer,938717.0,0,,2021-04-19,2021-09-14,2.5714285714285716,1,Stadtgemeinde Saalfelden am Steinernen Meer,Stadtgemeinde Saalfelden
+N:bietergemeinschaftbestehendaushabauhochtiefbaugesellschaftmbhtiefbauostwnobgldsecurozaunbauzaunbau,15,1,N:autobahnenschnellstrassenfinanzierungs,2414798.7199999997,0,,2018-10-30,2023-05-17,1.0,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Bietergemeinschaft bestehend aus;HABAU Hoch- und Tiefbaugesellschaft m.b.H., Tiefbau Ost (W,NÖ, Bgld);Securo Zaunbau GmbH, Zaunbau"
+N:inforesearchaustriainstitutfurmarktmeinungsforschung,11,1,N:osterreichischepost,2190444.88,0,,2019-03-11,2024-12-20,1.0,5,Österreichische Post AG,INFO Research Austria Institut für Markt- und Meinungsforschung GmbH
+N:volkermedizinprodukte,8,1,N:gemeinnutzigesalzburgerlandesklinikenbetriebsgesellschaft,6447738.82,0,,2019-10-28,2022-09-29,1.125,3,Gemeinnützige Salzburger Landeskliniken Betriebsgesellschaft mbH,Völker Medizinprodukte GmbH
+FN76532y,5,1,N:asfinagalpenstrassen,714750.0,0,,2017-06-01,2026-01-27,2.2,3,ASFINAG Alpenstraßen GmbH,Energie AG Oberösterreich
+N:argema31tarifewibebamortinger,5,1,N:magistratderstadtwienmagistratsabteilung31,18501546.48,0,,2021-12-28,2021-12-28,5.0,1,Magistrat der Stadt Wien - Magistratsabteilung 31,ARGE MA 31 - TARIFE Wibeba - Mörtinger
+FN317406z,5,1,N:asfinagalpenstrassen,1177192.0,0,,2021-01-01,2026-01-01,1.0,5,ASFINAG Alpenstraßen GmbH,ATM Abfallwirtschaft Tirol Mitte GmbH
+FN21354d,5,1,N:asfinagalpenstrassen,1168809.0,0,,2020-05-12,2025-04-11,2.2,3,ASFINAG Alpenstraßen GmbH,"Freudenthaler GmbH & CO KG, Zentrale"
+N:wilhelmmichael,13,1,N:osterreichischebundesforste,4356527.74,0,,2022-01-01,2024-09-10,3.1538461538461537,3,Österreichische Bundesforste AG,Wilhelm Michael GmbH
+GLN9110006184442,10,1,N:stadtwienwienerwohnen,8043525.55,0,,2025-01-16,2025-07-07,3.3,1,Stadt Wien - Wiener Wohnen,Stadt Wien - Wiener Wohnen
+GLN9110015341140,20,1,N:bundesimmobiliengesellschaftmbh,4681043.24,0,,2019-06-12,2026-07-06,4.2,8,Bundesimmobiliengesellschaft m.b.H.,Peter Hartmann Gesellschaft m.b.H.
+FN85520s,5,1,N:railcargoaustria,622220.0,0,,2022-11-17,2025-11-13,1.0,4,Rail Cargo Austria AG,MIC-Datenverarbeitung
+GLN9110016135540,11,1,N:wienertourismusverband,13039421.270000001,0,,2022-07-26,2025-01-15,1.2727272727272727,4,Wiener Tourismusverband,Merkle technologies Austria GmbH
+N:bietergemeinschaftbestehendausebpschweizebpdeutschlandheuschboesefeldtitsystemhausfurverkehrstelematischeanwendungenevonverkehrstechnik,99,1,N:autobahnenschnellstrassenfinanzierungs,16743068.29,0,,2021-10-22,2026-09-07,1.0404040404040404,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Bietergemeinschaft bestehend aus;EBP Schweiz AG, EBP Deutschland GmbH;Heusch/Boesefeldt GmbH, IT-Systemhaus für Verkehrstelematische Anwendungen;evon GmbH, Verkehrstechnik"
+GLN9110026966431,7,1,N:bundesimmobiliengesellschaftmbh,985851.96,0,,2019-05-06,2025-07-17,4.428571428571429,4,Bundesimmobiliengesellschaft m.b.H.,KAP-TECH GmbH
+N:dentsplysironadeutschland,33,1,N:osterreichischegesundheitskasseogk,24844659.85,0,,2023-03-31,2026-10-28,1.0,4,Österreichische Gesundheitskasse - ÖGK,Dentsply Sirona Deutschland GmbH
+GLN9110016090573,69,1,N:bundesrechenzentrum,12150245.649999999,0,,2021-10-29,2025-09-03,1.0,5,Bundesrechenzentrum GmbH,Unique Computing Solutions GmbH
+GLN9110016210216,11,1,N:munzeosterreich,2283532.5100000002,0,,2024-03-29,2026-06-30,13.454545454545455,3,Münze Österreich Aktiengesellschaft,JOB TIME Personalbereitstellung GmbH
+FN401298w,22,1,N:obbinfrastruktur,1924987.1,0,,2022-06-09,2026-09-23,16.09090909090909,3,ÖBB-Infrastruktur AG,Schärdinger Granit Industrie GmbH
+GLN9110016942230,19,1,N:zamsteiermark,769031.5499999999,0,,2020-02-12,2024-09-01,1.0,2,zam Steiermark GmbH,IDS – Interactive Data Solutions Költringer & Streili KG
+FN33323f,11,1,N:bundesministeriumfurarbeitsozialesgesundheitpflegekonsumentenschutzsektionviigruppeaabteilung10impfwesen,4929318.300000001,0,,2025-08-28,2025-11-06,1.0,1,"Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz - Sektion VII/Gruppe A/Abteilung 10 (Impfwesen)",Vifor Pharma Österreich GmbH
+N:premkarlerdbewegunggartenpflegedienersdorf2568224kaindorf,13,1,N:feistritzwerkesteweag,649119.7000000001,0,,2025-07-28,2026-05-29,1.0,2,Feistritzwerke-STEWEAG GmbH,"Prem Karl Erdbewegung & Gartenpflege, Dienersdorf 256,  8224 Kaindorf"
+N:argerahmenoeynsud202526leyrergrafpossehl,13,1,N:autobahnenschnellstrassenfinanzierungs,1197882.94,0,,2025-06-25,2026-07-22,1.0,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"ARGE Rahmen OEYN SÜD 2025-26, Leyrer+Graf - Possehl"
+FN194784y,6,1,N:osterreichischepost,455511.0,0,,2023-09-12,2023-09-12,8.0,1,Österreichische Post AG,Teamforce Human Resources GmbH
+N:argededalushealthcaregesmbhatdedalushealthcarede,21,1,N:nolandesgesundheitsagentur,31421179.74,0,,2024-06-27,2026-09-11,1.0,3,NÖ Landesgesundheitsagentur,ARGE Dedalus HealthCare Ges.m.b.H (AT) und Dedalus HealthCare GmbH (DE)
+FN14632v,12,1,N:autobahnenschnellstrassenfinanzierungs,2534391.48,0,,2020-02-04,2025-12-12,1.3333333333333333,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Auerböck GesmbH & CoKG, Auerböck Ges.m.b.H. & Co. KG"
+FN332371g,6,1,N:asfinagalpenstrassen,1207830.45,0,,2021-10-22,2026-11-30,1.0,5,ASFINAG Alpenstraßen GmbH,Bechter Bernd Werner Transporte Erdbau Kehrdienst
+N:erdbewegungsunternehmengeorgkoflergesmbh,5,1,N:tiwagtirolerwasserkraftvertretendurchtinetztirolernetze,754060.0,0,,2026-02-03,2026-08-19,1.0,1,TIWAG-Tiroler Wasserkraft AG vertreten durch TINETZ-Tiroler Netze GmbH,Erdbewegungsunternehmen Georg Kofler Ges.m.b.H.
+N:hanshausergesmh,8,1,N:tiwagtirolerwasserkraftvertretendurchtinetztirolernetze,1047560.97,0,,2026-01-13,2026-07-08,1.0,1,TIWAG-Tiroler Wasserkraft AG vertreten durch TINETZ-Tiroler Netze GmbH,Hans Hauser Ges.m.H. & Co KG
+N:martinfurumweltenergietechnik,8,1,N:wienenergie,10088568.100000001,0,,2023-06-23,2026-03-16,1.0,4,WIEN ENERGIE GmbH,Martin GmbH für Umwelt- und Energietechnik
+N:hanseibingergesellschaftmbhbaumaschinenzubehorverschleisste,7,1,N:wienenergie,1952009.1099999999,0,,2024-02-05,2026-03-30,1.0,3,WIEN ENERGIE GmbH,"Hans Eibinger Gesellschaft m.b.H., Baumaschinen, Zubehör, Verschleißte"
+N:fraunhoferaustriaresearchgesellschaftmitbeschrankter,5,1,N:wienenergie,380538.2,0,,2024-06-20,2025-04-29,1.0,2,WIEN ENERGIE GmbH,Fraunhofer Austria Research GmbH Gesellschaft mit beschränkter
+GLN9110017786253,8,1,N:wienenergie,20471100.16,0,,2024-04-26,2026-03-20,1.25,3,WIEN ENERGIE GmbH,Jünger+Gräter Austria GmbH
+N:ictnetherlandsbv,12,1,N:railcargoaustria,2989755.6,0,,2023-11-09,2026-05-20,2.0,4,Rail Cargo Austria AG,ICT Netherlands B.V.
+N:telc,8,1,N:osterreichischerintegrationsfonds,1043250.76,0,,2026-05-28,2026-05-28,1.0,1,Österreichischer Integrationsfonds,telc
+GLN9110027592356,6,1,N:landforstwasserwirtschaftlichesrechenzentrum,1966500.0,0,,2019-12-20,2026-05-07,1.0,6,"Land-, forst- und wasserwirtschaftliches Rechenzentrum GmbH",Magnolia International Ltd.
+N:leanprojektmanagementleanconstructionconsulting,7,1,N:autobahnenschnellstrassenfinanzierungs,1427814.24,0,,2023-12-05,2026-04-14,4.428571428571429,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Lean Projektmanagement GmbH Lean Construction Consulting
+FN342179f,6,1,N:autobahnenschnellstrassenfinanzierungs,2276156.0,0,,2023-12-12,2026-08-18,1.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"ConSol Austria Software GmbH, IT-Consulting"
+GLN9110016906867,6,1,N:wienergesundheitsverbunduniversitatsklinikumakhwien,1358719.66,0,,2026-06-17,2026-09-09,2.1666666666666665,1,Wiener Gesundheitsverbund - Universitätsklinikum AKH Wien,Fisher Scientific (Austria) GmbH
+FN313631y,6,1,N:obbpersonenverkehr,220500262.17000002,0,,2024-01-04,2026-09-07,2.0,3,ÖBB-Personenverkehr AG,Newrest Wagons-Lits Austria GmbH
+N:duraautomotivesystemssalesmarketing,7,1,N:obbtechnischeservices,3383672.58,0,,2020-01-29,2026-04-28,1.0,6,ÖBB-Technische Services Gesellschaft mbH,DURA Automotive Systems GmbH Sales & Marketing
+GLN9110021811682,5,1,N:bundesimmobiliengesellschaftmbh,730401.3400000001,0,,2019-06-13,2024-06-10,4.4,4,Bundesimmobiliengesellschaft m.b.H.,Grassl Bau GmbH
+GLN9110022164244,9,1,N:bundesrechenzentrum,620447.99,0,,2019-03-08,2019-07-30,1.0,1,Bundesrechenzentrum GmbH,BEKO Engineering & Informatik GmbH & Co KG
+GLN9110026956630,10,1,N:stadtwienwienerwohnen,810077.63,0,,2020-01-09,2025-03-12,2.5,5,Stadt Wien - Wiener Wohnen,Trisko Blitzschutzbau GmbH
+GLN9110028096242,6,1,N:bundesrechenzentrum,1128724.21,0,,2019-11-12,2020-03-17,1.0,2,Bundesrechenzentrum GmbH,Digitalberatung GmbH
+FN104649x,7,1,N:autobahnenschnellstrassenfinanzierungs,3150035.34,0,,2016-07-19,2024-10-16,1.2857142857142858,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"LOOMIS ÖSTERREICH GMBH, Backoffice"
+N:argewildschutzzaunhabausecurogreinerstrasse634320perg,5,1,N:autobahnenschnellstrassenfinanzierungs,1365461.62,0,,2020-02-06,2021-05-26,1.0,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"ARGE Wildschutzzaun Habau/Securo, Greiner Straße 63, 4320 Perg"
+FN35992f,7,1,N:obbinfrastruktur,7587921.23,0,,2020-10-07,2024-08-12,2.2857142857142856,4,ÖBB-Infrastruktur AG,Pipelife Austria GmbH & Co KG Tiefbau
+N:albirogesmbh,28,1,N:osterreichischepost,11060733.58,0,,2019-05-03,2024-08-01,5.321428571428571,6,Österreichische Post AG,ALBIRO Ges.m.b.H.
+N:openforceinformationtechnology,11,1,N:stadtwienwienerwohnenkundenservice,6904856.24,0,,2020-01-02,2023-10-02,1.0,3,Stadt Wien - Wiener Wohnen Kundenservice GmbH,openForce Information Technology GesmbH
+GLN9110027349127,7,1,N:stadtwienwienerwohnen,392161.0,0,,2020-09-11,2024-02-21,13.428571428571429,4,Stadt Wien - Wiener Wohnen,Baumanagement Feik GmbH
+N:argeschranzedermitterer,5,1,N:austrianpowergrid,787600.0,0,,2020-11-12,2024-10-01,2.0,5,Austrian Power Grid AG,ARGE Schranz-Eder-Mitterer
+GLN9110014195287,7,1,N:magistratderstadtwienmagistratsabteilung34,333286.42000000004,0,,2020-12-16,2025-02-17,3.857142857142857,5,Magistrat der Stadt Wien - Magistratsabteilung 34,Dipl.-Ing.Dr. Werner Roth
+GLN9110023216065,5,1,N:landtirol,716380.24,0,,2020-08-11,2023-02-07,6.4,4,Land Tirol,Helmut Horvath Gebäudereinigung
+GLN9110016212173,8,1,N:bundesrechenzentrum,13713295.33,0,,2021-06-16,2025-12-15,1.0,5,Bundesrechenzentrum GmbH,T.L.S. Transport&Logistik Schaubach GmbH
+GLN9110026694372,12,1,N:osterreichischeapothekerkammer,1418368.9200000002,0,,2021-05-17,2021-05-17,3.0,1,Österreichische Apothekerkammer,P8 Marketing GmbH
+GLN9110015388992,6,1,N:umweltbundesamt,50141900.0,0,,2021-07-19,2026-11-02,3.0,4,Umweltbundesamt GmbH,Ing. E. Steiner High-Tech Personalbereitstellungs- und technische Dienstleistungsgesellschaft m.b.H.
+N:pantarheiadvisorsunternehmensberatung,11,1,N:osterreichischepost,768075.0,0,,2020-01-29,2022-10-17,2.0,3,Österreichische Post AG,pantarhei advisors Unternehmens- beratung GmbH
+N:atlaspersonalmanagement,21,1,N:osterreichischepost,1870709.1400000001,0,,2019-07-11,2024-11-12,4.142857142857143,6,Österreichische Post AG,Atlas Personal Management GmbH
+GLN9110021001649,6,1,N:munzeosterreich,1128000.0,0,,2020-06-26,2024-01-31,1.6666666666666667,5,Münze Österreich Aktiengesellschaft,Gassauer-Fleissner Rechtsanwälte GmbH
+GLN9110015900996,8,1,N:bundesimmobiliengesellschaftmbh,692468.47,0,,2020-06-22,2025-04-29,4.25,6,Bundesimmobiliengesellschaft m.b.H.,E.O.T. Oberflächentechnik GmbH.
+N:efkon,6,1,N:asfinagmautservice,584076.09,0,,2019-06-26,2021-09-29,1.0,2,ASFINAG Maut Service GmbH,Efkon GmbH
+FN77803t,6,1,N:asfinagalpenstrassen,1310048.85,0,,2021-11-22,2026-11-26,1.0,4,ASFINAG Alpenstraßen GmbH,Anton Bösch Transportges.m.b.H.
+GLN9110035969911,8,1,N:magistratderstadtwienmagistratsabteilung31,10762858.45,0,,2019-12-16,2024-12-02,3.0,5,Magistrat der Stadt Wien - Magistratsabteilung 31,Bilfinger Bohr- u. Rohrtechnik GmbH
+GLN9110015331165,8,1,N:wirtschaftskammerwienwirtschaftsforderungsinstitut,154725.0,0,,2022-03-15,2025-10-24,2.625,4,"Wirtschaftskammer Wien, Wirtschaftsförderungsinstitut","Druckerei Odysseus, Stavros Vrachoritis Ges.m.b.H"
+GLN9110017812648,15,1,N:oesterreichischenationalbank,10686745.459999999,0,,2025-06-02,2026-12-10,1.1428571428571428,2,Oesterreichische Nationalbank,PSA Payment Services Austria GmbH
+FN399287m,19,1,N:osterreichischepost,1516335.29,0,,2024-06-19,2024-07-29,17.0,1,Österreichische Post AG,G%26P Facility Service GmbH
+FN471156b,17,1,N:osterreichischepost,2270226.31,0,,2024-06-29,2024-07-25,17.0,1,Österreichische Post AG,IFMS Infrastrukturelles Facility Management Service GmbH
+FN107110s,30,1,N:obbinfrastruktur,2457127.34,0,,2023-01-20,2026-09-21,16.0,4,ÖBB-Infrastruktur AG,ASAMER Kies- und Betonwerke GmbH
+N:divconconsulting,5,1,N:obbbusinesscompetencecenter,632200.0,0,,2022-07-18,2025-12-17,2.0,4,ÖBB Business Competence Center GmbH,DIVCON Consulting GmbH
+GLN9110017502112,24,1,N:bundesrechenzentrum,3679578.94,0,,2022-07-06,2026-06-12,1.0,5,Bundesrechenzentrum GmbH,Prime Force GmbH
+N:saarstahlrailsas,51,1,N:obbinfrastruktur,11271698.34,0,,2023-12-05,2026-09-11,2.0,3,ÖBB-Infrastruktur AG,SAARSTAHL RAIL SAS
+N:61fbvergg2018geheimhaltungzurwahrungdeswettbewerbs,13,1,N:nolandesgesundheitsagentur,39670897.760000005,0,,2024-09-17,2026-06-18,3.4615384615384617,3,NÖ Landesgesundheitsagentur,§§61f BVergG 2018: Geheimhaltung zur Wahrung des Wettbewerbs
+FN104707g,61,1,N:vereinigtebuhnenwien,935803.0,0,,2022-07-11,2026-11-11,1.2622950819672132,5,Vereinigte Bühnen Wien GmbH,Lambert Hofer 1862 GmbH
+FN124266w,26,1,N:autobahnenschnellstrassenfinanzierungs,16709223.309999999,0,,2019-11-20,2026-07-24,1.2307692307692308,6,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Bietergemeinschaft bestehend aus;Eisenschutzgesellschaft m.b.H., Markierungen, Beschichtungen;Schleich Via GmbH, Zentrale"
+GLN9110015563566,12,1,N:munzeosterreich,2210787.19,0,,2024-01-08,2026-06-30,11.416666666666666,3,Münze Österreich Aktiengesellschaft,I.K. Hofmann GmbH
+FN157159t,13,1,N:obbinfrastruktur,1473180.43,0,,2023-02-13,2026-09-22,16.0,4,ÖBB-Infrastruktur AG,Dipl.-Ing. Appel Handels GmbH
+GLN9110016725710,13,1,N:wirtschaftskammerwienwirtschaftsforderungsinstitut,392099.0,0,,2021-10-21,2025-04-07,1.0,5,"Wirtschaftskammer Wien, Wirtschaftsförderungsinstitut",Crossdesign Werbeagentur GmbH
+GLN9110005918796,5,1,N:wellcongesellschaftfurpraventionarbeitsmedizin,1009915.6100000001,0,,2022-10-04,2026-03-23,1.0,4,WELLCON Gesellschaft für Prävention und Arbeitsmedizin GmbH,Dipl.-Ing. Tobias Fankhauser
+FN528274z,6,1,N:osterreichischegesundheitskasse,1748333.33,0,,2025-01-08,2025-11-10,7.0,1,Österreichische Gesundheitskasse,Vitera Productions e.U.
+FN92467g,6,1,N:gemeinnutzigesalzburgerlandesklinikenbetriebsgesellschaft,618506.75,0,,2025-08-06,2026-09-10,1.0,2,Gemeinnützige Salzburger Landeskliniken Betriebsgesellschaft mbH,GSM Gesellschaft f. Sicherheit i.d. MT GmbH
+FN455727m,6,1,N:obbinfrastruktur,2150975.86,0,,2021-06-14,2025-11-17,2.1666666666666665,4,ÖBB-Infrastruktur AG,FKM Schleifsystemtechnik GmbH Geschäftsführung
+FN321915f,18,1,N:obbinfrastruktur,4128524.89,0,,2021-12-13,2025-12-17,19.88888888888889,5,ÖBB-Infrastruktur AG,Michael Hörtnagl GmbH
+N:wagneraustria,6,1,N:austrianpowergrid,721911.38,0,,2025-05-06,2026-06-15,2.0,2,Austrian Power Grid AG,Wagner Austria GmbH
+N:trenchgermany,18,1,N:austrianpowergrid,4546359.16,0,,2024-08-05,2026-11-09,1.5555555555555556,3,Austrian Power Grid AG,TRENCH GERMANY GMBH
+FN398331g,10,1,N:nolandesgesundheitsagentur,19993030.9,0,,2025-05-26,2025-11-12,1.9,1,NÖ Landesgesundheitsagentur,Johanniter NÖ-Wien Rettungs- und Einsatzdienste mildtätige GmbH
+N:artdecoexim,15,1,N:vereinigtebuhnenwien,1231787.83,0,,2022-12-12,2026-03-03,2.3333333333333335,5,Vereinigte Bühnen Wien GmbH,ART DECO EXIM SRL
+N:gbernhardtssohnegesellschaftmbh,7,1,N:wienenergie,979694.0,0,,2025-04-28,2025-09-15,1.0,1,WIEN ENERGIE GmbH,G. Bernhardt´s Söhne Gesellschaft m.b.H.
+GLN9110015498295,8,1,N:wienenergie,5091182.28,0,,2024-01-08,2025-11-05,1.625,2,WIEN ENERGIE GmbH,Ing. M. Wieland Gesellschaft m.b.H.
+N:baumit,10,1,N:wienenergie,1203411.3,0,,2024-01-15,2025-01-29,1.0,2,WIEN ENERGIE GmbH,Baumit GmbH
+N:dbmasters,10,1,N:pensionsversicherungsanstalt,618200.0,0,,2019-07-03,2026-11-25,1.0,4,Pensionsversicherungsanstalt,DB Masters GmbH
+FN458211s,20,1,N:wisegwienersubstanzerhaltungsgmbh,1913091.4,0,,2025-03-19,2026-08-04,3.35,2,WISEG - Wiener Substanzerhaltungsg.m.b.H. & Co KG,SOLO Bau KG
+GLN9110030804620,12,1,N:stadtwienwienerwohnen,36655282.559999995,0,,2024-07-26,2026-10-12,5.75,3,Stadt Wien - Wiener Wohnen,ZECH Bau Austria GmbH
+GLN9110025839507,10,1,N:stadtwienwienerwohnen,1340822.66,0,,2020-08-26,2026-12-04,5.7,6,Stadt Wien - Wiener Wohnen,SEN Architekten ZT OG
+FN552645p,28,1,N:osterreichischepost,2566364.0,0,,2023-08-02,2023-12-27,1.0,1,Österreichische Post AG,"sapio HCM Beratung, Entwicklung und Cloud Integration GmbH"
+N:triestrampartnergmbhunternehmensberatung,16,1,N:agesosterreichischeagenturfurundernahrungssicherheit,1523766.9099999997,0,,2019-10-11,2026-02-05,1.0,7,AGES – Österreichische Agentur fürund Ernährungssicherheit GmbH,Triestram und Partner GmbHUnternehmensberatung
+N:federalmogulbremsbelagfiliale,5,1,N:obbtechnischeservices,4287350.0,0,,2019-11-27,2024-10-18,1.6,3,ÖBB-Technische Services Gesellschaft mbH,Federal-Mogul Bremsbelag GmbH Filiale
+FN83218f,9,1,N:obbinfrastruktur,6788435.53,0,,2019-07-16,2024-06-21,2.0,4,ÖBB-Infrastruktur AG,ETS Energie- und Telecom Service GmbH Zentrale
+N:cofrensasfiliale,6,1,N:obbtechnischeservices,1229474.8,0,,2019-11-13,2023-12-18,1.0,4,ÖBB-Technische Services Gesellschaft mbH,Cofren SAS Filiale
+N:kontroneurope,16,1,N:obbinfrastruktur,2330186.5,0,,2019-08-19,2025-03-18,,7,ÖBB-Infrastruktur AG,Kontron Europe GmbH
+N:joanneumresearchforschungsgesellschaftmbh,10,1,N:autobahnenschnellstrassenfinanzierungs,1568100.0,0,,2020-03-17,2024-03-11,1.0,5,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Joanneum Research Forschungsgesellschaft m.b.H.
+GLN9110015634051,9,1,N:stadtwienwienerwohnen,11706314.759999998,0,,2019-05-23,2025-01-24,1.7777777777777777,4,Stadt Wien - Wiener Wohnen,"Elektro - Wazek, Gesellschaft m.b.H."
+GLN9110018071334,5,1,N:magistratderstadtwienmagistratsabteilung34,2731706.14,0,,2019-03-12,2026-09-21,8.4,4,Magistrat der Stadt Wien - Magistratsabteilung 34,Bozo MISKIC GmbH
+N:aneosolutions,6,1,N:svdburomanagement,5485412.22,0,,2020-04-14,2024-04-05,2.6666666666666665,4,SVD Büromanagement GmbH,Aneo Solutions GmbH
+GLN9110022562033,5,1,N:landtirol,588092.0499999999,0,,2019-12-17,2022-12-16,6.2,3,Land Tirol,NEBO Gebäudereinigung GmbH
+N:bietergemeinschaftbestehendausmaterialprufanstalthartlakkreditierteprufstellebmstringgerhardfenzakkreditierteprufstelle,7,1,N:autobahnenschnellstrassenfinanzierungs,548096.86,0,,2017-07-11,2020-04-14,1.7142857142857142,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Bietergemeinschaft bestehend aus;Materialprüfanstalt Hartl GmbH, Akkreditierte Prüfstelle;Bmstr. Ing. Gerhard Fenz GmbH, Akkreditierte Prüfstelle"
+N:elektromarics,10,1,N:steiermarkischekrankenanstaltengesellschaftmbh,2194403.71,0,,2019-04-15,2024-12-10,4.1,6,Steiermärkische Krankenanstaltengesellschaft m.b.H.,Elektro Marics GmbH
+N:itnovum,8,1,N:stadtwienwienerwohnenkundenservice,2610388.66,0,,2019-10-01,2023-01-01,1.0,4,Stadt Wien - Wiener Wohnen Kundenservice GmbH,it-novum GmbH
+GLN9110001186809,6,1,N:magistratderstadtwienmagistratsabteilung42,1699739.31,0,,2020-11-17,2024-10-25,1.3333333333333333,5,Magistrat der Stadt Wien - Magistratsabteilung 42,Peter Schuster
+N:bietergemeinschaftbestehendaussaubermacherdienstleistungskeyaccountfischerentsorgungstransportverkauf,15,1,N:autobahnenschnellstrassenfinanzierungs,5747017.95,0,,2020-03-30,2021-10-19,2.6,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Bietergemeinschaft bestehend aus;Saubermacher Dienstleistungs AG, Key Account;Fischer Entsorgungs- und Transport GmbH, Verkauf"
+N:rbsresponsiblebusinesssolutions,6,1,N:osterreichischepost,695910.0,0,,2020-07-08,2024-01-11,2.8333333333333335,4,Österreichische Post AG,RBS Responsible Business Solutions GmbH
+GLN9110015689303,10,1,N:bundesrechenzentrum,2715494.97,0,,2021-01-12,2026-01-12,1.2,6,Bundesrechenzentrum GmbH,Goessler Kuverts GmbH
+N:rauhofforsttechnik,6,1,N:osterreichischebundesforste,563921.4,0,,2021-01-27,2024-09-10,1.5,3,Österreichische Bundesforste AG,Rauhof Forsttechnik GmbH
+FN488807i,10,1,N:osterreichischepostbus,3524266.6899999995,0,,2021-03-23,2026-04-21,9.571428571428571,3,Österreichische Postbus AG,Frank Reisen GmbH Zentrale
+FN41609s,7,1,N:innsbruckerkommunalbetriebe,1430283.62,0,,2021-07-08,2026-01-27,1.0,6,Innsbrucker Kommunalbetriebe Aktiengesellschaft,Ragg GmbH
+N:kazursicherstellungdesfreienlauterenwettbewerbsbeiabrufenausderrv,11,1,N:landniederosterreichpaamtdernolandesregierung,9480869.899999999,0,,2021-06-16,2024-05-02,3.272727272727273,4,"Land Niederösterreich, p.A. Amt der NÖ-Landesregierung",kA zur Sicherstellung des freien und lauteren Wettbewerbs bei Abrufen aus der RV
+N:innucesolutions,10,1,N:osterreichischepost,625847.38,0,,2017-02-13,2024-10-07,3.0,4,Österreichische Post AG,InNuce Solutions GmbH
+N:cronosconsulting,7,1,N:netzniederosterreich,34924946.8,0,,2021-09-27,2022-12-31,13.285714285714286,2,Netz Niederösterreich GmbH,Cronos Consulting GmbH
+N:rvpartner2,28,1,N:stadtwienma01wiendigital,1327739.95,0,,2021-12-03,2022-01-11,4.678571428571429,2,Stadt Wien - MA 01 - Wien Digital,RV-Partner 2
+FN472127f,15,1,N:innsbruckerimmobilien,7886281.209999999,0,,2021-09-24,2025-11-26,3.0,5,Innsbrucker Immobilien GmbH & Co KG,Elektrotechnik Kilic GmbH
+N:hdiversfilialegreco,5,1,N:osterreichischepost,10340749.760000002,0,,2021-12-14,2023-01-24,4.0,3,Österreichische Post AG,HDI Vers. Filiale GrECo
+GLN9110017313541,12,1,N:wienertourismusverband,6373183.8,0,,2021-02-09,2024-12-15,1.0,3,Wiener Tourismusverband,EMAKINA Central & Eastern Europe GmbH
+N:zebrolfesschierenbeckassociates,11,1,N:covid19finanzierungsagenturdesbundes,3215530.3999999994,0,,2021-08-01,2023-10-01,1.0,3,Covid-19 Finanzierungsagentur des Bundes GmbH,zeb.rolfes.schierenbeck.associates gmbh
+N:yellowstarsolutionsbv,15,1,N:railcargoaustria,3528128.0,0,,2020-09-11,2023-09-21,3.0,4,Rail Cargo Austria AG,Yellow Star Solutions B.V.
+FN126896w,7,1,N:obbinfrastruktur,589256.7,0,,2022-03-01,2023-01-25,,2,ÖBB-Infrastruktur AG,Prangl Gesellschaft m.b.H.
+N:chefsculinar,10,1,N:stadtgemeindesalzburg,2535528.5700000003,0,,2020-01-01,2024-11-26,1.6,5,Stadtgemeinde Salzburg,Chefs Culinar GmbH
+N:abwabbruchbodenwasserreinigungsgesellschaftmbh,5,1,N:evnwarme,2586642.44,0,,2022-07-19,2022-07-19,3.8,1,EVN Wärme GmbH,"ABW Abbruch, Boden- und Wasserreinigungs- Gesellschaft m.b.H."
+GLN9110018127741,5,1,N:meinwienapartmentfondsfurtemporareswohneninwien,192067.2,0,,2022-09-22,2026-03-30,4.0,2,Mein Wien-Apartment: Fonds für temporäres Wohnen in Wien,RLH Bauservice GmbH
+N:elektroinstallationenmanfredzanolineu,5,1,N:innsbruckerimmobilien,903343.5700000001,0,,2022-06-21,2023-03-08,3.4,2,Innsbrucker Immobilien GmbH & Co KG,Elektroinstallationen Manfred Zanolin e.U.
+N:simoneggerforst,13,1,N:osterreichischebundesforste,1073384.0,0,,2023-03-31,2024-09-10,1.2307692307692308,2,Österreichische Bundesforste AG,Simon Egger Forst GmbH
+N:leitschutzhandelsumontage,7,1,N:autobahnenschnellstrassenfinanzierungs,1358451.96,0,,2018-10-30,2022-05-11,1.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,Leitschutz Handels- u. Montage GmbH
+N:aebischmidtinternationalandreasschwald,6,1,N:obbtechnischeservices,2102456.38,0,,2021-09-29,2023-10-09,1.0,3,ÖBB-Technische Services Gesellschaft mbH,Aebi Schmidt International AG Andreas Schwald
+N:skytek,7,1,N:austrianpowergrid,13201574.780000001,0,,2022-02-15,2024-04-05,1.1428571428571428,3,Austrian Power Grid AG,Skytek GmbH
+N:wankoinformationslogistik,8,1,N:osterreichischepost,645846.5,0,,2019-12-12,2024-12-20,6.0,5,Österreichische Post AG,Wanko Informationslogistik GmbH
+GLN9110015961935,15,1,N:bundesrechenzentrum,2479840.0,0,,2022-06-09,2024-12-19,1.0,3,Bundesrechenzentrum GmbH,SAS Institute Software GmbH
+N:arforstservice,7,1,N:osterreichischebundesforste,744870.0,0,,2024-01-24,2024-09-10,1.2857142857142858,1,Österreichische Bundesforste AG,AR Forstservice OG
+GLN9110003865023,10,1,N:klimaenergiefonds,12170000.0,0,,2022-11-29,2026-05-18,1.6,5,Klima- und Energiefonds,Caritas der Diözese Feldkirch
+GLN9110031947661,6,1,N:stadtwienwienerwohnen,428307.91000000003,0,,2024-05-24,2025-01-07,10.166666666666666,2,Stadt Wien - Wiener Wohnen,Dipl.-Ing. Siegfried Burger-Schattauer
+GLN9110015238655,13,1,N:klimaenergiefonds,122216666.69,0,,2023-01-24,2026-08-28,2.3846153846153846,4,Klima- und Energiefonds,ElectronicPartner Austria GmbH
+FN403646y,10,1,N:wisegwienersubstanzerhaltungsgmbh,1280067.0,0,,2025-03-19,2026-02-24,2.6,2,WISEG - Wiener Substanzerhaltungsg.m.b.H. & Co KG,RLH Bauservice GmbH
+N:mitsumotocorp,7,1,N:bundesministeriumfureuropaischeinternationaleangelegenheiten,3019626.0,0,,2021-02-05,2025-02-25,2.2857142857142856,5,Bundesministerium für europäische und internationale Angelegenheiten,Mitsumoto Corp.
+GLN9110016996813,7,1,N:schlossschonbrunnkulturbetriebsgesmbh,720883.0,0,,2022-11-15,2025-06-23,1.0,4,Schloß Schönbrunn Kultur- und Betriebsges.m.b.H.,CIRO GmbH
+FN177146i,5,1,N:innsbruckerimmobilien,2665253.3,0,,2025-05-08,2026-06-25,4.8,2,Innsbrucker Immobilien GmbH & Co KG,Duschek Haustechnik GmbH
+FN452561g,6,1,N:hoherebundeslehranstaltfurlandwirtschafternahrungpitzelstatten,3604.9700000000003,0,,2025-10-21,2026-08-20,1.0,2,Höhere Bundeslehranstalt für Landwirtschaft und Ernährung Pitzelstätten,CONATEX - DIDACTIC Lehrmittel GmbH
+FN417787v,5,1,N:osterreichischebundesforste,1010104.0,0,,2024-09-10,2026-02-17,97.8,2,Österreichische Bundesforste AG,AlpenHolz Aich GmbH
+FN215381m,8,1,N:wildbachlawinenverbauungforsttechnischerdienst,773668.0,0,,2026-03-04,2026-12-03,,1,Wildbach und Lawinenverbauung - Forsttechnischer Dienst,KEIL ERDBAU – Walter Keil Transporte und Erdbewegungen GmbH & Co KG
+N:splpowerlinesaustriacokg,5,1,N:niederosterreichischeverkehrsorganisationsgesmbhnovog,5079903.649999999,0,,2020-01-28,2022-03-14,1.0,3,Niederösterreichische  Verkehrsorganisationsges. m.b.H. (NÖVOG),SPL Powerlines Austria GmbH & CoKG
+N:hmforstteam,6,1,N:osterreichischebundesforste,483767.0,0,,2024-09-10,2024-09-10,1.0,1,Österreichische Bundesforste AG,HM FORSTTEAM GMBH & CO KG
+N:hubertazreiter,8,1,N:osterreichischebundesforste,640133.0,0,,2023-01-18,2024-09-10,1.25,2,Österreichische Bundesforste AG,Huber Tazreiter GmbH
+N:hilfswerkburgenlandbetriebs,6,1,N:landburgenland,44744116.0,0,,2025-08-12,2025-12-30,2.0,1,Land Burgenland,Hilfswerk Burgenland Betriebs GmbH
+FN346727v,5,1,N:obbbusinesscompetencecenter,795544.0,0,,2023-07-24,2026-07-07,3.0,3,ÖBB Business Competence Center GmbH,ALISCO GMBH
+FN419573w,11,1,N:agrarmarktaustria,12678861.3,0,,2023-05-23,2026-06-19,7.0,4,Agrarmarkt Austria,Equip GmbH
+GLN9110017675748,7,1,N:amtderoberosterreichischenlandesregierungabteilungnaturschutz,747948.1,0,,2019-12-09,2025-01-20,2.5714285714285716,2,Amt der oberösterreichischen Landesregierung - Abteilung Naturschutz,GreenTeam ARMING & EICHBERGER OG
+N:rhombergsersarailpower,6,1,N:wienerlokalbahnen,1343999.81,0,,2026-04-08,2026-04-20,1.0,1,WIENER LOKALBAHNEN GmbH,Rhomberg Sersa Rail Power GmbH
+GLN9110011382963,5,1,N:marktgemeindelofer,1828065.0,0,,2021-08-19,2021-08-31,2.0,1,Marktgemeinde Lofer,Marktgemeinde Lofer
+GLN9110018879947,5,1,N:arbeitsmarktserviceniederosterreich,6048296.63,0,,2019-10-21,2024-01-25,1.0,5,Arbeitsmarktservice Niederösterreich,Frauen für Frauen
+GLN9110016562759,5,1,N:wienergesundheitsverbundprojektentwicklungsbaumanagement,8275170.949999999,0,,2020-10-28,2024-02-20,1.2,3,Wiener Gesundheitsverbund Projektentwicklungs- und Baumanagement GmbH,Albert Wimmer ZT-GmbH
+N:tradingconsultinghpc,9,1,N:bundesministeriumfurfinanzen,1108666.33,0,,2023-01-17,2023-09-15,1.0,1,Bundesministerium für Finanzen,Trading & Consulting HPC GmbH
+FN84409g,5,1,N:asfinagmautservice,450507.74,0,,2023-01-27,2024-12-17,1.0,2,ASFINAG Maut Service GmbH,"card complete Service Bank AG, Bereichsleitung Acquiring"
+GLN9110016073774,5,1,N:bundesrechenzentrum,1085076.0,0,,2021-03-19,2023-06-28,1.6,2,Bundesrechenzentrum GmbH,DocuMatrix Output- und Informationstechnologie Consulting GmbH
+N:ebcontoperations,17,1,N:austrianpowergrid,3198213.0,0,,2021-10-18,2026-06-29,2.4705882352941178,6,Austrian Power Grid AG,EBCONT operations GmbH
+GLN9110015419962,5,1,N:landsteiermarkamtdersteiermarkischenlandesregierungabteilung16verkehrlandeshochbau,917416.39,0,,2020-06-25,2025-07-22,5.0,5,"Land Steiermark, Amt der Steiermärkischen Landesregierung, Abteilung 16 - Verkehr und Landeshochbau",Liesen Produktions- u. Handels GmbH
+N:royalwithcheese,10,1,N:vereinigtebuhnenwien,271145.0,0,,2023-04-20,2025-06-24,1.6,3,Vereinigte Bühnen Wien GmbH,Royal with Cheese
+FN246828h,5,1,N:autobahnenschnellstrassenfinanzierungs,1357301.48,0,,2023-02-01,2026-02-19,1.8,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,KWR Karasek Wietrzyk Rechtsanwälte
+FN86053z,5,1,N:bundesrechenzentrum,434865.6,0,,2022-11-03,2026-02-05,1.0,3,Bundesrechenzentrum GmbH,Österreichische Kuvertindustrie Gesellschaft m.b.H.
+N:zffriedrichshafenkeyaccountmanagementrailwaysaleseurope1temcs3,5,1,N:obbtechnischeservices,7890497.15,0,,2024-12-23,2026-02-10,1.6,3,ÖBB-Technische Services Gesellschaft mbH,"ZF Friedrichshafen AG Key Account Management Railway, Sales Europe 1, TEMCS3"
+GLN9110017362235,8,1,N:stadtwienwienerwohnen,2068922.9,0,,2024-07-18,2026-02-02,3.125,3,Stadt Wien - Wiener Wohnen,Schöllbauer GmbH
+FN185340i,6,1,N:agrarmarktaustria,951361.0,0,,2024-01-25,2025-09-17,1.0,2,Agrarmarkt Austria,Sopra Steria GmbH
+GLN9110020306929,7,1,N:klimaenergiefonds,912157.4099999999,0,,2024-03-11,2026-06-15,2.0,3,Klima- und Energiefonds,Energie Agentur Steiermark gGmbH
+N:arcadiapackaging,5,1,N:munzeosterreich,542041.8,0,,2023-09-05,2026-07-27,6.8,4,Münze Österreich Aktiengesellschaft,arcadia packaging GmbH
+FN503748g,12,1,N:autobahnenschnellstrassenfinanzierungs,35357936.18000001,0,,2024-04-08,2026-02-17,1.1666666666666667,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE Energy S.p.A. Königskreuz GmbH Zentrale
+GLN9110016451800,8,1,N:umweltbundesamt,18490028.0,0,,2022-02-17,2026-07-01,3.125,3,Umweltbundesamt GmbH,Schwarz & Schwarz EDV GmbH
+GLN9110015594041,5,1,N:wienerlinien,5276796.779999999,0,,2019-08-01,2026-11-23,1.6,5,WIENER LINIEN GmbH & Co KG,Goldschmidt Thermit Railservice (Österreich) GmbH
+N:kreditor0000310093,9,1,N:agesosterreichischeagenturfurundernahrungssicherheit,1429811.0,0,,2018-06-01,2018-12-20,1.0,1,AGES – Österreichische Agentur fürund Ernährungssicherheit GmbH,Kreditor0000310093
+N:argespiekemleyrergrafbaugesellschaftmbh,8,1,N:autobahnenschnellstrassenfinanzierungs,9957014.86,0,,2022-12-13,2022-12-20,1.0,1,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE SPIE KEM GmbH und Leyrer + Graf Baugesellschaft m.b.H.
+FN240832s,5,1,N:gemeinnutzigesalzburgerlandesklinikenbetriebsgesellschaft,873667.0,0,,2025-09-01,2026-06-11,1.0,2,Gemeinnützige Salzburger Landeskliniken Betriebsgesellschaft mbH,Talent Care Fachkräfte-Recruitment
+N:bindlechner,5,1,N:osterreichischebundesforste,324750.0,0,,2024-09-10,2024-09-10,1.0,1,Österreichische Bundesforste AG,Bindlechner GmbH
+FN40325b,9,1,N:landniederosterreichpanostrassenbauabteilung8waidhofenanderthaya,701538.0,0,,2021-04-23,2026-07-07,2.888888888888889,6,"Land Niederösterreich, p.A. NÖ Straßenbauabteilung 8, Waidhofen an der Thaya",Zach Franz GesmbH
+N:htlbaugesmbh,18,1,N:landsteiermarkamtdersteiermarkischenlandesregierungabteilung16verkehrlandeshochbau,7060658.709999999,0,,2022-04-20,2024-07-11,5.055555555555555,3,"Land Steiermark, Amt der Steiermärkischen Landesregierung, Abteilung 16 - Verkehr und Landeshochbau",HTL BAU Ges.m.b.H.
+N:commoditytradingaustriacta,13,1,N:salzburgnetz,3953568.64,0,,2018-02-19,2021-02-19,2.0,2,Salzburg Netz GmbH,Commodity Trading Austria CTA
+GLN9110022255812,10,1,N:museumsquartiererrichtungsbetriebsgesmbh,1124468.7,0,,2021-07-14,2024-01-31,1.2,4,MuseumsQuartier Errichtungs- und BetriebsgesmbH,Rosebud Design GmbH
+N:dieabrufeerfolgtenvoneinemrahmenvereinbarungspartner,5,1,N:pensionsversicherungsanstalt,60018190.72,0,,2021-08-24,2022-06-30,3.0,2,Pensionsversicherungsanstalt,Die Abrufe erfolgten von einem Rahmenvereinbarungspartner
+N:bietergemeinschaftwienerbetriebsbaugesellschaftmbhbaumeisterdiplingmortinger,8,1,N:magistratderstadtwienmagistratsabteilung31,14244447.51,0,,2019-12-16,2023-09-26,6.125,3,Magistrat der Stadt Wien - Magistratsabteilung 31,Bietergemeinschaft Wiener Betriebs- und Baugesellschaft m.b.H – Baumeister Dipl.-Ing. Mörtinger & Co. GmbH
+N:maschinenringosterreichreggenmb,14,1,N:austrianpowergrid,4320706.23,0,,2019-04-24,2024-06-21,1.4285714285714286,3,Austrian Power Grid AG,Maschinenring Österreich reg.Gen.mb
+N:smartcjm,13,1,N:bundesrechenzentrum,2248767.35,0,,2022-12-22,2025-12-13,1.0,4,Bundesrechenzentrum GmbH,Smart CJM GmbH
+FN448512b,8,1,N:obbinfrastruktur,9265875.120000001,0,,2022-07-19,2026-08-21,4.375,4,ÖBB-Infrastruktur AG,Tief- und Leitungsbau Pfleger GmbH Tiefbau
+N:edilonsedra,5,1,N:wienerlinien,3046944.0,0,,2020-03-05,2026-12-01,2.0,5,WIENER LINIEN GmbH & Co KG,Edilon Sedra GmbH
+N:wpsmanagement,5,1,N:osterreichischepost,515738.0,0,,2020-09-24,2026-01-02,3.0,5,Österreichische Post AG,WPS Management GmbH
+FN378826y,5,1,N:obbtechnischeservices,686177.0,0,,2021-05-25,2025-01-23,1.0,4,ÖBB-Technische Services Gesellschaft mbH,Relas GmbH
+N:petermannbekleidungs,5,1,N:obbinfrastruktur,5765324.0,0,,2024-03-03,2024-06-11,2.4,1,ÖBB-Infrastruktur AG,Petermann Bekleidungs GmbH Zentrale
+GLN9110017336250,5,1,N:dvtdatenverarbeitungtirolimnamenaufrechnunglandtiroleduardwallnoferplatz3a6020innsbruck,1512577.5999999999,0,,2021-09-16,2024-02-21,3.8,4,"DVT-Daten-Verarbeitung-Tirol GmbH im Namen und auf Rechnung Land Tirol, Eduard-Wallnöfer-Platz 3, A- 6020 Innsbruck",SanData Technology GmbH& Co KG
+GLN9110016432052,5,1,N:marktgemeindelustenau,54000000.0,0,,2024-04-25,2025-04-30,12.6,2,Marktgemeinde Lustenau,Dornbirner Sparkasse Bank AG
+N:deloittetaxwirtschaftsprufung,6,1,N:landniederosterreichpaamtdernolandesregierungabteilungfinanzen,512620.0,0,,2023-12-07,2025-07-28,1.0,3,"Land Niederösterreich, p.A. Amt der NÖ-Landesregierung, Abteilung Finanzen",Deloitte Tax Wirtschaftsprüfung GmbH
+FN139624f,5,1,N:landniederosterreichpanostrassenbauabteilung8waidhofenanderthaya,136552.65,0,,2026-03-18,2026-04-21,2.2,1,"Land Niederösterreich, p.A. NÖ Straßenbauabteilung 8, Waidhofen an der Thaya",Kucher Asphaltfraestechnik GmbH
+N:argempahartlfenzze2017,5,1,N:autobahnenschnellstrassenfinanzierungs,292820.76,0,,2017-07-07,2019-04-25,1.0,2,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE MPA Hartl - Fenz ZE 2017
+N:johenschedestampsbv,6,1,N:osterreichischepost,654647.4099999999,0,,2019-03-19,2020-01-09,8.0,2,Österreichische Post AG,Joh. Enschede Stamps B.V.
+FN222643t,5,1,N:holdinggrazkommunaledienstleistungen,4523216.42,0,,2020-11-13,2026-07-06,2.8,2,HOLDING GRAZ - KOMMUNALE DIENSTLEISTUNGEN GMBH,Servus Abfall Dienstleistungs GmbH
+N:argenieveltrvze2020,18,1,N:autobahnenschnellstrassenfinanzierungs,1754304.62,0,,2020-08-27,2023-05-11,1.0,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE Nievelt RV ZE 2020
+GLN9110022198843,11,1,N:magistratderstadtwienmagistratsabteilung42,3384490.4,0,,2019-09-09,2026-07-01,3.909090909090909,8,Magistrat der Stadt Wien - Magistratsabteilung 42,Praskac Pflanzenland GmbH
+GLN9110016945569,7,1,N:wienertourismusverband,1693656.22,0,,2021-07-23,2025-01-15,1.1428571428571428,3,Wiener Tourismusverband,Walstead Leykam Druck GmbH & Co KG
+N:schweizerelectronic,58,1,N:obbinfrastruktur,8246280.800000001,0,,2017-03-27,2026-08-17,2.792452830188679,8,ÖBB-Infrastruktur AG,SCHWEIZER ELECTRONIC AG
+GLN9110015663259,119,1,N:munzeosterreich,45898848.46,0,,2020-09-28,2026-11-19,1.1008403361344539,7,Münze Österreich Aktiengesellschaft,Wirz Werbeagentur GmbH
+FN221500k,14,1,N:asfinagmautservice,5155413.2,0,,2024-09-24,2026-08-25,1.5,3,ASFINAG Maut Service GmbH,"Embers Call Center & Marketing  GmbH, Call Center"
+GLN9110016504636,10,1,N:stadtwienwienerwohnenkundenservice,605615.3899999999,0,,2024-09-09,2025-09-24,5.8,2,Stadt Wien - Wiener Wohnen Kundenservice GmbH,Springer & Jacoby Österreich GmbH
+FN639097z,5,1,N:austrianpowergrid,5320938.4,0,,2025-10-01,2026-11-13,2.0,2,Austrian Power Grid AG,Elektro Engineering Johannes & Sand
+N:schimettaconsultziviltechnikergm,5,1,N:austrianpowergrid,2169447.54,0,,2024-04-12,2025-11-05,2.2,2,Austrian Power Grid AG,Schimetta Consult Ziviltechniker Gm
+FN202284b,8,1,N:obbpersonenverkehr,611000.0,0,,2024-10-05,2026-09-10,3.0,3,ÖBB-Personenverkehr AG,successfactory Management Coaching
+FN175914y,6,1,N:obbtechnischeservices,659039.4,0,,2022-08-11,2025-11-26,3.0,4,ÖBB-Technische Services Gesellschaft mbH,Partium Technologies GmbH
+FN10954i,8,1,N:stadtgemeindesalzburg,3205590.74,0,,2020-04-01,2026-11-23,4.0,6,Stadtgemeinde Salzburg,Astra Bau Gesellschaft m.b.H. Nfg. OG
+FN310461k,9,1,N:railequipmentcokg,1467200.1600000001,0,,2023-07-13,2026-01-22,1.0,4,Rail Equipment GmbH&CoKG,NewCon GmbH
+N:dodlingertouristikbusunternehmenreiseburo,6,1,N:osterreichischepostbus,3865741.3000000003,0,,2025-09-18,2026-07-27,19.333333333333332,2,Österreichische Postbus AG,Dödlinger Touristik GmbH Busunternehmen und Reisebüro
+GLN9110015381177,6,1,N:stadtgraz,13410800.0,0,,2020-12-14,2026-01-07,41.0,6,Stadt Graz,Ferdinand Teschl Ges.m.b.H.
+N:maschinenfabrikliezengiessereigesmbh,5,1,N:wienenergie,10932329.379999999,0,,2023-10-09,2026-01-07,1.2,4,WIEN ENERGIE GmbH,Maschinenfabrik Liezen und Gießerei Ges.m.b.H.
+GLN9110027917548,11,1,N:wienenergie,14809718.2,0,,2023-04-11,2025-12-04,1.2727272727272727,3,WIEN ENERGIE GmbH,KITEO Licht GmbH
+N:schonbacherhandelstransportgesellschaftmbh,18,1,N:wienenergie,9357991.219999999,0,,2022-12-06,2026-03-19,1.0555555555555556,4,WIEN ENERGIE GmbH,Schönbacher Handels- und Transportgesellschaft m.b.H.
+FN354009b,9,1,N:autobahnenschnellstrassenfinanzierungs,2628676.6,0,,2023-02-06,2026-03-05,1.3333333333333333,4,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,"Adenso GmbH, Zentrale"
+N:kyburzswitzerland,5,1,N:osterreichischepost,2276750.0,0,,2021-02-05,2024-12-10,3.4,3,Österreichische Post AG,Kyburz Switzerland AG
+N:informationservicesgroupgermanyisg,5,1,N:bundesministeriumfurfinanzen,636888.0,0,,2025-07-30,2026-07-16,1.0,2,Bundesministerium für Finanzen,Information Services Group Germany GmbH (ISG)
+N:keineveroffentlichunggemassart50abs4rl20142466abs3bvergg2018,6,1,N:bundesimmobiliengesellschaftmbh,4134837.0,0,,2025-11-19,2026-05-26,1.3333333333333333,2,Bundesimmobiliengesellschaft m.b.H.,"Keine Veröffentlichung gemäß Art 50 Abs 4 RL 2014/24/EU, § 66 Abs. 3 BVergG 2018"
+GLN9110028963735,18,1,N:stadtwienwienerwohnen,25355534.770000007,0,,2021-03-18,2026-12-04,4.111111111111111,6,Stadt Wien - Wiener Wohnen,Rohrtec Gebäudetechnik GmbH
+FN76807b,6,1,N:landeshauptstadtsalzburg,1098799.0,0,,2025-03-14,2026-06-09,1.0,2,Landeshauptstadt Salzburg,LTV Leuchten & Lampen Vertriebsgesellschaft m.b.H.
+GLN9110017417188,9,1,N:wienit,883835.64,0,,2026-04-09,2026-08-19,1.0,1,WienIT GmbH,Wavestone Austria GmbH
+N:323307argervze2023,5,1,N:autobahnenschnellstrassenfinanzierungs,576678.61,0,,2024-03-06,2026-07-30,1.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,323307 ARGE RV ZE 2023
+FN175485t,6,1,N:obbinfrastruktur,5345038.0,0,,2019-06-25,2026-09-13,1.5,5,ÖBB-Infrastruktur AG,Stuco GmbH Zentrale
+GLN9110025535676,32,1,N:bundesrechenzentrum,8588469.89,0,,2021-08-25,2026-11-16,1.0,6,Bundesrechenzentrum GmbH,youniqx Identity AG
+GLN9110017966181,73,1,N:bundesrechenzentrum,41536339.66000001,0,,2020-11-17,2026-11-13,1.0,7,Bundesrechenzentrum GmbH,STK Engineering GmbH
+N:nexansdeutschland,5,1,N:obbinfrastruktur,420800.99999999994,0,,2019-07-07,2019-12-19,2.0,1,ÖBB-Infrastruktur AG,Nexans Deutschland GmbH
+N:bremskerlreibbelagwerkeemmerling,8,1,N:obbtechnischeservices,2086830.0,0,,2019-11-13,2026-12-04,3.5,6,ÖBB-Technische Services Gesellschaft mbH,Bremskerl-Reibbelagwerke Emmerling GmbH & Co. KG Zentrale
+N:preventatwork,5,1,N:asfinagservice,832637.59,0,,2020-01-20,2024-02-05,1.0,3,ASFINAG Service GmbH,Prevent at Work
+N:ltgulm,5,1,N:obbinfrastruktur,531689.4,0,,2019-08-19,2021-04-19,,3,ÖBB-Infrastruktur AG,LTG Ulm GmbH
+GLN9110018112112,5,1,N:magistratderstadtwienmagistratsabteilung45,8222628.37,0,,2019-05-15,2022-05-09,7.0,3,Magistrat der Stadt Wien - Magistratsabteilung 45,Gartenbau Koch GmbH & Co KG
+GLN9110010606695,14,1,N:gemeindesaalbachhinterglemm,9055103.870000001,0,,2019-03-29,2021-09-14,3.7142857142857144,3,Gemeinde Saalbach-Hinterglemm,Gemeinde Saalbach Hinterglemm
+N:researchindustrialsystemsengineeringriseforschungsentwicklungsgrossprojektber,13,1,N:pensionsversicherungsanstalt,18099137.5,0,,2019-06-14,2024-12-03,1.0,6,Pensionsversicherungsanstalt,"Research Industrial Systems Engineering (RISE) Forschungs-, Entwicklungs- und Großprojektber. GmbH"
+N:solystic,7,1,N:osterreichischepost,1301178.0,0,,2019-11-26,2023-02-28,1.0,5,Österreichische Post AG,SOLYSTIC
+N:boximobilwcvermietung,6,1,N:asfinagservice,659175.6000000001,0,,2020-02-03,2022-01-31,1.0,3,ASFINAG Service GmbH,Boxi - Mobil- WC Vermietung GmbH
+N:netcompent,6,1,N:agesosterreichischeagenturfurundernahrungssicherheit,401583.18,0,,2019-02-07,2024-12-30,1.0,4,AGES – Österreichische Agentur fürund Ernährungssicherheit GmbH,netcompent GmbH
+N:researchindustrialsystemsengineering,8,1,N:agesosterreichischeagenturfurundernahrungssicherheit,823123.25,0,,2020-01-13,2024-12-30,1.0,5,AGES – Österreichische Agentur fürund Ernährungssicherheit GmbH,Research Industrial SystemsEngineering
+N:gesellschaftfurwirtschaftspsychologieorganisationsdynamikunternehmensberatunggesellschaftmbh,6,1,N:osterreichischepost,557720.0,0,,2021-05-03,2023-06-15,5.666666666666667,3,Österreichische Post AG,Gesellschaft für Wirtschaftspsychologie und Organisationsdynamik Unternehmensberatung Gesellschaft m.b.H.
+N:planon,8,1,N:osterreichischepost,975763.3600000001,0,,2021-03-02,2024-12-20,5.0,4,Österreichische Post AG,Planon GmbH
+N:rvpartner1,31,1,N:stadtwienma01wiendigital,1288286.1,0,,2021-12-03,2022-01-11,4.354838709677419,2,Stadt Wien - MA 01 - Wien Digital,RV-Partner 1
+N:rvpartner3,24,1,N:stadtwienma01wiendigital,1199602.28,0,,2021-12-03,2022-01-11,5.125,2,Stadt Wien - MA 01 - Wien Digital,RV-Partner 3
+N:atositsolutionandservice,9,1,N:bundesrechenzentrum,871950.94,0,,2021-03-03,2023-06-12,1.0,2,Bundesrechenzentrum GmbH,Atos IT Solution and Service GmbH
+FN556269v,6,1,N:landtirollandeseinsatzleitungcorona,251053530.0,0,,2021-10-12,2022-11-02,1.0,2,Land Tirol (Landes-Einsatzleitung Corona),Novatium GmbH
+FN340852d,26,1,N:osterreichischegesundheitskassewienlandesstelle,5938603.75,0,,2021-04-16,2023-05-03,1.0,3,Österreichische Gesundheitskasse Wien - Landesstelle,MEDOVIS Healthcare GmbH
+N:inggregoritesdachdeckungsgesmbh,6,1,N:immobilienstpolten,764567.53,0,,2019-06-07,2024-06-10,3.0,4,Immobilien St.Pölten GesmbH & Co KG,Ing.Gregorites DachdeckungsgesmbH
+N:haixschuheproduktionsvertriebs,5,1,N:magistratderstadtwienma68feuerwehrkatastrophenschutz,386963.42,0,,2022-09-01,2025-02-14,1.0,4,Magistrat der Stadt Wien MA 68 - Feuerwehr und Katastrophenschutz,HAIX Schuhe Produktions- und Vertriebs GmbH
+N:siwachtbewachungsdienstgesellschaftmbh,5,1,N:allgemeineunfallversicherungsanstaltauva,3002306.52,0,,2022-12-19,2024-04-08,1.0,3,Allgemeine Unfallversicherungsanstalt (AUVA),SIWACHT Bewachungsdienst Gesellschaft m.b.H.
+N:kriegsopferbehindertenverbandschulungsgesellschaft,9,1,N:monopolverwaltungmonopolstellefuroberosterreichsalzburg,75450000.0,0,,2022-12-20,2022-12-20,1.0,1,Monopolverwaltung GmbH - Monopolstelle für Oberösterreich und Salzburg,Kriegsopfer- und Behindertenverband Schulungsgesellschaft mbH
+N:hycomsa,5,1,N:salzburgfurenergieverkehrtelekommunikation,901182.9099999999,0,,2023-04-07,2025-01-21,3.4,3,"Salzburg AG für Energie, Verkehr und Telekommunikation",Hycom S.A.
+GLN9110019841332,7,1,N:stadtwienkinderjugendhilfema11,28172683.490000002,0,,2024-04-23,2025-03-27,9.0,2,Stadt Wien - Kinder- und Jugendhilfe (MA 11),ProSoz Familienbetreuung GmbH
+N:guggenbergerforstunternehmen,7,1,N:osterreichischebundesforste,603327.0,0,,2024-09-10,2024-09-10,1.0,1,Österreichische Bundesforste AG,Guggenberger Forstunternehmen GmbH
+N:ppforstservice,6,1,N:osterreichischebundesforste,950539.6,0,,2023-04-03,2024-09-10,1.0,2,Österreichische Bundesforste AG,PP-Forstservice GmbH
+FN416885t,8,1,N:agrarmarktaustria,11483496.14,0,,2022-12-20,2026-06-19,7.0,5,Agrarmarkt Austria,SERVITU Specialized Resourcing GmbH
+FN244308b,5,1,N:landniederosterreichpaamtdernolandesregierungabteilunggebaudeliegenschaftsmanagement,390940.0,0,,2026-11-11,2026-11-11,2.0,1,"Land Niederösterreich, p.A. Amt der NÖ-Landesregierung, Abteilung Gebäude- und Liegenschaftsmanagement",V.I.N.C.A.  Institut für Naturschutzforschung und Ökologie GmbH
+GLN9110015596588,5,1,N:stadtwienwienerwohnen,40302949.879999995,0,,2022-10-27,2025-10-30,4.0,4,Stadt Wien - Wiener Wohnen,Baumeister Ingenieur Josef Hubert Gesellschaft m.b.H.
+N:aszdasarbeitsmedizinischesicherheitstechnischezentruminlinzjahrlich,5,1,N:pensionsversicherungsanstalt,80552.5,0,,2024-04-18,2024-04-19,1.0,1,Pensionsversicherungsanstalt,ASZ - Das arbeitsmedizinische und sicherheitstechnische Zentrum in Linz GmbH (jährlich)
+GLN9110013638877,5,1,N:stadtwienwienerwohnen,585617.0,0,,2024-07-04,2024-09-27,9.2,1,Stadt Wien - Wiener Wohnen,ARGE Arch. Dipl.-Ing. Stephan Schwarz/Dipl.-Ing. Gerald Seiner
+GLN9110030613086,7,1,N:bundesrechenzentrum,1290917.55,0,,2022-03-01,2023-09-26,1.0,2,Bundesrechenzentrum GmbH,Suppliance GmbH und openForce Holding & Consulting GmbH
+N:supportingrolelichttechnik,7,1,N:vereinigtebuhnenwien,1136417.0,0,,2020-09-08,2024-05-06,1.2857142857142858,5,Vereinigte Bühnen Wien GmbH,Supporting Role Lichttechnik GMBH
+GLN9110016697260,62,1,N:bundesrechenzentrum,20520976.98,0,,2021-02-11,2026-11-13,1.0,6,Bundesrechenzentrum GmbH,matrixx IT-Services GmbH
+GLN9110017008584,6,1,N:stadtwienwienerwohnen,534838.4,0,,2022-08-11,2023-03-03,8.333333333333334,2,Stadt Wien - Wiener Wohnen,Baumeister Schenk & Partner GesmbH
+GLN9110021262514,5,1,N:magistratderlandeshauptstadtklagenfurtamworthersee,3681534.0,0,,2020-04-24,2025-10-07,5.4,4,Magistrat der Landeshauptstadt Klagenfurt am Wörthersee,ETJ Elektro Technik Jerabek GmbH
+N:antonwagner,5,1,N:osterreichischepostbus,325827.76,0,,2020-12-29,2022-10-17,4.6,3,Österreichische Postbus AG,Anton Wagner Zentrale
+FN7281h,5,1,N:osterreichischepost,423271.33999999997,0,,2021-03-01,2024-03-05,3.0,4,Österreichische Post AG,Werbebüro Prokop KG
+FN324379d,7,1,N:flughafenwien,21010000.0,0,,2024-04-21,2026-05-18,2.142857142857143,3,Flughafen Wien AG,FSM Maschinenhandel Christian Spurny e.U.
+GLN9110017524442,5,1,N:itservicesdersozialversicherung,1101600.0,0,,2020-02-18,2024-12-04,1.0,4,IT-Services der Sozialversicherung GmbH,Base-IT GmbH
+N:uabskogran,5,1,N:osterreichischebundesforste,4287753.8,0,,2025-03-25,2026-02-17,9.2,2,Österreichische Bundesforste AG,UAB SKOGRAN
+FN433570d,6,1,N:gemeinnutzigesalzburgerlandesklinikenbetriebsgesellschaft,1594266.35,0,,2023-02-14,2026-07-28,1.3333333333333333,4,Gemeinnützige Salzburger Landeskliniken Betriebsgesellschaft mbH,Doctra Austria GmbH
+GLN9110019460960,5,1,N:magistratderlandeshauptstadtklagenfurtamworthersee,395825.0,0,,2020-06-18,2025-10-14,3.8,3,Magistrat der Landeshauptstadt Klagenfurt am Wörthersee,Köppl Gabi e.U.
+GLN9110020904217,5,1,N:osterreichischeapothekerkammer,1549524.71,0,,2025-04-29,2025-04-29,22.0,1,Österreichische Apothekerkammer,Obscura GmbH
+N:hospfeinbackereikonditoreicafeeu,5,1,N:monopolverwaltungfurtirolvorarlberg,3028000.0,0,,2025-12-22,2026-04-27,1.2,2,Monopolverwaltung für Tirol und Vorarlberg,hosp feinbäckerei - konditorei - café e.U.
+N:gruberrohrbachschlag558234rohrbachanderlafnitz,5,1,N:feistritzwerkesteweag,8656075.18,0,,2025-07-28,2026-05-28,1.0,2,Feistritzwerke-STEWEAG GmbH,"Gruber GmbH, Rohrbachschlag 55, 8234 Rohrbach an der Lafnitz"
+N:argenieveltrvze2017,7,1,N:autobahnenschnellstrassenfinanzierungs,678386.92,0,,2017-07-07,2020-04-24,1.0,3,Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft,ARGE Nievelt RV ZE 2017
+N:315abs1bvergg2018,6,1,N:managementservicelinz,4015960.0,0,,2019-09-04,2020-03-09,4.166666666666667,2,MANAGEMENTSERVICE LINZ GmbH,§ 315 Abs. 1 BVergG 2018
+GLN9110015535822,6,1,N:magistratderlandeshauptstadtklagenfurtamworthersee,4861500.0,0,,2020-12-09,2024-12-02,1.8333333333333333,3,Magistrat der Landeshauptstadt Klagenfurt am Wörthersee,KAB Kärntner Abfallbewirtschaftung GmbH
+N:jaritzstahlbaumontage,5,1,N:steiermarkischekrankenanstaltengesellschaftmbh,1393632.9,0,,2019-09-17,2022-07-27,3.4,3,Steiermärkische Krankenanstaltengesellschaft m.b.H.,Jaritz Stahlbau & Montage GmbH
+N:waho,29,1,N:osterreichischebundesforste,4584484.1,0,,2021-11-29,2024-09-10,1.103448275862069,3,Österreichische Bundesforste AG,WAHO GmbH
+N:argebekodeloitte,6,1,N:bundesministeriumfursozialesgesundheitpflegekonsumentenschutz,1933300.0,0,,2022-12-20,2024-08-01,1.0,2,"Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz",ARGE BEKO/Deloitte
+N:diplingwilhelmsedlak,8,1,N:wisegwienersubstanzerhaltungsgmbh,1476518.04,0,,2019-09-12,2024-07-09,2.375,3,WISEG - Wiener Substanzerhaltungsg.m.b.H. & Co KG,Dipl. Ing. Wilhelm Sedlak GesmbH
+N:ladingercokg,5,1,N:stadtgemeindesalzburg,2383555.08,0,,2020-01-01,2024-11-25,1.6,4,Stadtgemeinde Salzburg,Ladinger GmbH & CoKG
+N:impexco,13,1,N:munzeosterreich,6869600.0,0,,2024-09-12,2026-10-08,1.8461538461538463,3,Münze Österreich Aktiengesellschaft,Impexco GmbH
+FN255966x,9,1,N:landburgenland,73400292.0,0,,2025-08-12,2025-08-12,2.2222222222222223,1,Land Burgenland,Volkshilfe Burgenland GmbH
+N:61fgeheimhaltungzurwahrungdeswettbewerbs,5,1,N:nolandesgesundheitsagentur,70072286.74,0,,2023-06-21,2024-10-08,4.2,2,NÖ Landesgesundheitsagentur,§§61f: Geheimhaltung zur Wahrung des Wettbewerbs
+FN192618m,11,1,N:obbwerbung,4116076.5,0,,2026-09-29,2026-09-29,3.0,1,ÖBB-Werbung GmbH,Wanek Marketing-Service GmbH
